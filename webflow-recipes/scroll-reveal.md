@@ -70,3 +70,12 @@ The footer animates on every page, not only the pages in `PAGES`: the head scrip
 instead of 100px, and the footer is clipped while the animation is active so it never adds scroll
 below the end of the page. Tested at 1440, 820 and 390px on About, Home, Mobile unit, Equipment
 Sales, Production Spaces and Equipment Rentals.
+
+## Home service cards: zoom on whole-card hover (added 2026-12-02)
+
+The Designer can only style an element's own hover, so `service-card_image` zoomed only when the
+image itself was hovered. A small CSS block in the Home page head code (Page settings > Custom code
+> Head) zooms the image when any part of `.service-card_component` is hovered or keyboard-focused.
+The Service Card is only used on Home; if it is added to another page, copy the block there or move
+it to the site head code. The same pattern works for other cards
+(`.card-class:hover .image-class { transform: scale(1.05); filter: brightness(1.05); }`).
