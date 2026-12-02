@@ -85,5 +85,5 @@ it to the site head code. The same pattern works for other cards
 `media-card_component` has a hover (border, background, shadow) and its `photo-strip_image` zooms
 on hover. To remove both on a single page without touching the other pages, add the combo class
 `is-static` to the card and to its image. The combo's hover state repeats the resting values, so
-nothing changes on hover. Applied to the six cards on Custom Engineering & Fabrication.
+nothing changes on hover. Applied to the six cards on Custom Engineering & Fabrication and the four cards on Managed Studio Services.
 Remove the combo from an element to bring its hover back.
