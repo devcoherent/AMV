@@ -1,52 +1,62 @@
-# Scroll Reveal
+# Scroll animations: wrapper divs + `slide-in-*` classes
 
-Site-wide scroll animation for pages that do not use the legacy `slide-in-*` wrapper pattern.
-Same motion as `slide-in-bottom`: 100px up + fade, 1s, outQuart. No wrapper divs and no extra
-classes are needed in the Designer; the pages and elements are listed in the code.
+**Rule from the client (2026-12-02): every scroll animation is done in the Designer with a wrapper
+div that carries one existing `slide-in-*` class. No scroll animation code.** The earlier
+"Scroll Reveal" script (site head + footer code) was removed on 2026-12-02; do not bring it back.
 
-## Where it is applied
+## How it works
 
-Site settings > Custom code (added 2026-11-17):
+Legacy Webflow interactions are bound to classes. Any element with one of these classes slides in
+and fades in (100px, 1s) when it scrolls into view; the number is the delay in ms:
 
-- **Head code**: the "Scroll Reveal (setup)" `<script>`. Lists the pages (`PAGES`) and the
-  elements (`ITEMS`), hides them before first paint and defines the animation.
-- **Footer code**: the "Scroll Reveal (observer)" `<script>`. Reveals items as they scroll into view.
+- `slide-in-bottom-200`, `-300`, `-400`, `-500`, `-600`, `-700`, `-800`, `-900`
+- `slide-in-right-400`, `slide-in-left-500`
 
-The current code lives in the site custom code; read it from there before editing.
+The classes have no styles. To animate an element, wrap it in a plain div block and give the
+wrapper one of the classes (never more than one, never nested).
 
-## Pages using it
+## Where it is used
 
-Transmission Delivery, Authorized Distributor, Systems Design & Integration,
-Managed Studio Services, Equipment Sales, Custom Engineering & Fabrication, About AMV.
-A page is matched by its section class (`.section_transmission`, `.section_distributor`,
-`.section_systems`, `.section_managed`, `.section_sales`, `.section_custom`, `.section_about`).
+All pages: Home, Mobile, Production Spaces (footer only), Equipment Rentals, Equipment Sales,
+Authorized Distributor, Transmission Delivery, Systems Design & Integration, Managed Studio
+Services, Custom Engineering & Fabrication, About AMV, the Mobile Units and Studios templates,
+and the Footer component (logo block 200, links 300 to 700).
 
-Home, Mobile, Equipment Rentals and the two template pages (Mobile Units, Studios) still use the
-legacy `slide-in-*` classes. Production Spaces (`/stage`) has no scroll animation yet.
+## Pattern used on the pages
 
-## How it behaves
+- Hero: each block gets its own wrapper, 200, 300, 400 ... in reading order.
+- Each section: section header 200, following blocks 300, 400 ...
+- Grid of cards: one wrapper per card, delays cycling 200, 300, 400 ... along a row.
+- Flex rows with dividers (`tag-bar_component`, `mobile-contacts_list`, `contact-split_component`):
+  one wrapper around the whole row, not around the items.
+- Hero image on the right (`background-image` in `section_stage-hero`): no wrapper; the image has
+  `background-image` + `slide-in-right-400`.
+- Tab links: `stage-detail_tab-link` + `slide-in-bottom-200/300/400` on the link (a wrapper breaks
+  Webflow tabs).
+- CMS lists: wrap the card inside the collection item. Exception: `manufacturer_item` carries
+  `slide-in-bottom-300` itself, because a wrapper inside the item made the cards unequal in height.
 
-- Items that enter the screen together are revealed one after another, 100ms apart (max 700ms).
-- An item inside another item is not animated on its own; it moves with its parent.
-- The hero image slides in from the right; everything else comes from below.
-- Items are hidden with opacity only and animated on reveal. Do not hide them with a transform:
-  the hero has `overflow: hidden`, which clips shifted items so they are never detected.
-- "Reduce motion" visitors, browsers without `:has()` and a failed script all end with the content
-  simply visible (there is a 5s safety timer).
+## Layout notes (learned when converting, 2026-12-02)
 
-## Checking a page after it changes
+- A wrapper around a card in a grid stops the card from stretching to the row height. The card
+  class needs `height: 100%`; this was added to `feature-card_component`, `divided-list_item` and
+  `stage-detail_spec-card` (`media-card_component` and `manufacturer_card` already had it).
+- Never wrap an element that is `position: absolute/fixed/sticky`, has `flex: 1`, or is a flex-row
+  item between dividers.
+- `footer_component` has `overflow: hidden`. Without it the footer items, which start 100px lower,
+  add temporary scroll below the end of the page.
+- The conversion was checked by comparing element positions before and after on 11 pages at 1440,
+  820 and 390px: no element moved. Every slide-in element was confirmed to appear after scrolling
+  on 13 pages at the same three widths.
 
-When a page's structure is edited, new blocks may fall outside `ITEMS` and stay un-animated
-(this happened to the Custom Engineering contact block, fixed 2026-11-24 by adding
-`.contact-split_component`). Compare the page's blocks against `ITEMS` and add the missing selector.
+## What is still custom code (not scroll animations)
 
-## To change it
+- Tab-open animation on the Mobile Units and Studios templates: see `tab-open-slide-in.md`
+  (hidden tab panes cannot be animated by scroll interactions).
+- Navbar load animation: `nav-smooth-load.md`. Lenis smooth scrolling: `lenis-smooth-scroll.md`.
+- About hero background zoom and Home whole-card hover: below.
 
-- **New page**: add its section class to `PAGES` in the head script.
-- **New element type**: add its selector to `ITEMS` in the head script.
-- **Remove**: delete both "Scroll Reveal" script blocks.
-
-## Hover animations added the same day (Designer classes, no code)
+## Hover animations (Designer classes, no code)
 
 - Card images zoom 5% and brighten on hover (600ms): `feature-card_image`, `photo-strip_image`,
   `service-card_image`, `mobile-detail_gallery-image` (same as the existing `gallery_image`).
@@ -58,18 +68,10 @@ When a page's structure is edited, new blocks may fall outside `ITEMS` and stay 
 
 ## About hero background (added 2026-11-24)
 
-The About hero background image is not a reveal item (sliding a full-bleed background would show
+The About hero background image has no slide-in wrapper (sliding a full-bleed background would show
 its edges). It has its own load animation instead: fade in + slow zoom-out (scale 1.08 to 1, 1.6s),
 as CSS in the About page head code (Page settings > Custom code > Head), keyframes `amv-hero-bg-in`.
 To reuse on another page with a `section_home-hero`, copy that block into the page's head code.
-
-## Footer (added 2026-11-24)
-
-The footer animates on every page, not only the pages in `PAGES`: the head script has a separate
-`FOOTER` list (`.footer_brand` and each child of `.footer_link-list`). Footer items rise 40px
-instead of 100px, and the footer is clipped while the animation is active so it never adds scroll
-below the end of the page. Tested at 1440, 820 and 390px on About, Home, Mobile unit, Equipment
-Sales, Production Spaces and Equipment Rentals.
 
 ## Home service cards: zoom on whole-card hover (added 2026-12-02)
 
@@ -88,10 +90,3 @@ on hover. To remove both on a single page without touching the other pages, add 
 nothing changes on hover. Applied to the six cards on Custom Engineering & Fabrication and the four cards on Managed Studio Services.
 Remove the combo from an element to bring its hover back.
 
-## Head code was overwritten once (2026-12-02)
-
-The site head code was saved from an older copy by someone else: the footer animation, the About
-items and `.contact-split_component` disappeared, while `.section_rental` and `.doc-card_component`
-had been added. Both sets were merged back and a warning comment was put at the top of the script.
-Before editing the head or footer code, always read the live code first
-(`get_site_freeform_code`) and add to it; never paste a saved copy.
