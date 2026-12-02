@@ -79,3 +79,11 @@ image itself was hovered. A small CSS block in the Home page head code (Page set
 The Service Card is only used on Home; if it is added to another page, copy the block there or move
 it to the site head code. The same pattern works for other cards
 (`.card-class:hover .image-class { transform: scale(1.05); filter: brightness(1.05); }`).
+
+## Turning card hover off on one page: `is-static` (added 2026-12-02)
+
+`media-card_component` has a hover (border, background, shadow) and its `photo-strip_image` zooms
+on hover. To remove both on a single page without touching the other pages, add the combo class
+`is-static` to the card and to its image. The combo's hover state repeats the resting values, so
+nothing changes on hover. Applied to the six cards on Custom Engineering & Fabrication.
+Remove the combo from an element to bring its hover back.
