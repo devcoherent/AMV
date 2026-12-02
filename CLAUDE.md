@@ -26,6 +26,8 @@ Webflow site "style guide v2" (site id `6ae0d68e35ac2bac3961b43e`), built with C
 - Use the existing site components: Spacer (variant prop), Hero_accent-line, buttons (`button is-flex`, `button is-secondary`), CTA, Navbar, Footer.
 - Give every new CMS field a help text that says where it shows on the page, and put it in the matching field group (listing page group first, then one group per template section / tab).
 - After every change: publish, then verify on the live site (allmobilevideo.webflow.io) with Playwright and screenshots before reporting.
+- Content check jobs (client sends a zip with a mockup and an image folder, plus the page name): compare page text with the mockup and replace mismatches, place the folder images as the mockup shows, and never change design. Ignore navbar and footer differences.
+- When something is missing (e.g. no image in the folder for a section), report it as a short English note the client can forward, in this form: "On the <slug> page, the "<section>" card still has the old background image. There was no image for it in the folder." then the live URL on its own line, then "All the other content on this page is fine."
 
 ## Site map (pages and CMS)
 
