@@ -123,3 +123,21 @@ Both template pages (Mobile Units, Studios) use the same setup:
 
 - Tab links cannot be wrapped in a div (Webflow tabs break), so on tab links and images the
   `slide-in-*` class is stacked directly on the element instead of on a wrapper div.
+
+## Mobile Units Template, Spec Sheets tab: Webflow interaction (2026-12-02)
+
+The client wants animations done in Webflow, not in code. A `slide-in-*` class does not work inside
+a hidden tab pane (tested: the interaction plays on page load while the pane is hidden, so nothing
+moves when the tab is opened). The Spec Sheets tab therefore uses a Webflow (IX3) interaction,
+visible in the Interactions panel: **"Mobile Unit - Spec Sheets tab slide-in (click)"**.
+
+- Trigger: click on the "Spec Sheets" tab link, control "restart" (replays every time it is clicked).
+- Timeline: a Set (opacity 0, y 100px) on title, intro, every `spec-sheet_group` and the download
+  block, then each one slides in (1s, power3.out): title 0.2s, intro 0.3s, groups from 0.4s with a
+  0.08s stagger (left to right, row by row), download 1.1s.
+- The start state is applied only when the tab is clicked, so nothing is hidden at rest. This
+  matters because Webflow tabs can also be switched with the arrow keys, which fires no click: the
+  content then simply appears without animation instead of staying invisible.
+- "Reduce motion": the interaction does not animate.
+- Tested live (mouse, arrow keys, 390px, reduced motion). The spec sheet rules were removed from the
+  template's head CSS; that CSS now only animates the Floor Plans tab.
