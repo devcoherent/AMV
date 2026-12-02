@@ -87,3 +87,11 @@ on hover. To remove both on a single page without touching the other pages, add 
 `is-static` to the card and to its image. The combo's hover state repeats the resting values, so
 nothing changes on hover. Applied to the six cards on Custom Engineering & Fabrication and the four cards on Managed Studio Services.
 Remove the combo from an element to bring its hover back.
+
+## Head code was overwritten once (2026-12-02)
+
+The site head code was saved from an older copy by someone else: the footer animation, the About
+items and `.contact-split_component` disappeared, while `.section_rental` and `.doc-card_component`
+had been added. Both sets were merged back and a warning comment was put at the top of the script.
+Before editing the head or footer code, always read the live code first
+(`get_site_freeform_code`) and add to it; never paste a saved copy.
