@@ -44,6 +44,7 @@ Webflow site "style guide v2" (site id `6ae0d68e35ac2bac3961b43e`), built with C
 | Equipment Sales (static) | `6afcc02c08be3d8ec05172db` | `/sales` | Featured Equipment `6afcc02fb8c4a4eb58b662a0` (collection list) |
 | Custom Engineering & Fabrication (static) | `6afcc2f65d702d810b221380` | `/custom-engineering-fabrication` | |
 | About AMV (static, duplicated from Custom Engineering & Fabrication) | `6b05a058678326aa5353c7ad` | `/about` | |
+| AMV Digital Media (static, duplicated from Equipment Rentals) | `6b11593839eec1bcf154856a` | `/digital-media` | |
 | Manufacturers Template (auto-created, unused) | `6afcbbe136b71b9eb773560e` | `/manufacturer/<slug>` | Manufacturers |
 | Style Guide (draft) | `6ae0d69035ac2bac3961b4d1` | `/style-guide` | |
 
@@ -116,6 +117,17 @@ Webflow site "style guide v2" (site id `6ae0d68e35ac2bac3961b43e`), built with C
 - Rental Contacts: the `CTA` component appended to `main-wrapper` (Title "RENTAL CONTACTS", East Coast 212-727-1234, West Coast 818-827-0922).
 - Scroll reveal: `.section_rental` is in `PAGES`, `.doc-card_component` in `ITEMS`.
 
+### AMV Digital Media page pattern
+
+- Source: the client's zip (mock `DigitalMedia_Mockup.png`, copy `DigitalMedia_COPY.docx`, `IMAGES` folder). The copy document wins over the mock text; its notes: no eyebrow in the hero, facility names in black. Photos were resized to JPEG and uploaded as site assets (`amv-digital-media-hero / -aws-elemental / -control-room / -dish`).
+- Light hero (`stage-hero_content is-xwide`) with the client's hero animation wrappers: `slide-in-bottom-200` > Hero_accent-line, Spacer 16, `slide-in-bottom-300` > h1, Spacer 8, `slide-in-bottom-400` > p `text-size-large`, Spacer 8, `slide-in-bottom-500` > p `text-size-medium text-weight-bold` + `margin-top-xxsmall` > p `text-size-medium text-weight-bold text-color-blue`; image `background-image slide-in-right-400`.
+- Then `section_digital-media` > `padding-section-small` (+ `background-color-brand-subtle` for the facilities band) > `padding-global` > `container-large` > `digital-media_component`.
+- Intro: p `text-size-medium`, `margin-top-small` > spec table (2 rows: platforms, events).
+- Combined Facilities: section header, p `text-size-medium`, then three `margin-top-medium` > `stage-detail_specs-grid` (2 columns, 1 on mobile): two spec blocks, two photos (`photo-strip_image-wrapper` > `photo-strip_image`), two spec blocks. Spec block: `digital-media_spec` > h3 `heading-style-h3 text-color-blue` + `margin-top-xxsmall` > spec table. The mock's bullet lists (bold label: text) were built as spec tables, the site's pattern for label / value data.
+- Contact & Location: section header, `margin-top-medium` > `feature-card_list` (2 columns): dish photo + `digital-media_contact` (flex column, gap) > `team_item` (h3 `heading-style-h4`, address `text-size-medium`), spec table with `spec-table_row is-3-col` rows (email cell is a `spec-table_value text-size-regular` div with a `text-style-link`), `digital-media_social` (left-aligned row) > svg `icon-1x1-small text-color-blue` + `text-style-link` (LinkedIn link is `#` until the client gives the URL).
+- Spec table cells built by API are Paragraphs with the usual cell classes.
+- Asset upload recipe: `create_asset` with the file's MD5, then POST to the returned S3 `uploadUrl` with the `uploadDetails` fields (acl, bucket, X-Amz-Algorithm, X-Amz-Credential, X-Amz-Date, key, Policy, X-Amz-Signature, success_action_status, Content-Type, Cache-Control) and the file last; 201 means done.
+
 ### Equipment Sales page pattern
 
 - Light hero, then `section_sales` > ... > `sales_component` bands.
@@ -123,11 +135,12 @@ Webflow site "style guide v2" (site id `6ae0d68e35ac2bac3961b43e`), built with C
 - Featured Equipment (collection: Name, Brand, Image, Product Link): `product_list-wrapper` > `product_list` (8 / 4 / 2 columns) > `product_item` > `stage-detail_spec-card` > `team_item` (image, h3 `text-size-regular`, p `text-size-small`, `text-style-link` "VIEW PRODUCT").
 - Contact row: `mobile-contacts_list` with `text-style-link text-size-large` links and a `footer_divider background-color-primary`.
 
-## Scroll reveal animation
+## Scroll animation
 
-- Lives in the site custom code (head: setup script with the `PAGES` and `ITEMS` selector lists; footer: observer). JavaScript only, same motion as the `slide-in-bottom` interactions.
-- A new card / block class only animates after its selector is added to `ITEMS` (and a new page's section class to `PAGES`). Read the head code with `get_site_freeform_code`, add the selector, write the whole block back with `set_site_freeform_code`, publish.
-- Currently listed for the new components: `.divided-list_item`, `.media-card_component`, `.max-width-large > .team_item`.
+- The client removed the scroll-reveal script from the site custom code (December 2026). The head code now says: scroll animations are NOT done in code; do not add a scroll animation script there. Earlier notes in this file about `PAGES` / `ITEMS` no longer apply.
+- Animations use wrapper divs with the Webflow interaction classes `slide-in-bottom-200 / -300 / -400 / -500` (and `slide-in-right-400` on a hero image). The client's convention (Rentals page): hero items each in their own wrapper with rising numbers; in a section, `slide-in-bottom-200` around the section header (or the whole component) and `slide-in-bottom-300` around the following content block.
+- To wrap an existing block by API: build an empty div with the class `before` the block, then move the block into it.
+- Always read the site head code before writing it; the client edits it.
 
 ## Webflow MCP API limits (work-arounds)
 
