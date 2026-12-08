@@ -61,13 +61,14 @@ Webflow site "style guide v2" (site id `6ae0d68e35ac2bac3961b43e`), built with C
 
 ### Transmission Delivery page pattern
 
-- Hero: light version of the stage hero: `section_stage-hero` > `stage-hero_content is-wide` (32rem) > `padding-section-small background-color-alternate`, plus `stage-hero_fade`.
-- One section `section_transmission` > `transmission_component`. Section headings: Hero_accent-line, Spacer 16px, h2 with `heading-style-h3 text-color-blue` (text typed in capitals).
-- Feature cards (image left, text right): `feature-card_list` (2 columns) > `feature-card_component` > `feature-card_image-wrapper` > `feature-card_image` + `feature-card_content` (h3 `heading-style-h4 text-color-blue`, p `text-size-regular`).
-- Tag bar: `tag-bar_component` with `text-size-regular text-weight-bold text-color-blue` labels and `footer_divider background-color-primary` dividers.
-- Photo row: `photo-strip_list` (5 columns) > `photo-strip_image`.
-- Team box: `stage-detail_spec-card` > `team_grid` > `team_item` / `team_divider`.
-- 3-column table: spec table with the row combo `spec-table_row is-3-col`; the last cell of a header row is `spec-table_value text-size-regular text-weight-semibold`.
+- Rebuilt to the client's second mock (December 2026). The client said not to publish: the rebuild sits in the Designer until they publish it. It was checked with a local Playwright preview (new HTML and CSS injected into the live page), not on the live site.
+- Hero: light hero, `stage-hero_content is-wide` > `padding-section-small background-color-alternate` > `slide-in-bottom-300` > h1, Spacer 8, `slide-in-bottom-400` > p `text-size-medium`. No accent line and no blue tagline (not in the mock).
+- One section `section_transmission` > `transmission_component` with four blocks: `transmission_block`, then three `margin-top-large` wrappers. Each block: `slide-in-bottom-200` > `section_header` > h2 `heading-style-h2` (dark, no accent line), then `slide-in-bottom-300` > `margin-top-small` > content.
+- What We Do: two `divided-list_component` > `divided-list_list is-4-col` rows (combo: 4 columns, 2 on tablet, 1 on mobile portrait) of `divided-list_item` (h3 `heading-style-h3 text-color-blue`, p `text-size-regular`), with a `margin-top-small` > `section-divider` between the rows.
+- The AMV Team: `grid-autofit-small` of 3 `doc-card_component`: img `facility_logo is-small` (official logo, Max Width/xxsmall), p `text-size-regular`, `doc-card_footer is-full` (combo: width 100%) > `facility_card-footer` (flex, space-between) > `facility_icon-row` (pin svg + location p `text-size-medium text-weight-bold text-color-blue`) + link `facility_card-arrow` (round brand-blue button with an `icon-1x1-small text-color-alternate` chevron) to the Digital Media / Gateway / Westar page.
+- Proven Across: `tag-bar_component is-plain` (combo: transparent, no padding, space-between) with `text-size-regular text-weight-bold text-color-blue` labels and `footer_divider background-color-primary` dividers, then `margin-top-small` > `photo-strip_list` (5 columns) of `slide-in-bottom-200 ... -600` > `photo-strip_image-wrapper` > `photo-strip_image`.
+- Contacts: spec table with `spec-table_row is-3-col` rows (Division / Phone / Email); the last cell of the header row is `spec-table_value text-size-regular text-weight-semibold`.
+- Known gap: on tablet the tag bar wraps and leaves one divider alone at the start of the second line.
 
 ### Authorized Distributor page pattern
 
