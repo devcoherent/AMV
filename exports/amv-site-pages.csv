@@ -1,0 +1,31 @@
+﻿#,Status,Page,Type,Live URL,Draft,CMS collection,Last updated,Page ID,Note
+1,🟢,Home,Static,https://allmobilevideo.webflow.io/,No,,2026-12-10,6ae0d69035ac2bac3961b4cc,
+2,🟢,Mobile,Static (listing),https://allmobilevideo.webflow.io/mobile,No,,2026-12-10,6ae4fc18d35f0b5fa5af6cac,Finsweet filters
+3,,Mobile Units Template,CMS template,https://allmobilevideo.webflow.io/mobile/<slug>,No,Mobile Units,2026-12-10,6ae50a6ca43174bb93995e25,"Example: https://allmobilevideo.webflow.io/mobile/eclipse (finished, do not touch)"
+4,,Production Spaces,Static (listing),https://allmobilevideo.webflow.io/stage,No,,2026-12-10,6af377896c7676999e8ec1dd,
+5,,Studios Template,CMS template,https://allmobilevideo.webflow.io/stage/<slug>,No,Studios,2026-12-02,6af379570dad849b03220882,
+6,🟡,Equipment Rentals,Static,https://allmobilevideo.webflow.io/rental,No,,2026-12-08,6af3729fc0f4d4b03ff06a7b,
+7,🟢,Transmission Delivery,Static,https://allmobilevideo.webflow.io/transmission-delivery,No,,2026-12-10,6afc7ebfd4ebac5a3c7845c4,
+8,🟡,Authorized Distributor,Static,https://allmobilevideo.webflow.io/authorized-distributor,No,Manufacturers (list),2026-12-09,6afcbbd32629c9ec552c7162,
+9,🟢,Systems Design & Integration,Static,https://allmobilevideo.webflow.io/systems-design-integration,No,,2026-12-10,6afcbd89e5e28fd37f0c6d0f,
+10,🟢,Managed Studio Services,Static,https://allmobilevideo.webflow.io/managed-studio-services,No,,2026-12-10,6afcbe7f2174b0705e4e56f0,
+11,🟡,Equipment Sales,Static,https://allmobilevideo.webflow.io/sales,No,Featured Equipment (list),2026-12-09,6afcc02c08be3d8ec05172db,
+12,🟢,Custom Engineering & Fabrication,Static,https://allmobilevideo.webflow.io/custom-engineering-fabrication,No,,2026-12-10,6afcc2f65d702d810b221380,
+13,🟢,About AMV,Static,https://allmobilevideo.webflow.io/about,No,,2026-12-10,6b05a058678326aa5353c7ad,
+14,🟢,AMV Digital Media,Static,https://allmobilevideo.webflow.io/digital-media,No,,2026-12-10,6b11593839eec1bcf154856a,
+15,🟢,AMV Gateway,Static,https://allmobilevideo.webflow.io/gateway,No,,2026-12-10,6b115e54ec76302bc8b1e779,
+16,🟢,AMV Westar,Static,https://allmobilevideo.webflow.io/westar,No,,2026-12-10,6b115e55ee0b7d872ea4d321,
+17,,Style Guide,Static (utility),https://allmobilevideo.webflow.io/style-guide,Yes,,2026-12-10,6ae0d69035ac2bac3961b4d1,"Draft, not on live"
+18,,404,Utility,https://allmobilevideo.webflow.io/404,No,,2026-10-27,6ae0d69035ac2bac3961b4d0,
+19,,Password,Utility,https://allmobilevideo.webflow.io/401,No,,2026-10-27,6ae0d69035ac2bac3961b4cf,
+20,,New Page,Static,https://allmobilevideo.webflow.io/static-template-slug-1781461784835,Yes,,2026-10-27,6ae0d69035ac2bac3961b4d5,"Draft, unused"
+21,,Rental Categories Template,CMS template,https://allmobilevideo.webflow.io/rental-category/<slug>,No,Rental Categories,2026-12-08,6b0dcdd317a86ae034898564,
+22,,Rental Groups Template,CMS template,https://allmobilevideo.webflow.io/rental-group/<slug>,No,Rental Groups,2026-12-08,6b0dcdd4a7ca1ee41bd77dc3,
+23,,Rental Items Template,CMS template,https://allmobilevideo.webflow.io/rental-item/<slug>,No,Rental Items,2026-12-08,6b0dcdd557dd094892fc9c5e,
+24,,Rental Tables Template,CMS template,https://allmobilevideo.webflow.io/rental-table/<slug>,No,Rental Tables,2026-12-02,6b1001d22fe4350ef967e3ba,
+25,,Rental Table Rows Template,CMS template,https://allmobilevideo.webflow.io/rental-table-row/<slug>,No,Rental Table Rows,2026-12-02,6b1023604f45ec4489eb662a,
+26,,Featured Equipment Template,CMS template,https://allmobilevideo.webflow.io/featured-equipment/<slug>,No,Featured Equipment,2026-11-17,6afcc030b8c4a4eb58b662a6,
+27,,Manufacturers Template,CMS template,https://allmobilevideo.webflow.io/manufacturer/<slug>,No,Manufacturers,2026-11-17,6afcbbe136b71b9eb773560e,"Auto-created, unused"
+28,,Mobile Types Template,CMS template,https://allmobilevideo.webflow.io/mobile-type/<slug>,No,Mobile Types,2026-11-16,6ae506827a8a5ee81592a77e,Not published
+29,,Video Formats Template,CMS template,https://allmobilevideo.webflow.io/video-format/<slug>,No,Video Formats,2026-11-16,6ae50683aaf7d78a9efa5eb3,Not published
+30,,Body Styles Template,CMS template,https://allmobilevideo.webflow.io/body-style/<slug>,No,Body Styles,2026-11-16,6ae50684dd3114566b7f3c37,Not published
