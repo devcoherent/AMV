@@ -1,16 +1,16 @@
-﻿Grid Position,Manufacturer,Website,Reason
-2,Arkona Technologies,,Logo not found (logo server blocked)
-3,Barnfind Technologies,,Removed: logo did not match the mock
-4,Blackcam Systems,,Removed: logo did not match the mock
-6,Cinedeck,,Removed: logo did not match the mock
-8,Grass Valley,,Removed: logo did not match the mock
-14,360 Systems,,Logo not found (site blocked)
-16,Apantac,,Removed: logo did not match the mock
-17,APC by Schneider Electric,,Logo not found (site refused connection)
-18,Artel Video Systems,,Removed: logo did not match the mock
-20,Atlona,,Logo not found (logo server blocked)
-21,Autocue / QTV,,Removed: logo did not match the mock
-24,Boland Monitoring Solutions,,Removed: logo did not match the mock
-25,Broadcast Pix,,Logo not found (site blocked)
-26,Calrec Audio,,Removed: logo did not match the mock
-29,Chyron,,Removed: logo did not match the mock
+﻿Grid Position,Manufacturer,Website
+2,Arkona Technologies,
+3,Barnfind Technologies,
+4,Blackcam Systems,
+6,Cinedeck,
+8,Grass Valley,
+14,360 Systems,
+16,Apantac,
+17,APC by Schneider Electric,
+18,Artel Video Systems,
+20,Atlona,
+21,Autocue / QTV,
+24,Boland Monitoring Solutions,
+25,Broadcast Pix,
+26,Calrec Audio,
+29,Chyron,
