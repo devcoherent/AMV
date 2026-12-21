@@ -37,6 +37,7 @@ Webflow site "style guide v2" (site id `6ae0d68e35ac2bac3961b43e`), built with C
 | Production Spaces (studios listing) | `6af377896c7676999e8ec1dd` | `/stage` | |
 | Studios Template | `6af379570dad849b03220882` | `/stage/<slug>` | Studios `6af379560dad849b0322087c` |
 | Equipment Rentals | `6af3729fc0f4d4b03ff06a7b` | `/rental` | |
+| Transmission & Delivery | `6afc7ebfd4ebac5a3c7845c4` | `/transmission-delivery` | |
 | Style Guide (draft) | `6ae0d69035ac2bac3961b4d1` | `/style-guide` | |
 
 ### Detail template pattern (Mobile Units and Studios)
@@ -50,6 +51,12 @@ Webflow site "style guide v2" (site id `6ae0d68e35ac2bac3961b43e`), built with C
 - Studio Rentals bar on the Studios template: `mobile-contacts_list is-spread` with `footer_divider background-color-primary is-tall` dividers.
 - Gallery lightbox: the "Unit Lightbox" component (`unit-lightbox_*` classes, `data-unit-lightbox` attributes) plus a script-only HtmlEmbed at the top of the detail section.
 - Floor plans (Mobile Units): `floor-plan_*` classes. Spec sheet tab: `spec-sheet_*` classes.
+
+### Transmission page pattern
+
+- Hero uses `stage-hero_fade is-subtle`. Service grid: `team_grid is-4-col` > `team_item is-aligned` (subgrid, spans 2 rows so descriptions line up under 1 or 2 line headings) with `team_divider is-row-span` between them.
+- Team cards: `doc-card_component is-facility border-radius-small is-muted`, footer link is `card-link-text` (same text + arrow link as the Mobile and Production Spaces cards; no circular arrow buttons).
+- Category row: `tag-bar_component is-plain is-compact`.
 
 ## Webflow MCP API limits (work-arounds)
 
