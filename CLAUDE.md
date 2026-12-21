@@ -44,6 +44,8 @@ Webflow site "style guide v2" (site id `6ae0d68e35ac2bac3961b43e`), built with C
 | Equipment Sales | `6afcc02c08be3d8ec05172db` | `/sales` | Featured Equipment `6afcc02fb8c4a4eb58b662a0` |
 | Authorized Distributor | `6afcbbd32629c9ec552c7162` | `/authorized-distributor` | Manufacturers `6afcbbe136b71b9eb7735608` |
 | Managed Studio Services | `6afcbe7f2174b0705e4e56f0` | `/managed-studio-services` | |
+| Systems Design & Integration (the "Integrations" nav link) | `6afcbd89e5e28fd37f0c6d0f` | `/systems-design-integration` | |
+| Custom Engineering | `6afcc2f65d702d810b221380` | | |
 | Style Guide (draft) | `6ae0d69035ac2bac3961b4d1` | `/style-guide` | |
 
 ### Detail template pattern (Mobile Units and Studios)
@@ -90,6 +92,17 @@ Webflow site "style guide v2" (site id `6ae0d68e35ac2bac3961b43e`), built with C
 
 - Mockup: Drive "ManagedServices_Mockup_12_11.png". Gap under each section heading is 24px: Spacer small variant, or a `margin-top-small` wrapper.
 - Spacer variant ids (prop `40b90888-064a-1249-b281-608e6a586b90`, set as a string with `set_component_instance_prop_values`): xtiny `f81a2a65-d203-5030-e897-0591c3fa2e97`, tiny `5f9ce713-c6f2-cce3-ea9e-978e2d47f317`, xxsmall `c021abf7-fab7-4f5f-d54c-17b140e444a9`, xsmall `3270ecc3-1882-5dbc-5181-e6037faa694b`, small `f56486ef-5a6a-264d-a851-ca3c16165fd7`, 40px `aeadebed-61cd-fee0-3b7a-272c13b81a97`.
+
+- Who We Support is compact: sections above and around it use `padding-bottom-xxsmall`, list wrapper `margin-top-xtiny`.
+- Contact email + phone sit side by side: wrapper `mobile-contacts_list` (wraps to two lines on mobile).
+
+### Integrations (Systems Design & Integration) page
+
+- Mockup: Drive "7A AMV Systems Design Integration_APPROVED.png".
+- What We Do: section `padding-section-xsmall p-less-for-mobile`, Spacer under the heading set to the none variant (`2bfa208a-e4c6-5eb8-6542-3fc8adc2778e`), grids `team_grid is-compact`, divider `team_line is-compact` (16px instead of 24px).
+- Process and Solutions content wrappers use `margin-top-small`.
+- Solutions images: House of Worship = auditorium, Education = classroom.
+- Not done yet: nav submenu (System Design & Integration / Custom Engineering & Fabrication); it needs a change to the global Navbar component.
 
 ## Webflow MCP API limits (work-arounds)
 
