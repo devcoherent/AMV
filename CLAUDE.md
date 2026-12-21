@@ -38,6 +38,7 @@ Webflow site "style guide v2" (site id `6ae0d68e35ac2bac3961b43e`), built with C
 | Studios Template | `6af379570dad849b03220882` | `/stage/<slug>` | Studios `6af379560dad849b0322087c` |
 | Equipment Rentals | `6af3729fc0f4d4b03ff06a7b` | `/rental` | |
 | Transmission & Delivery | `6afc7ebfd4ebac5a3c7845c4` | `/transmission-delivery` | |
+| Digital Media | `6b11593839eec1bcf154856a` | `/digital-media` | |
 | Style Guide (draft) | `6ae0d69035ac2bac3961b4d1` | `/style-guide` | |
 
 ### Detail template pattern (Mobile Units and Studios)
@@ -57,6 +58,12 @@ Webflow site "style guide v2" (site id `6ae0d68e35ac2bac3961b43e`), built with C
 - Hero uses `stage-hero_fade is-subtle`. Service grid: `team_grid is-4-col` > `team_item is-aligned` (subgrid, spans 2 rows so descriptions line up under 1 or 2 line headings) with `team_divider is-row-span` between them.
 - Team cards: `doc-card_component is-facility border-radius-small is-muted`, footer link is `card-link-text` (same text + arrow link as the Mobile and Production Spaces cards; no circular arrow buttons).
 - Category row: `tag-bar_component is-plain is-compact`.
+
+### Transmission subpages (Digital Media, Gateway, Westar)
+
+- Client wants these compact: sections use `padding-section-xsmall`, inner gaps `margin-top-xtiny` / `margin-top-xxsmall`, photos are plain `photo-strip_image` (3:2 landscape, no `full-height`).
+- Hero: plain text parent line "Transmission & Content Delivery" (`text-size-regular text-weight-semibold text-color-heading text-style-allcaps` in a `margin-bottom-xtiny` wrapper), heading is text only ("AMV DIGITAL MEDIA", no colour-bar logo image), `stage-hero_fade is-subtle`. Done on Digital Media so far.
+- Stacking several utility classes by API needs the combo chain to exist: create empty combos first.
 
 ## Webflow MCP API limits (work-arounds)
 
