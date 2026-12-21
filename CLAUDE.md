@@ -41,6 +41,7 @@ Webflow site "style guide v2" (site id `6ae0d68e35ac2bac3961b43e`), built with C
 | Digital Media | `6b11593839eec1bcf154856a` | `/digital-media` | |
 | Gateway | `6b115e54ec76302bc8b1e779` | `/gateway` | |
 | Westar | `6b115e55ee0b7d872ea4d321` | `/westar` | |
+| Equipment Sales | `6afcc02c08be3d8ec05172db` | `/sales` | Featured Equipment `6afcc02fb8c4a4eb58b662a0` |
 | Style Guide (draft) | `6ae0d69035ac2bac3961b4d1` | `/style-guide` | |
 
 ### Detail template pattern (Mobile Units and Studios)
@@ -69,6 +70,13 @@ Webflow site "style guide v2" (site id `6ae0d68e35ac2bac3961b43e`), built with C
 - Two-column facility table with a 25% first column: `spec-table_row is-narrow-first` (also `spec-table_row is-unstriped is-narrow-first`); bold system names use `spec-table_label text-size-regular text-weight-bold is-soft`.
 - Westar: Common Questions is a plain two-column table, no accordion: `spec-table_component is-plain` > `spec-table_row is-unstriped is-narrow-first` > question `spec-table_value text-size-regular text-weight-semibold` + answer `spec-table_value text-size-regular`. Master Control photo is panoramic: `photo-strip_image is-static`. Hero has the parent line and text heading "AMV WESTAR".
 - Stacking several utility classes by API needs the combo chain to exist: create empty combos first.
+
+### Equipment Sales page pattern
+
+- Featured Products grid: `product_list is-4-col` of `manufacturer_card is-product is-compact`, image `photo-strip_image is-widescreen` (16:9). Tile images are the client's standard 1200 x 750 JPGs with white margin (Drive folder "Featured Products_Tile Images...").
+- Tile order comes from the CMS "Sort Order" number field (collection list sorted ascending); approved order is Tile 1 to 12 from the client's "FEATURED PRODUCTS TILES" doc.
+- Link cards: `sales-link_card is-compact` (5:2). Quote uses `text-size-medium`. Sections use `padding-section-xsmall`, inner gaps `margin-top-xtiny`.
+- Collection list sort by API: `set_settings` key `sort`, JSON `[{"fieldSlug":"sort-order","direction":"ascending"}]`.
 
 ## Webflow MCP API limits (work-arounds)
 
