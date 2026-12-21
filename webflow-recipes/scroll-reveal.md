@@ -1,10 +1,35 @@
-# Scroll animations: wrapper divs + `slide-in-*` classes
+# Scroll animations: removed site-wide (2026-12-21)
 
-**Rule from the client (2026-12-02): every scroll animation is done in the Designer with a wrapper
-div that carries one existing `slide-in-*` class. No scroll animation code.** The earlier
-"Scroll Reveal" script (site head + footer code) was removed on 2026-12-02; do not bring it back.
+**Client decision (2026-12-21): no scroll animations anywhere on the site.** Do not add a
+`slide-in-*` class or any other scroll-into-view animation, in code or in the Designer. Only the
+scroll animations were removed; every other function was kept (see "What was kept").
 
-## How it works
+## What was done on 2026-12-21
+
+- Every `slide-in-*` class was taken off every element: 15 pages plus the Footer and CTA
+  components (243 elements). The wrapper divs were left in place as plain, classless divs, so the
+  layout is unchanged. The `slide-in-*` classes themselves still exist (not deleted), just unused.
+- `webflow-recipes/scroll-animation-restore-map.json` lists every element changed with its classes
+  before and after. To bring an animation back, put the "before" classes back on that element.
+- Hero images that used a combo on top of the animation class (`background-image` +
+  `slide-in-right-400` + `fit-bottom` / `fit-left` / `fit-right`) now use the same combo directly
+  under `background-image` (`.background-image.fit-bottom` 50% 0%, `.fit-left` 0% 50%,
+  `.fit-right` 100% 50%, `.is-small` contain + 100% 50%). Same object-position as before.
+- Home had two wrappers with an element-bound legacy interaction (not class-bound; the API cannot
+  edit those). Each was replaced by a new plain div holding the same `heading-divider_line` child.
+- Checked live on staging at 1440 / 820 / 390: no `slide-in` class in any page, nothing hidden at
+  load, nothing fades while scrolling; tabs, lightbox, hover zoom, mobile menu, navbar and Lenis
+  all still work.
+
+## What was kept (not scroll animations)
+
+- Navbar load animation (site head CSS), Lenis smooth scroll (site head + footer code).
+- Tab-open animations: Floor Plans CSS on the Mobile Units Template, Studios Template tab CSS,
+  the Spec Sheets click interaction (`webflow-recipes/tab-open-slide-in.md`).
+- About hero background fade/zoom on page load.
+- All hover effects below.
+
+## History: how the scroll animations worked (before removal)
 
 Legacy Webflow interactions are bound to classes. Any element with one of these classes slides in
 and fades in (100px, 1s) when it scrolls into view; the number is the delay in ms:
