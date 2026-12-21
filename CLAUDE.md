@@ -40,6 +40,7 @@ Webflow site "style guide v2" (site id `6ae0d68e35ac2bac3961b43e`), built with C
 | Transmission & Delivery | `6afc7ebfd4ebac5a3c7845c4` | `/transmission-delivery` | |
 | Digital Media | `6b11593839eec1bcf154856a` | `/digital-media` | |
 | Gateway | `6b115e54ec76302bc8b1e779` | `/gateway` | |
+| Westar | `6b115e55ee0b7d872ea4d321` | `/westar` | |
 | Style Guide (draft) | `6ae0d69035ac2bac3961b4d1` | `/style-guide` | |
 
 ### Detail template pattern (Mobile Units and Studios)
@@ -66,6 +67,7 @@ Webflow site "style guide v2" (site id `6ae0d68e35ac2bac3961b43e`), built with C
 - Hero: plain text parent line "Transmission & Content Delivery" (`text-size-regular text-weight-semibold text-color-heading text-style-allcaps` in a `margin-bottom-xtiny` wrapper), heading is text only ("AMV DIGITAL MEDIA", no colour-bar logo image), `stage-hero_fade is-subtle`. Done on Digital Media and Gateway (Gateway has no parent line, as in its mockup).
 - Gateway hero framing (shows the Maverick truck): `stage-hero_content is-wide 25 is-tall` (min-height), `background-image-wrapper hero-right is-offset`, `background-image fit-lower`.
 - Two-column facility table with a 25% first column: `spec-table_row is-narrow-first` (also `spec-table_row is-unstriped is-narrow-first`); bold system names use `spec-table_label text-size-regular text-weight-bold is-soft`.
+- Westar: Common Questions is a plain two-column table, no accordion: `spec-table_component is-plain` > `spec-table_row is-unstriped is-narrow-first` > question `spec-table_value text-size-regular text-weight-semibold` + answer `spec-table_value text-size-regular`. Master Control photo is panoramic: `photo-strip_image is-static`. Hero has the parent line and text heading "AMV WESTAR".
 - Stacking several utility classes by API needs the combo chain to exist: create empty combos first.
 
 ## Webflow MCP API limits (work-arounds)
