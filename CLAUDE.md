@@ -42,6 +42,7 @@ Webflow site "style guide v2" (site id `6ae0d68e35ac2bac3961b43e`), built with C
 | Gateway | `6b115e54ec76302bc8b1e779` | `/gateway` | |
 | Westar | `6b115e55ee0b7d872ea4d321` | `/westar` | |
 | Equipment Sales | `6afcc02c08be3d8ec05172db` | `/sales` | Featured Equipment `6afcc02fb8c4a4eb58b662a0` |
+| Authorized Distributor | `6afcbbd32629c9ec552c7162` | `/authorized-distributor` | Manufacturers `6afcbbe136b71b9eb7735608` |
 | Style Guide (draft) | `6ae0d69035ac2bac3961b4d1` | `/style-guide` | |
 
 ### Detail template pattern (Mobile Units and Studios)
@@ -77,6 +78,12 @@ Webflow site "style guide v2" (site id `6ae0d68e35ac2bac3961b43e`), built with C
 - Tile order comes from the CMS "Sort Order" number field (collection list sorted ascending); approved order is Tile 1 to 12 from the client's "FEATURED PRODUCTS TILES" doc.
 - Link cards: `sales-link_card is-compact` (5:2). Quote uses `text-size-medium`. Sections use `padding-section-xsmall`, inner gaps `margin-top-xtiny`.
 - Collection list sort by API: `set_settings` key `sort`, JSON `[{"fieldSlug":"sort-order","direction":"ascending"}]`.
+
+### Authorized Distributor page pattern
+
+- Manufacturer grid: `manufacturer_list is-8-col` (8 columns desktop, 4 tablet, 3 mobile landscape, 2 mobile) of `manufacturer_card is-compact` (fixed 5rem height, no arrow) with `manufacturer_logo is-cover is-compact`. The whole card links to the CMS "Website" (new tab); order comes from CMS "Sort Order".
+- Logo files: tightly cropped, max 600px wide, named `manufacturer-logo-<slug>.png/svg`, alt "<Name> logo". An item without a logo shows its name as text.
+- Section uses `padding-section-xsmall`.
 
 ## Webflow MCP API limits (work-arounds)
 
