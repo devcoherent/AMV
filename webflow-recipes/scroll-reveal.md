@@ -21,13 +21,22 @@ scroll animations were removed; every other function was kept (see "What was kep
   load, nothing fades while scrolling; tabs, lightbox, hover zoom, mobile menu, navbar and Lenis
   all still work.
 
-## What was kept (not scroll animations)
+## Also removed on 2026-12-21 (second request the same day)
 
-- Navbar load animation (site head CSS), Lenis smooth scroll (site head + footer code).
-- Tab-open animations: Floor Plans CSS on the Mobile Units Template, Studios Template tab CSS,
-  the Spec Sheets click interaction (`webflow-recipes/tab-open-slide-in.md`).
-- About hero background fade/zoom on page load.
-- All hover effects below.
+- **Navbar load animation:** the smooth-slide CSS was taken out of the site head. The navbar still
+  has the legacy interaction "Nav load aniamtion" (the API cannot delete it), so the site head now
+  has `.nav_container { transform: none !important; opacity: 1 !important; }` to keep it still.
+  If someone deletes that interaction in the Designer, this CSS can go too.
+- **Tab-open animations:** page head CSS removed from the Mobile Units Template (Floor Plans) and
+  the Studios Template; the interaction "Mobile Unit - Spec Sheets tab slide-in (click)"
+  (`i-d47bf664`) was deleted. The old code is in `tab-open-slide-in.md`.
+- **About hero background fade/zoom:** page head CSS removed from the About page.
+- Checked live at 1440 / 390: navbar and hero do not move or fade on load, tab content appears
+  without animation, tabs / lightbox / hover / mobile menu / Lenis still work.
+
+## What is kept
+
+- Hover effects (below) and Lenis smooth scroll (site head + footer code).
 
 ## History: how the scroll animations worked (before removal)
 

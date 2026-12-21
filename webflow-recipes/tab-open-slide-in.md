@@ -1,5 +1,7 @@
 # Tab Open Slide-In
 
+> **Removed from the site on 2026-12-21** (client wants no animations except hover). The page head CSS and the Spec Sheets interaction were deleted. This file is kept only as a record in case it is wanted again.
+
 Slide-in animation for content inside Webflow tab panes that are hidden on page load.
 
 ## Why

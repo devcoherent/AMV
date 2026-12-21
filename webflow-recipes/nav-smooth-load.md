@@ -1,5 +1,7 @@
 # Nav Smooth Load
 
+> **Removed from the site on 2026-12-21** (client wants no animations except hover). The site head now has `.nav_container { transform: none !important; opacity: 1 !important; }` so the navbar does not move on load. This file is kept only as a record.
+
 Smoother load animation for the navbar (`nav_component` > `nav_container`).
 
 ## Why
