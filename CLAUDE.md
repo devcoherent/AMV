@@ -51,6 +51,14 @@ Webflow site "style guide v2" (site id `6ae0d68e35ac2bac3961b43e`), built with C
 | Manufacturers Template (auto-created, unused) | `6afcbbe136b71b9eb773560e` | `/manufacturer/<slug>` | Manufacturers |
 | Style Guide (draft) | `6ae0d69035ac2bac3961b4d1` | `/style-guide` | |
 
+### Studios Template and Production Spaces: client notes (23 December 2026)
+
+- The client sends one zip per studio (copy, images, mockups); populate the Studios CMS content and images from them and follow the notes inside.
+- Copy must match the supplied documents exactly (the AI mockups contain mistakes). The supplied copy wins over the mockup text.
+- The Production Spaces landing mockup has the wrong imagery: always use the supplied images.
+- The five studio thumbnails are supplied as 880 x 400 WebP (already cropped and compressed): upload them as they are. Thumbnail containers use one consistent 2.2:1 aspect ratio, responsive, object-fit cover (no stretching).
+- Chelsea A tabs 1 and 2 get their own mockups: that layout is the template for all Chelsea stages (A-D). 57th Street stage gets separate mockups later.
+
 ### Detail template pattern (Mobile Units and Studios)
 
 - Hero: `section_stage-hero` > `stage-hero_content` (text box) + `stage-hero_fade` (white gradient into the photo) + `background-image-wrapper hero-right`. Breadcrumb: `breadcrumb_component text-size-regular` > `breadcrumb_list` > `breadcrumb_link text-style-link` / `breadcrumb_divider` / `breadcrumb_current`.
