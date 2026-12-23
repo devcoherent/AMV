@@ -59,6 +59,13 @@ Webflow site "style guide v2" (site id `6ae0d68e35ac2bac3961b43e`), built with C
 - The five studio thumbnails are supplied as 880 x 400 WebP (already cropped and compressed): upload them as they are. Thumbnail containers use one consistent 2.2:1 aspect ratio, responsive, object-fit cover (no stretching).
 - Chelsea A tabs 1 and 2 get their own mockups: that layout is the template for all Chelsea stages (A-D). 57th Street stage gets separate mockups later.
 
+### Studios data and mockup match (23 December 2026, not published)
+
+- Studios CMS (staged, client publishes): thumbnails = supplied tiles converted to 880 x 400 WebP (the supplied files were 1440 x 640 JPG / PNG, not WebP); hero, gallery (approved folder only, hero first), floor plan image + PDF, Spec Sheet PDF = the supplied Tech Specs PDF; Chelsea A-D Location Logo = the Chelsea Television Studios wordmark. Several floor plans per studio: one shown as the image (B 3rd floor, C and D the C/D plan, 57 1st floor), all merged into one PDF. Where the studio sheet and the landing sheet disagree, the studio sheet wins (it matches the Tech Specs DOCX).
+- Production Spaces: supplied hero photo, headline "All NYS Level 2 Qualified", card image wrapper `stage-list_image-wrapper is-wide` (new combo: aspect-ratio 2.2 / 1; base stays 16 / 9), link text "VIEW SPACE". Still different from the mockup: "OUR STUDIOS" heading stays, group heading is text (mockup shows the Chelsea wordmark), cards keep the sheet's 6 lines.
+- Studios Template: h1 `heading-style-h1 text-style-allcaps` (empty chain so the utility stacks), section h2 texts and Tech Specs card h3s (`heading-style-h4 text-style-allcaps`) uppercase like the mockup; Quick Specs order: ..., Support Spaces, Freight Elevator Door Opening (renamed), Freight Elevator, Other Access, Loading Dock, Occupancy; both spec sheet buttons read "Download Tech Specs (PDF)". The Photo Gallery already sits in the Overview pane only.
+- Add `stage-list_image-wrapper is-wide` to the Style Guide pending list.
+
 ### Detail template pattern (Mobile Units and Studios)
 
 - Hero: `section_stage-hero` > `stage-hero_content` (text box) + `stage-hero_fade` (white gradient into the photo) + `background-image-wrapper hero-right`. Breadcrumb: `breadcrumb_component text-size-regular` > `breadcrumb_list` > `breadcrumb_link text-style-link` / `breadcrumb_divider` / `breadcrumb_current`.
