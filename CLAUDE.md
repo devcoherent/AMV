@@ -85,6 +85,8 @@ Webflow site "style guide v2" (site id `6ae0d68e35ac2bac3961b43e`), built with C
 - The API cannot set conditional visibility, so the template embed script hides the new sections when their field is empty (`hide` class), and moves Transmission before Monitoring when Monitoring is filled (KU-C: right after Engineering). It also removes empty rows in the dedicated uplink table only (KU-C Transmitters / HPAs).
 - Format Support shows only on units with Transmission. Maverick, Revolution, Epic, NYLA, Sterling and Zurich also have Format Support data that stays hidden until the client decides. NYLA has two empty B Unit rows (left as is).
 - KU-6 has no drawing yet: the placeholder image `ku-6-floor-plan-coming-soon.png` is in Floor Plan Image and A Unit Floor Plan Image; replace it in the CMS when the drawing arrives. KU-8 intro replaced with the client's text.
+- Eclipse Floor Plans tab (24 December 2026, staged): A Unit, B Unit and Monitor Wall images (SVG) and PDFs replaced with the client's new black and white versions (`Eclipse_*_Unit_*` assets); the A Unit PDF field was empty before. NYLA: the client's zip also holds newer floor plan / monitor wall files, not applied yet (waiting for the user's answer); its six new gallery photos (EIC, AudioRoom, Interior, Engineering, CR, VC) were never supplied.
+- Open (already live, not fixed): Floor Plans tab on phones: units with three cards (seen on Eclipse, Maverick) show B Unit and Monitor Wall side by side, on Eclipse the page scrolls sideways (458px at 390px) and the PDF button text is cut.
 - Open: KU-C Overview says "Axis 4 Ch Encoder", the client's list says "Afinity 4 Channel Encoder".
 
 ### Detail template pattern (Mobile Units and Studios)
