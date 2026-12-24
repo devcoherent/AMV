@@ -70,7 +70,7 @@ Webflow site "style guide v2" (site id `6ae0d68e35ac2bac3961b43e`), built with C
 - Open: the inactive tab border is still Border/primary (mock: light blue, Blue/300). A border colour on a combo would also override the active tab (`.w--current`), so it needs the combo's Current state in the Designer.
 - Add `stage-list_image-wrapper is-wide`, `stage-detail_tabs-menu is-sticky is-compact` and `stage-detail_gallery is-compact` to the Style Guide pending list.
 
-### Mobile listing filters (24 December 2026, not published)
+### Mobile listing filters (24 December 2026, published by the client and checked live: 27 of 27 combinations)
 
 - Client matrix: Type = Production / Uplink, Format = HD / UHD, Body Style = Expando / Straight. All 16 units set in the CMS (staged). New option items: Video Formats HD, UHD; Body Styles Expando. The legacy items (UHD (4K), HD 3G, HD 1.5G, High Dynamic Range / Wide Color Gamut, Single / Double / Triple Expansion, Carry Pack) are no longer used by any unit but were not deleted; the three hidden option lists on `/mobile` are filtered by name (match any) to the approved values and sorted by name, so only those show in the menus.
 - Type filter = multi-reference field "Mobile Type" (API slug `type`), same as Format: Production and Uplink as two separate items. The client wanted the existing field turned into a multi-reference, not an extra field; Webflow cannot convert a field, so the old single reference was deleted and the new one took its name. In the card a nested Collection List (`tag-hide` > `mobile-units_format-list` > `mobile-units_format-item` > `mobile-units_format-text` with `fs-list-field="type"`) sits after the Format one; all three selects use `equal`. Never use a combined item such as "Uplink/Production".
@@ -78,6 +78,14 @@ Webflow site "style guide v2" (site id `6ae0d68e35ac2bac3961b43e`), built with C
 - Mobile Units is at the 60 custom field limit. Sort Order was deleted and recreated with the same numbers (API slug now `sort-order-2`); the `/mobile` list is sorted by name, not by Sort Order.
 - The first option of the Format and Body Style selects resets the filter but reads "Format" / "Body Style"; rename to "All Formats" / "All Body Styles" in the Designer (the API cannot edit select options).
 - Testing Finsweet filters with Playwright: route the blocked cloudfront jQuery to `jquery@3.5.1` from jsdelivr, then the dropdowns fill and filter normally.
+
+### Mobile Units template: extra Spec Sheets sections (24 December 2026, client approved, not published)
+
+- The CMS already held Transmission, RF Package, Monitoring, Net Return, Cable and Format Support, but the template had no sections for them. Added six `spec-sheet_group` blocks (existing classes only) with `data-spec-group` attributes. Order: RF Package, Production, Engineering, Monitoring, Video, Record & Playback, Graphics, Audio, Net Return, Cable, Communications, Transmission, Format Support, Power, Space (matches the spec sheet PDFs).
+- The API cannot set conditional visibility, so the template embed script hides the new sections when their field is empty (`hide` class), and moves Transmission before Monitoring when Monitoring is filled (KU-C: right after Engineering). It also removes empty rows in the dedicated uplink table only (KU-C Transmitters / HPAs).
+- Format Support shows only on units with Transmission. Maverick, Revolution, Epic, NYLA, Sterling and Zurich also have Format Support data that stays hidden until the client decides. NYLA has two empty B Unit rows (left as is).
+- KU-6 has no drawing yet: the placeholder image `ku-6-floor-plan-coming-soon.png` is in Floor Plan Image and A Unit Floor Plan Image; replace it in the CMS when the drawing arrives. KU-8 intro replaced with the client's text.
+- Open: KU-C Overview says "Axis 4 Ch Encoder", the client's list says "Afinity 4 Channel Encoder".
 
 ### Detail template pattern (Mobile Units and Studios)
 
