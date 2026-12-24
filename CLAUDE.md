@@ -73,9 +73,9 @@ Webflow site "style guide v2" (site id `6ae0d68e35ac2bac3961b43e`), built with C
 ### Mobile listing filters (24 December 2026, not published)
 
 - Client matrix: Type = Production / Uplink, Format = HD / UHD, Body Style = Expando / Straight. All 16 units set in the CMS (staged). New option items: Video Formats HD, UHD; Body Styles Expando. The legacy items (UHD (4K), HD 3G, HD 1.5G, High Dynamic Range / Wide Color Gamut, Single / Double / Triple Expansion, Carry Pack) are no longer used by any unit but were not deleted; the three hidden option lists on `/mobile` are filtered by name (match any) to the approved values and sorted by name, so only those show in the menus.
-- Several types per unit: the single-reference Mobile Type keeps "Uplink/Production" and the Type select uses `fs-list-operator="contain"`, so it matches both filters. Format and Body Style stay `equal` ("UHD" contains "HD").
-- Never change the slugs in Mobile Types: the unit template picks its SPECIFICATIONS table from the slug. Meister & NLE uses the item with slug `support`, renamed to "Production (Support)": it shows under Production, and its unit page still shows no spec table (with `production` it would show a table with 6 empty rows). Its Format is empty on purpose.
-- Mobile Units is at the 60 custom field limit: no new field can be added.
+- Type filter = multi-reference field "Type" (`type`, client request: same as Format, Production and Uplink as two separate items). In the card a nested Collection List (`tag-hide` > `mobile-units_format-list` > `mobile-units_format-item` > `mobile-units_format-text` with `fs-list-field="type"`) sits after the Format one; all three selects use `equal`. Never use a combined item such as "Uplink/Production" for the filter.
+- The old single-reference "Mobile Type" stays only for the unit template, which picks its SPECIFICATIONS table from the slug: never change those slugs or this field's values. Meister & NLE: Mobile Type `Support` (no spec table), Type Production, Format empty on purpose.
+- Mobile Units is at the 60 custom field limit. The unused Sort Order field was deleted with the client's approval to make room for Type (cards are sorted by name).
 - The first option of the Format and Body Style selects resets the filter but reads "Format" / "Body Style"; rename to "All Formats" / "All Body Styles" in the Designer (the API cannot edit select options).
 - Testing Finsweet filters with Playwright: route the blocked cloudfront jQuery to `jquery@3.5.1` from jsdelivr, then the dropdowns fill and filter normally.
 
@@ -212,7 +212,7 @@ Webflow site "style guide v2" (site id `6ae0d68e35ac2bac3961b43e`), built with C
 
 ## Webflow MCP API limits (work-arounds)
 
-- A Collection List source cannot be set to a multi-image / multi-reference field: ask the client to set the source in the Designer, then add and bind the child elements.
+- A nested Collection List source can be set to a multi-reference field: `set_settings` key `source`, static_json `{"collectionId":"<referenced collection>","fieldSlug":"<field slug>"}` (worked on 24 December 2026). Multi-image fields: not possible when last tried, ask the client to set the source in the Designer.
 - Elements with CMS bindings fail inside nested builder calls: create them first, then bind with `set_settings`.
 - The builder cannot create a tab link or pane: build a temporary Tabs element, move its 3rd link and pane into the real tabs, then delete the temporary Tabs.
 - Conditional visibility, Lightbox element media and the "Current" state cannot be set by API: ask the client to do these in the Designer.
