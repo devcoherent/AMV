@@ -1,0 +1,563 @@
+{
+ "label": "studios",
+ "action": "list_collection_items",
+ "result": {
+  "items": [
+   {
+    "id": "6af379d0667bc39317acc217",
+    "cmsLocaleId": "6ae506817a8a5ee81592a734",
+    "lastPublished": "2026-12-28T14:17:38.019Z",
+    "lastUpdated": "2026-12-28T13:58:03.440Z",
+    "createdOn": "2026-11-10T20:08:48.933Z",
+    "isArchived": false,
+    "isDraft": false,
+    "fieldData": {
+     "thumbnail-image": {
+      "fileId": "6b2d3807a9036e33dc44090c",
+      "url": "https://cdn.prod.website-files.com/6ae506817a8a5ee81592a735/6b2d3807a9036e33dc44090c_6b2d380760c6e315bdac0af5_Studio_57_Tile.jpeg",
+      "alt": "Studio 57 sound stage"
+     },
+     "hero-image": {
+      "fileId": "6b2bc9725acd5b9e1b74108c",
+      "url": "https://cdn.prod.website-files.com/6ae506817a8a5ee81592a735/6b2bc9725acd5b9e1b74108c_6b2bc9085acd5b9e1b73fe18_studio-57-hero.webp",
+      "alt": "Studio 57 sound stage"
+     },
+     "sort-order": 5,
+     "square-feet": "4,807 sq ft",
+     "intro": "Located in Midtown Manhattan, Studio 57 is a spacious 4,807 sq ft sound stage with extensive technical and production support facilities, ground-floor load-in access, and ample room for large-scale productions.",
+     "virtual-tour-link": "https://mpembed.com/show/?m=UkCKafjbcRZ&mpu=639",
+     "card---dimensions": "101' x 47'6\" x 19' to the lighting grid",
+     "card---load-in-type": "e9ad3b6b60cdf4b60f91516c8d0361d0",
+     "card---load-in": "Ground floor load-in access",
+     "card---support-space": "20,000 sq ft of technical & production support space",
+     "card---offices": "Executive and staff offices available",
+     "card---fiber-satellite": "Outbound fiber and satellite uplink facilities available",
+     "studio-highlights": "<ul><li>4,807 sq ft studio space</li><li>Street level access/double door loading dock</li><li>Control room adjacent to studio</li><li>Outbound fiber and satellite uplink capability</li><li>Host suites, green rooms, and hair/makeup rooms</li><li>Audience holding, conference room and production offices available</li><li>Additional executive and staff offices located in studio building</li></ul>",
+     "floor-plan-image": {
+      "fileId": "6b2bc9735acd5b9e1b74109f",
+      "url": "https://cdn.prod.website-files.com/6ae506817a8a5ee81592a735/6b2bc9735acd5b9e1b74109f_6b2bc90179a05a3262b4b293_Studio_57_1st_FloorPlan.png",
+      "alt": "Studio 57 floor plan, 1st floor"
+     },
+     "spec---total-square-feet": "4,807 sq ft",
+     "spec---ceiling-height": "19’ to Bottom of Grid, 21’ to Top of Grid",
+     "spec---power": "600 AMP, 3 Phase Dimmer System; 100 AMP, 3 Phase Cam Lock Disconnect",
+     "spec---lighting-grid": "Yes, 6 Motorized Grid Pods",
+     "spec---control-room": "Yes",
+     "spec---support-spaces": "20,000 sq ft",
+     "spec---loading-dock": "Yes",
+     "spec---freight-elevator": null,
+     "spec---freight-elevator-door": null,
+     "spec-sheet-pdf": {
+      "fileId": "6b2bc9725acd5b9e1b74109a",
+      "url": "https://cdn.prod.website-files.com/6ae506817a8a5ee81592a735/6b2bc9725acd5b9e1b74109a_6b2bc902e64b13caa60977d2_Studio_57_TechSpecs.pdf",
+      "alt": null
+     },
+     "tech---control-room": "<ul><li>Miranda Multiviewer System</li><li>Sony XVS-7000 Switcher, 5 ME (UHD Capable)</li><li>Ross XPression HD Graphics and Still Store Available</li><li>Autoscript Prompting Available</li><li>2ch HD Studio RF Feeds</li></ul>",
+     "tech---audio": "<ul><li>Studer Vista 9 Audio Console</li><li>Ableton Live Audio Editing and Playback</li><li>Telos Six-Line Talkshow System</li><li>Telos ONE Single-Line Telephone Hybrids</li><li>Shure Axient Digital ADX Series RF Lavs and Handheld Mics</li><li>Sennheiser EW 300 RF IFB</li><li>Custom RF Antenna Distribution for Studio and Support Spaces</li><li>Audience PA w/ Yamaha M7CL and Electro-Voice PA Available</li></ul>",
+     "tech---intercom": "<ul><li>RTS ADAM 136x136 Digital Comms Matrix</li><li>RTS KP-32, KP-96 and KP-12 Keypanels</li><li>RTS TIF Hybrids for Remote PL and IFB over Phone Lines</li><li>Clear-Com FreeSpeak II Wireless PL, 12 Packs (Expands to 25)</li><li>RTS VLink Available for Remote Comms</li></ul>",
+     "tech---cameras": "<ul><li>Sony/Grass Valley Camera Systems</li><li>Various Super 35mm Large Image Camera Options</li><li>FUJINON Studio, ENG and Wide-Angle Lenses</li><li>Vinten Fulmar Peds w/ Vector 70 and 700 Pan Heads</li><li>Sachtler Tripods w/ Wheels</li><li>Stanton Jimmy Jib Triangle, 9’ to 16’</li></ul>",
+     "tech---video-control": "<ul><li>AJA FS4 and FS-HDR Frame Syncs</li><li>FOR-A FA-9100/FA-9500 Frame Sync/Color Correction</li><li>Miranda XVP-1801 Frame Syncs</li></ul>",
+     "tech---record-pb-options": "<ul><li>Wired for 24 Record/Playback Channels w/ 8ch Audio Embed</li><li>Cinedeck ZX Encoding to a Facilis SAN via 10Gb Network</li><li>AJA Ki Pro Racks Available</li><li>EVS and Sony DDR Options</li><li>Media Manager Computer Tied to the Facilis Network</li><li>Facilis Networked to Mezzanine Edit Facilities (Mac and PC)</li></ul>",
+     "tech---routing": "<ul><li>PESA Cheetah 256x256 HD/AES Analog Audio Router w/ Mux and Demux Video Crosspoints</li><li>Miranda Embed/De-Embed</li></ul>",
+     "tech-specs-note": "Lighting inventory available upon request.",
+     "card---size": "4,807 sq ft sound stage",
+     "gallery": [
+      {
+       "fileId": "6b2d3c8182113fff18ab5c6b",
+       "url": "https://cdn.prod.website-files.com/6ae506817a8a5ee81592a735/6b2d3c8182113fff18ab5c6b_6b2d3c7c369f04910b795170_57th_St_ControlRm.webp",
+       "alt": "Studio 57 control room"
+      },
+      {
+       "fileId": "6b2d3c8182113fff18ab5c65",
+       "url": "https://cdn.prod.website-files.com/6ae506817a8a5ee81592a735/6b2d3c8182113fff18ab5c65_6b2d3c7db0ebcedfba02eb53_57th_St_AudioRoom.webp",
+       "alt": "Studio 57 audio room"
+      },
+      {
+       "fileId": "6b2d3c8182113fff18ab5c5f",
+       "url": "https://cdn.prod.website-files.com/6ae506817a8a5ee81592a735/6b2d3c8182113fff18ab5c5f_6b2d3c7d526fd44cffbb6a22_57th_St_SupportSpace1.webp",
+       "alt": "Studio 57 production offices"
+      },
+      {
+       "fileId": "6b2d3c8182113fff18ab5c62",
+       "url": "https://cdn.prod.website-files.com/6ae506817a8a5ee81592a735/6b2d3c8182113fff18ab5c62_6b2d3c7e526fd44cffbb6ab6_57th_St_SupportSpace2.webp",
+       "alt": "Studio 57 reception"
+      },
+      {
+       "fileId": "6b2d3c8182113fff18ab5c68",
+       "url": "https://cdn.prod.website-files.com/6ae506817a8a5ee81592a735/6b2d3c8182113fff18ab5c68_6b2d3c7f1fac516c5e69439c_57th_St_SupportSpace3.webp",
+       "alt": "Studio 57 support space"
+      }
+     ],
+     "spec---dimensions": "101’ x 47’6”",
+     "spec---other-access-door-openings": "Loading Dock Door: 8’ W x 12’ H",
+     "spec---occupancy": "190 Stage, 148 Audience Holding",
+     "card---location-group": "aaf5ef2e5e76012d472bbc4ab10f9a1e",
+     "location-logo": {
+      "fileId": "6b326ada3cce1c907590fcca",
+      "url": "https://cdn.prod.website-files.com/6ae506817a8a5ee81592a735/6b326ada3cce1c907590fcca_AMV_RGB_57Unitel_OneColor_Black.png",
+      "alt": null
+     },
+     "virtual-tour-button-text": "Click here for a Virtual Tour of Studio 57",
+     "floor-plan-pdf": {
+      "fileId": "6b2bc9745acd5b9e1b7410c9",
+      "url": "https://cdn.prod.website-files.com/6ae506817a8a5ee81592a735/6b2bc9745acd5b9e1b7410c9_6b2bc902657641a3473c268a_Studio_57_FloorPlans.pdf",
+      "alt": null
+     },
+     "meta-description": "Studio 57: a 4,807 sq ft sound stage in Midtown Manhattan with ground-floor load-in and technical and production support facilities.",
+     "og-image": {
+      "fileId": "6b2a431c2fe9e2706ca47904",
+      "url": "https://cdn.prod.website-files.com/6ae506817a8a5ee81592a735/6b2a431c2fe9e2706ca47904_6b2a428e54e8b9f448015f69_og-stage-studio-57.jpeg",
+      "alt": null
+     },
+     "name": "Studio 57",
+     "slug": "studio-57"
+    }
+   },
+   {
+    "id": "6af379d0667bc39317acc215",
+    "cmsLocaleId": "6ae506817a8a5ee81592a734",
+    "lastPublished": "2026-12-24T18:39:18.445Z",
+    "lastUpdated": "2026-12-24T16:18:23.132Z",
+    "createdOn": "2026-11-10T20:08:48.523Z",
+    "isArchived": false,
+    "isDraft": false,
+    "fieldData": {
+     "thumbnail-image": {
+      "fileId": "6b2d380620973fd7ea84aa81",
+      "url": "https://cdn.prod.website-files.com/6ae506817a8a5ee81592a735/6b2d380620973fd7ea84aa81_6b2d3806619871ec02337a8d_Chelsea_D_Tile.jpeg",
+      "alt": "Chelsea Studio D sound stage"
+     },
+     "hero-image": {
+      "fileId": "6b2bc9705acd5b9e1b74105d",
+      "url": "https://cdn.prod.website-files.com/6ae506817a8a5ee81592a735/6b2bc9705acd5b9e1b74105d_6b2bc9046f1d2c03c4d5a672_chelsea-d-hero.webp",
+      "alt": "Chelsea Studio D sound stage with hard cyc"
+     },
+     "sort-order": 4,
+     "square-feet": "536 sq ft",
+     "intro": "Studio D is an intimate 536 sq ft sound stage featuring a two-wall hard cyclorama, ideal for interviews, smaller sets, and specialized productions, with convenient ground-floor access and nearby technical support facilities.",
+     "virtual-tour-link": "https://360.virtournyc.com/tour/226-w26-1",
+     "card---dimensions": "29'9\" x 18' x 12'9\" to the lighting grid",
+     "card---load-in-type": "e9ad3b6b60cdf4b60f91516c8d0361d0",
+     "card---load-in": "Ground floor load-in access",
+     "card---support-space": "4,600 sq ft of technical & production support space",
+     "card---offices": "Executive and staff offices available",
+     "card---fiber-satellite": "Outbound fiber and satellite uplink facilities available",
+     "studio-highlights": "<ul><li>536 sq ft studio space</li><li>Control room adjacent to studio</li><li>Outbound fiber and satellite uplink capability</li><li>One hair/makeup room, one production office, and additional space for art/props and crafty/catering</li><li>Two-wall hard cyc</li><li>Street level access</li></ul>",
+     "floor-plan-image": {
+      "fileId": "6b2d45c910d9f92719c12c2e",
+      "url": "https://cdn.prod.website-files.com/6ae506817a8a5ee81592a735/6b2d45c910d9f92719c12c2e_6b2d44d52e4d47e271f74346_Chelsea_D_FloorPlan.png",
+      "alt": "Chelsea Studio D floor plan, 1st floor"
+     },
+     "spec---total-square-feet": "536 sq ft",
+     "spec---ceiling-height": "12’9” to the Grid",
+     "spec---power": "200 AMP, 3 Phase Dimmer; 200 AMP, 3 Phase Cam Lock Disconnect",
+     "spec---lighting-grid": "Yes",
+     "spec---control-room": "Yes",
+     "spec---support-spaces": "4,600 sq ft",
+     "spec---loading-dock": "Street Level Load-In",
+     "spec---freight-elevator": null,
+     "spec---freight-elevator-door": null,
+     "spec-sheet-pdf": {
+      "fileId": "6b2bc9715acd5b9e1b741075",
+      "url": "https://cdn.prod.website-files.com/6ae506817a8a5ee81592a735/6b2bc9715acd5b9e1b741075_6b2bc901e64b13caa60977a4_Chelsea_D_TechSpecs.pdf",
+      "alt": null
+     },
+     "tech---control-room": "<ul><li>Monitor Wall Multiviewer</li><li>vMix System</li><li>Autoscript Prompting Available</li></ul>",
+     "tech---audio": "<ul><li>PreSonus StudioLive 16.4.2 Digital Audio Console</li><li>Gentner Telephone Hybrids</li><li>Multiviewers</li><li>Sennheiser RF Lavs and Handheld Mics</li><li>Lectrosonics RF IFB</li></ul>",
+     "tech---intercom": "<ul><li>RTS ODIN Digital Intercom Matrix (Shared w/ Studio C)</li><li>RTS KP-32 Keypanel (Part of Studio C ODIN System)</li><li>RTS TIF-2000 Hybrids for Remote PL over Phone Lines</li></ul>",
+     "tech---cameras": "<ul><li>Sony/Panasonic/Grass Valley Camera Systems</li><li>FUJINON/Canon Studio, ENG and Wide-Angle Lenses</li><li>2 Studio Pedestals</li><li>Sachtler Tripods w/ Wheels</li></ul>",
+     "tech---video-control": "<ul><li>FOR-A FA-9500 Color Correction</li><li>Harris X50 and X75 Frame Syncs</li><li>Blackmagic Design Teranex 2D</li></ul>",
+     "tech---record-pb-options": "<ul><li>AJA Ki Pro, Cinedeck, EVS, Sony PWS-4500</li><li>Avid NEXIS Available</li></ul>",
+     "tech---routing": null,
+     "tech-specs-note": "Lighting inventory available upon request.",
+     "card---size": "536 sq ft sound stage",
+     "gallery": [
+      {
+       "fileId": "6b2d3c7b369f04910b7950ec",
+       "url": "https://cdn.prod.website-files.com/6ae506817a8a5ee81592a735/6b2d3c7b369f04910b7950ec_6b2d3c76806ad182f2815832_ChelseaD_Current.webp",
+       "alt": "Chelsea Studio D two-wall hard cyc"
+      },
+      {
+       "fileId": "6b2d3c7b369f04910b7950e9",
+       "url": "https://cdn.prod.website-files.com/6ae506817a8a5ee81592a735/6b2d3c7b369f04910b7950e9_6b2d3c77f89a775d1afc5929_Chelsea_D_ControlRoom.webp",
+       "alt": "Chelsea Studio D control room"
+      },
+      {
+       "fileId": "6b2d3c7b369f04910b7950e6",
+       "url": "https://cdn.prod.website-files.com/6ae506817a8a5ee81592a735/6b2d3c7b369f04910b7950e6_6b2d3c7845b8d0975cc6bb4d_ChelseaD_Support.webp",
+       "alt": "Chelsea Studio D green room"
+      },
+      {
+       "fileId": "6b2d3c7b369f04910b7950ef",
+       "url": "https://cdn.prod.website-files.com/6ae506817a8a5ee81592a735/6b2d3c7b369f04910b7950ef_6b2d3c7a45b8d0975cc6bbc7_ChelseaD_Support2.webp",
+       "alt": "Chelsea Studio D production office"
+      }
+     ],
+     "spec---dimensions": "29’9” x 18’",
+     "spec---other-access-door-openings": "26th Street Entrance Door: 3’2” W x 7’ H; Studio D Door 1: 3’4” W x 6’6” H; Studio D Door 2: 2’11” W x 6’11” H",
+     "spec---occupancy": null,
+     "card---location-group": "fe236c690b4191f7e3ccb0af118af82b",
+     "location-logo": {
+      "fileId": "6b2bc96c5acd5b9e1b740fef",
+      "url": "https://cdn.prod.website-files.com/6ae506817a8a5ee81592a735/6b2bc96c5acd5b9e1b740fef_6b2bc90501fbf1ff485a8bfa_chelsea-television-studios-wordmark.png",
+      "alt": "Chelsea Television Studios"
+     },
+     "virtual-tour-button-text": "Click here for a Virtual Tour of Chelsea Studio D",
+     "floor-plan-pdf": {
+      "fileId": "6b2bc9725acd5b9e1b741097",
+      "url": "https://cdn.prod.website-files.com/6ae506817a8a5ee81592a735/6b2bc9725acd5b9e1b741097_6b2bc90101fbf1ff485a89cd_Chelsea_D_FloorPlans.pdf",
+      "alt": null
+     },
+     "meta-description": "Chelsea Studio D: a 536 sq ft sound stage in Manhattan with a two-wall hard cyclorama, suited to interviews, smaller sets and specialized productions.",
+     "og-image": {
+      "fileId": "6b2a431c2fe9e2706ca4790d",
+      "url": "https://cdn.prod.website-files.com/6ae506817a8a5ee81592a735/6b2a431c2fe9e2706ca4790d_6b2a428e54e8b9f448015f54_og-stage-chelsea-d.jpeg",
+      "alt": null
+     },
+     "name": "Chelsea D",
+     "slug": "chelsea-d"
+    }
+   },
+   {
+    "id": "6af379d0667bc39317acc213",
+    "cmsLocaleId": "6ae506817a8a5ee81592a734",
+    "lastPublished": "2026-12-24T15:57:31.580Z",
+    "lastUpdated": "2026-12-24T15:38:41.757Z",
+    "createdOn": "2026-11-10T20:08:48.444Z",
+    "isArchived": false,
+    "isDraft": false,
+    "fieldData": {
+     "thumbnail-image": {
+      "fileId": "6b2d3805f37652ee389587e7",
+      "url": "https://cdn.prod.website-files.com/6ae506817a8a5ee81592a735/6b2d3805f37652ee389587e7_6b2d3804ce67a7f190a1e2a8_Chelsea_C_Tile.jpeg",
+      "alt": "Chelsea Studio C sound stage"
+     },
+     "hero-image": {
+      "fileId": "6b2bc96f5acd5b9e1b741032",
+      "url": "https://cdn.prod.website-files.com/6ae506817a8a5ee81592a735/6b2bc96f5acd5b9e1b741032_6b2bc9035c1100d94a2409a6_chelsea-c-hero.webp",
+      "alt": "Chelsea Studio C sound stage"
+     },
+     "sort-order": 3,
+     "square-feet": "2,113 sq ft",
+     "intro": "Located in the heart of Chelsea, Studio C is a versatile 2,113 sq ft sound stage ideal for small to medium-sized productions, with convenient ground-floor access and dedicated technical and production support facilities.",
+     "virtual-tour-link": "https://360.virtournyc.com/tour/226-w26-1",
+     "card---dimensions": "50' x 42'3\" x 13'7\" to the lighting grid",
+     "card---load-in-type": "e9ad3b6b60cdf4b60f91516c8d0361d0",
+     "card---load-in": "Ground floor load-in access",
+     "card---support-space": "4,600 sq ft of technical & production support space",
+     "card---offices": "Executive and staff offices available",
+     "card---fiber-satellite": "Outbound fiber and satellite uplink facilities available",
+     "studio-highlights": "<ul><li>2,113 sq ft studio space</li><li>Control room adjacent to studio</li><li>Outbound fiber and satellite uplink capability</li><li>Multiple green rooms, wardrobe, hair/makeup, and production offices, plenty of open space for art/props and crafty/catering</li><li>Separate entrance for talent and VIPs</li><li>Street level access</li></ul>",
+     "floor-plan-image": {
+      "fileId": "6b2bc96f5acd5b9e1b741048",
+      "url": "https://cdn.prod.website-files.com/6ae506817a8a5ee81592a735/6b2bc96f5acd5b9e1b741048_6b2bc90164660d015d6ae478_Chelsea_C_D_FloorPlan.png",
+      "alt": "Chelsea Studios C and D floor plan, 1st floor"
+     },
+     "spec---total-square-feet": "2,113 sq ft",
+     "spec---ceiling-height": "13’7” to the Grid",
+     "spec---power": "400 AMP, 3 Phase Grid Dimmer; 200 AMP, 3 Phase Cam Lock Disconnect",
+     "spec---lighting-grid": "Yes",
+     "spec---control-room": "Yes",
+     "spec---support-spaces": "4,600 sq ft",
+     "spec---loading-dock": "Street Level Load-In",
+     "spec---freight-elevator": null,
+     "spec---freight-elevator-door": null,
+     "spec-sheet-pdf": {
+      "fileId": "6b2bc96f5acd5b9e1b74102f",
+      "url": "https://cdn.prod.website-files.com/6ae506817a8a5ee81592a735/6b2bc96f5acd5b9e1b74102f_6b2bc90164660d015d6ae48b_Chelsea_C_TechSpecs.pdf",
+      "alt": null
+     },
+     "tech---control-room": "<ul><li>Monitor Wall Fed by Miranda Kaleido Multiviewer</li><li>Sony MVS Series Switcher</li><li>Ross XPression HD Graphics and Still Store Available</li><li>Autoscript Prompting Available</li></ul>",
+     "tech---audio": "<ul><li>Ableton Live Networkable Audio Playback Available</li><li>Gentner Telephone Hybrids</li><li>Miranda Kaleido-Alto Multiviewers</li><li>Tektronix Audio Metering</li><li>PatchAmp AES and Analog Distribution</li><li>Shure Axient RF Lavs and Handheld Mics</li><li>Sennheiser EW 300 IFBs</li><li>Wireless IFBs</li><li>Custom RF Antenna Distribution for Studio and Support Spaces</li><li>Audience PA w/ Yamaha M7CL and Meyer Sound PA Available</li></ul>",
+     "tech---intercom": "<ul><li>RTS ODIN Matrix</li><li>RTS KP-5032 and KP-32 Keypanels</li><li>RTS TIF Hybrids for Remote PL and IFB over Phone Lines</li><li>Clear-Com Tempest Wireless PL w/ 7 Beltpacks</li><li>RTS VLink Available for Remote Comms</li></ul>",
+     "tech---cameras": "<ul><li>Sony HDC-1500R HD Camera Systems</li><li>FUJINON Studio, ENG and Wide-Angle Lenses</li><li>5 Vinten Fulmar and Teal Pedestals</li></ul>",
+     "tech---video-control": "<ul><li>FOR-A FA-9500 Color Correction</li><li>FOR-A, Teranex, Harris X50 and X75 Frame Syncs</li></ul>",
+     "tech---record-pb-options": "<ul><li>EVS, Cinedeck ZX, HDCAM, AJA Ki Pro</li><li>Custom Digital Workflows Available</li><li>Digital Recorders and Live Streaming Available</li></ul>",
+     "tech---routing": "<ul><li>Sony HDS-X3700 Routing Switcher</li></ul>",
+     "tech-specs-note": "Lighting inventory available upon request.",
+     "card---size": "2,113 sq ft sound stage",
+     "gallery": [
+      {
+       "fileId": "6b2d3c755a67f87bc8c340f2",
+       "url": "https://cdn.prod.website-files.com/6ae506817a8a5ee81592a735/6b2d3c755a67f87bc8c340f2_6b2d3c70ff61fbea0cc7eb11_ChelseaC_Current.webp",
+       "alt": "Chelsea Studio C stage, current configuration"
+      },
+      {
+       "fileId": "6b2d3c755a67f87bc8c340ee",
+       "url": "https://cdn.prod.website-files.com/6ae506817a8a5ee81592a735/6b2d3c755a67f87bc8c340ee_6b2d3c7150a9fbbce25c5877_Chelsea_C_StageSet.webp",
+       "alt": "Chelsea Studio C with a set"
+      },
+      {
+       "fileId": "6b2d3c755a67f87bc8c340f5",
+       "url": "https://cdn.prod.website-files.com/6ae506817a8a5ee81592a735/6b2d3c755a67f87bc8c340f5_6b2d3c72ff61fbea0cc7ebaf_Chelsea_C_ControlRoom.webp",
+       "alt": "Chelsea Studio C control room"
+      },
+      {
+       "fileId": "6b2d3c755a67f87bc8c340f8",
+       "url": "https://cdn.prod.website-files.com/6ae506817a8a5ee81592a735/6b2d3c755a67f87bc8c340f8_6b2d3c722e4d47e271f67a9a_Chelsea_C_DressingRoom.webp",
+       "alt": "Chelsea Studio C dressing room"
+      },
+      {
+       "fileId": "6b2d3c755a67f87bc8c340ff",
+       "url": "https://cdn.prod.website-files.com/6ae506817a8a5ee81592a735/6b2d3c755a67f87bc8c340ff_6b2d3c73dc397e80d8ea88da_ChelseaC_Support.webp",
+       "alt": "Chelsea Studio C green room"
+      },
+      {
+       "fileId": "6b2d3c755a67f87bc8c340fb",
+       "url": "https://cdn.prod.website-files.com/6ae506817a8a5ee81592a735/6b2d3c755a67f87bc8c340fb_6b2d3c745a67f87bc8c340a9_ChelseaC_Support2.webp",
+       "alt": "Chelsea Studio C support space"
+      }
+     ],
+     "spec---dimensions": "50’ x 42’3” (20’ Column to Column)",
+     "spec---other-access-door-openings": "Ground Floor Access",
+     "spec---occupancy": null,
+     "card---location-group": "fe236c690b4191f7e3ccb0af118af82b",
+     "location-logo": {
+      "fileId": "6b2bc96c5acd5b9e1b740fef",
+      "url": "https://cdn.prod.website-files.com/6ae506817a8a5ee81592a735/6b2bc96c5acd5b9e1b740fef_6b2bc90501fbf1ff485a8bfa_chelsea-television-studios-wordmark.png",
+      "alt": "Chelsea Television Studios"
+     },
+     "virtual-tour-button-text": "Click here for a Virtual Tour of Chelsea Studio C",
+     "floor-plan-pdf": {
+      "fileId": "6b2bc9705acd5b9e1b741060",
+      "url": "https://cdn.prod.website-files.com/6ae506817a8a5ee81592a735/6b2bc9705acd5b9e1b741060_6b2bc901ee17443833d406d0_Chelsea_C_D_FloorPlan.pdf",
+      "alt": null
+     },
+     "meta-description": "Chelsea Studio C: a 2,113 sq ft sound stage in Manhattan for small to medium productions, with ground-floor access and technical support facilities.",
+     "og-image": {
+      "fileId": "6b2a431c2fe9e2706ca47942",
+      "url": "https://cdn.prod.website-files.com/6ae506817a8a5ee81592a735/6b2a431c2fe9e2706ca47942_6b2a428d7642f28e4cc8140b_og-stage-chelsea-c.jpeg",
+      "alt": null
+     },
+     "name": "Chelsea C",
+     "slug": "chelsea-c"
+    }
+   },
+   {
+    "id": "6af379d0667bc39317acc211",
+    "cmsLocaleId": "6ae506817a8a5ee81592a734",
+    "lastPublished": "2026-12-24T18:39:18.445Z",
+    "lastUpdated": "2026-12-24T16:04:50.523Z",
+    "createdOn": "2026-11-10T20:08:48.362Z",
+    "isArchived": false,
+    "isDraft": false,
+    "fieldData": {
+     "thumbnail-image": {
+      "fileId": "6b2d3803369c2b5aa9c2ac6a",
+      "url": "https://cdn.prod.website-files.com/6ae506817a8a5ee81592a735/6b2d3803369c2b5aa9c2ac6a_6b2d3802526fd44cffba5c54_Chelsea_B_Tile.png",
+      "alt": "Chelsea Studio B sound stage"
+     },
+     "hero-image": {
+      "fileId": "6b2bc96c5acd5b9e1b740fff",
+      "url": "https://cdn.prod.website-files.com/6ae506817a8a5ee81592a735/6b2bc96c5acd5b9e1b740fff_6b2bc903cb0d66868fcef586_chelsea-b-hero.webp",
+      "alt": "Chelsea Studio B sound stage"
+     },
+     "sort-order": 2,
+     "square-feet": "5,775 sq ft",
+     "intro": "Located in the heart of Chelsea, Studio B is a spacious 5,775 sq ft sound stage with 7,000 sq ft of technical and production support space, featuring convenient freight elevator access, an adjacent control room, and dedicated talent and production facilities.",
+     "virtual-tour-link": "https://360.virtournyc.com/tour/226-w26-1",
+     "card---dimensions": "91'5\" x 63'11\" x 18'6\" to the lighting grid",
+     "card---load-in-type": "9a91e9d7a856de23891deb4e7cb640a3",
+     "card---load-in": "Freight elevator load in access within the studio",
+     "card---support-space": "7,000 sq ft of technical & production support space",
+     "card---offices": "Executive and staff offices available",
+     "card---fiber-satellite": "Outbound fiber and satellite uplink facilities available",
+     "studio-highlights": "<ul><li>5,775 sq ft studio space</li><li>Freight elevator load-in access; passenger elevator access</li><li>Control room adjacent to studio</li><li>Outbound fiber and satellite uplink capability</li><li>Multiple green rooms, wardrobe, hair/makeup, host suite, production offices, as well as additional open space for art/props and crafty/catering</li><li>Host suite on stage floor</li><li>Separate entrance for talent and VIPs</li><li>Audience holding area</li></ul>",
+     "floor-plan-image": {
+      "fileId": "6b2bc96d5acd5b9e1b741009",
+      "url": "https://cdn.prod.website-files.com/6ae506817a8a5ee81592a735/6b2bc96d5acd5b9e1b741009_6b2bc9008bc889fecf502efe_Chelsea_B_3rd_FloorPlan.png",
+      "alt": "Chelsea Studio B floor plan, 3rd floor"
+     },
+     "spec---total-square-feet": "5,775 sq ft",
+     "spec---ceiling-height": "18’6” to the Grid",
+     "spec---power": "Two 600 AMP, 3 Phase to Dimmer System; Two 400 AMP, 3 Phase Cam Lock Tie-Ins; Three 200 AMP, 3 Phase Cam Lock Tie-Ins",
+     "spec---lighting-grid": "Yes",
+     "spec---control-room": "Yes",
+     "spec---support-spaces": "7,000 sq ft",
+     "spec---loading-dock": "Yes",
+     "spec---freight-elevator": "Interior: 7’5” W x 17’ D x 13’ H",
+     "spec---freight-elevator-door": "7’ W x 7’ H",
+     "spec-sheet-pdf": {
+      "fileId": "6b2bc96d5acd5b9e1b741005",
+      "url": "https://cdn.prod.website-files.com/6ae506817a8a5ee81592a735/6b2bc96d5acd5b9e1b741005_6b2bc9016946b10743f42e6c_Chelsea_B_TechSpecs.pdf",
+      "alt": null
+     },
+     "tech---control-room": "<ul><li>Monitor Wall Fed by Miranda Kaleido Multiviewer</li><li>Sony MVS-8000G Switcher, 4 ME w/ 4ch DME and Frame Memory</li><li>Ross XPression HD Graphics and Still Store Available</li><li>Autoscript Prompting Available</li></ul>",
+     "tech---audio": "<ul><li>Studer Vista 8 Console w/ SCore Live</li><li>Vista Mix Audio Mixing and MADI I/O</li><li>Ableton Live Networkable Audio Playback Available</li><li>Gentner Telephone Hybrids</li><li>Miranda Kaleido-Alto Multiviewers</li><li>Tektronix Audio Metering</li><li>PatchAmp AES and Analog Distribution</li><li>Shure Axient Digital w/ ADX1M Bodypacks</li><li>14 Total RF Lavs or Handheld Mics</li><li>Sennheiser EW 300 IFBs</li><li>Custom RF Antenna Distribution for Studio and Support Spaces</li><li>Audience PA w/ Yamaha M7CL and Meyer Sound PA Available</li></ul>",
+     "tech---intercom": "<ul><li>RTS ODIN Digital Comms Matrix</li><li>RTS KP-5032, KP-4016 and KP-32 Keypanels</li><li>RTS TIF Hybrids for Remote PL and IFB over Phone Lines</li><li>Clear-Com FreeSpeak II Wireless PL (20 Beltpacks Total)</li><li>RTS VLink Available for Remote Comms</li></ul>",
+     "tech---cameras": "<ul><li>Sony/Grass Valley Camera Systems</li><li>FUJINON/Canon Studio, ENG and Wide-Angle Lenses</li><li>Vinten Quattro and Fulmar Peds</li><li>Sachtler Tripods w/ Wheels</li><li>Stanton Jimmy Jib Triangle, 9’ to 18’</li></ul>",
+     "tech---video-control": "<ul><li>FOR-A FA-9500 Color Correction</li><li>FOR-A, Teranex, Harris X50 and X75 Frame Syncs</li></ul>",
+     "tech---record-pb-options": "<ul><li>EVS, Cinedeck ZX, AJA Ki Pro, Sony PWS-4500</li><li>Custom Digital Workflows Available</li><li>Digital Recording System and Live Streaming</li></ul>",
+     "tech---routing": "<ul><li>PESA Cheetah 256x256 HD/AES Analog Audio Router w/ Mux and Demux Video Crosspoints</li></ul>",
+     "tech-specs-note": "Lighting inventory available upon request.",
+     "card---size": "5,775 sq ft sound stage",
+     "gallery": [
+      {
+       "fileId": "6b2d3c6ff89a775d1afc564a",
+       "url": "https://cdn.prod.website-files.com/6ae506817a8a5ee81592a735/6b2d3c6ff89a775d1afc564a_6b2d3c6c40d192bd5ce440c1_ChelseaB_Current.webp",
+       "alt": "Chelsea Studio B stage, current configuration"
+      },
+      {
+       "fileId": "6b2d3c6ff89a775d1afc5650",
+       "url": "https://cdn.prod.website-files.com/6ae506817a8a5ee81592a735/6b2d3c6ff89a775d1afc5650_6b2d3c6d48a939994112113a_Chelsea_B_ControlRoom.webp",
+       "alt": "Chelsea Studio B control room"
+      },
+      {
+       "fileId": "6b2d3c6ff89a775d1afc564d",
+       "url": "https://cdn.prod.website-files.com/6ae506817a8a5ee81592a735/6b2d3c6ff89a775d1afc564d_6b2d3c6e76e5da8313d3f122_Chelsea_B_Audio.webp",
+       "alt": "Chelsea Studio B audio room"
+      }
+     ],
+     "spec---dimensions": "91’5” x 63’11”",
+     "spec---other-access-door-openings": null,
+     "spec---occupancy": "150",
+     "card---location-group": "fe236c690b4191f7e3ccb0af118af82b",
+     "location-logo": {
+      "fileId": "6b2bc96c5acd5b9e1b740fef",
+      "url": "https://cdn.prod.website-files.com/6ae506817a8a5ee81592a735/6b2bc96c5acd5b9e1b740fef_6b2bc90501fbf1ff485a8bfa_chelsea-television-studios-wordmark.png",
+      "alt": "Chelsea Television Studios"
+     },
+     "virtual-tour-button-text": "Click here for a Virtual Tour of Chelsea Studio B",
+     "floor-plan-pdf": {
+      "fileId": "6b2bc96d5acd5b9e1b741019",
+      "url": "https://cdn.prod.website-files.com/6ae506817a8a5ee81592a735/6b2bc96d5acd5b9e1b741019_6b2bc901a8406f968e59aa34_Chelsea_B_FloorPlans.pdf",
+      "alt": null
+     },
+     "meta-description": "Chelsea Studio B: a 5,775 sq ft sound stage in Manhattan with 7,000 sq ft of support space, freight elevator access and an adjacent control room.",
+     "og-image": {
+      "fileId": "6b2d2ba4cc6cbed00b715e64",
+      "url": "https://cdn.prod.website-files.com/6ae506817a8a5ee81592a735/6b2d2ba4cc6cbed00b715e64_ChelseaB_HERO.png",
+      "alt": null
+     },
+     "name": "Chelsea B",
+     "slug": "chelsea-b"
+    }
+   },
+   {
+    "id": "6af379d0667bc39317acc20f",
+    "cmsLocaleId": "6ae506817a8a5ee81592a734",
+    "lastPublished": "2026-12-24T15:38:41.734Z",
+    "lastUpdated": "2026-12-24T15:52:12.546Z",
+    "createdOn": "2026-11-10T20:08:48.272Z",
+    "isArchived": false,
+    "isDraft": true,
+    "fieldData": {
+     "thumbnail-image": {
+      "fileId": "6b2d380250a9fbbce25b9a1d",
+      "url": "https://cdn.prod.website-files.com/6ae506817a8a5ee81592a735/6b2d380250a9fbbce25b9a1d_6b2d3801f318986c8eb0409a_Chelsea_A_Tile.jpeg",
+      "alt": "Chelsea Studio A sound stage"
+     },
+     "hero-image": {
+      "fileId": "6b1027bd6802e9458ff9f271",
+      "url": "https://cdn.prod.website-files.com/6ae506817a8a5ee81592a735/6b1027bd6802e9458ff9f271_6b1027958016d652f5871e57_Chelsea_A_HERO.png",
+      "alt": "Chelsea Studio A sound stage with LED volume"
+     },
+     "sort-order": 1,
+     "square-feet": "8,200 sq ft",
+     "intro": "Studio A—located in the heart of Chelsea—is an expansive 8,200 sq ft Sound Stage with an equivalent amount of Technical & Production support space.",
+     "virtual-tour-link": "https://360.virtournyc.com/tour/amv-studio-a",
+     "card---dimensions": "95'7\" x 85'7\" x 19'5\" to the catwalk",
+     "card---load-in-type": "9a91e9d7a856de23891deb4e7cb640a3",
+     "card---load-in": "Freight elevator adjacent to the studio",
+     "card---support-space": "Equivalent technical & production support space",
+     "card---offices": "Executive and staff offices available",
+     "card---fiber-satellite": "Outbound fiber and satellite uplink facilities available",
+     "studio-highlights": "<ul><li>8,200 sq ft studio space</li><li>Freight elevator load-in access; passenger elevator access</li><li>Control room adjacent to studio</li><li>Outbound fiber and satellite uplink capability</li><li>Multiple green rooms, wardrobe, hair/makeup, host suite, production offices, plenty of open space for art/props and crafty/catering</li><li>Audience holding area</li><li>Separate entrance for talent and VIPs</li></ul>",
+     "floor-plan-image": {
+      "fileId": "6b2973872abcae76f34a11b0",
+      "url": "https://cdn.prod.website-files.com/6ae506817a8a5ee81592a735/6b2973872abcae76f34a11b0_6b2973496c32cc5988a95da0_Chelsea_A_FloorPlan_approved.png",
+      "alt": "Chelsea Studio A floor plan"
+     },
+     "spec---total-square-feet": "8,200 sq ft",
+     "spec---ceiling-height": "19’5” to the Catwalk, 22’10” to the Grid",
+     "spec---power": "Three 600 AMP, 3 Phase Dimmer Feeds; Two 200 AMP, 3 Phase Cam Lock Disconnects",
+     "spec---lighting-grid": "Yes",
+     "spec---control-room": "Yes",
+     "spec---support-spaces": "Equivalent to Stage Size",
+     "spec---loading-dock": "Yes",
+     "spec---freight-elevator": "Interior: 7’5” W x 17’ D x 13’ H",
+     "spec---freight-elevator-door": "7’ W x 6’8” H",
+     "spec-sheet-pdf": {
+      "fileId": "6b2d3fab2aeacb53f8c59f66",
+      "url": "https://cdn.prod.website-files.com/6ae506817a8a5ee81592a735/6b2d3fab2aeacb53f8c59f66_Chelsea_A_TechSpecs.pdf",
+      "alt": null
+     },
+     "tech---control-room": "<ul><li>Monitor Wall Fed by Miranda Kaleido Multiviewer</li><li>Sony MVS-8000G Switcher, 3 ME w/ 4ch DME and Frame Memory</li><li>Ross XPression HD Graphics and Still Store Available</li><li>Autoscript Prompting Available</li></ul>",
+     "tech---audio": "<ul><li>Studer Vista 8 Console w/ SCore Live</li><li>Vista Mix Audio Mixing and MADI I/O</li><li>Ableton Live Networkable Audio Playback Available</li><li>Gentner Telephone Hybrids</li><li>Miranda Kaleido-Alto Multiviewers</li><li>Tektronix Audio Metering</li><li>PatchAmp AES and Analog Distribution</li><li>Shure Axient Digital w/ ADX1M Bodypacks</li><li>16 Total RF Lavs or Handheld Mics</li><li>4 Sennheiser EW G4 Wireless</li><li>2 Phonak Wireless Earpiece IFBs</li><li>Custom RF Antenna Distribution for Studio and Support Spaces</li><li>Audience PA w/ Yamaha M7CL and Meyer Sound PA Available</li></ul>",
+     "tech---intercom": "<ul><li>RTS ODIN Comms Matrix</li><li>RTS KP-5032, KP-4016 and KP-32 Keypanels</li><li>4 RTS TIF Hybrids for Remote PL and IFB over Phone Lines</li><li>Clear-Com FreeSpeak II Wireless PL (20 Beltpacks Total)</li><li>RTS VLink Available for Remote Comms</li></ul>",
+     "tech---cameras": "<ul><li>Sony/Grass Valley Camera Systems</li><li>FUJINON/Canon Studio, ENG and Wide-Angle Lenses</li><li>Vinten Quattro and Fulmar Peds</li><li>Sachtler Tripods w/ Wheels</li><li>Stanton Jimmy Jib Triangle, 9’ to 16’</li></ul>",
+     "tech---video-control": "<ul><li>FOR-A FA-9500 Color Correction</li><li>FOR-A, Teranex, Harris X50 and X75 Frame Syncs</li></ul>",
+     "tech---record-pb-options": "<ul><li>EVS, Cinedeck ZX, AJA Ki Pro, Sony PWS-4500</li><li>Custom Digital Workflows Available</li><li>Avid NEXIS or Facilis Storage Systems</li></ul>",
+     "tech---routing": "<ul><li>PESA Cheetah 256x256 HD/AES Analog Audio Router w/ Mux and Demux Video Crosspoints</li></ul>",
+     "tech-specs-note": "Lighting inventory available upon request.",
+     "card---size": "8,200 sq ft sound stage",
+     "gallery": [
+      {
+       "fileId": "6b2d3c6b007b5da3413a8991",
+       "url": "https://cdn.prod.website-files.com/6ae506817a8a5ee81592a735/6b2d3c6b007b5da3413a8991_6b2d3c64526fd44cffbb6173_Chelsea_A_1.webp",
+       "alt": "Chelsea Studio A stage, wide view"
+      },
+      {
+       "fileId": "6b2d3c6b007b5da3413a89a5",
+       "url": "https://cdn.prod.website-files.com/6ae506817a8a5ee81592a735/6b2d3c6b007b5da3413a89a5_6b2d3c648671387bbf339e7c_Chelsea_A_2.webp",
+       "alt": "Chelsea Studio A stage floor"
+      },
+      {
+       "fileId": "6b2d3c6b007b5da3413a899b",
+       "url": "https://cdn.prod.website-files.com/6ae506817a8a5ee81592a735/6b2d3c6b007b5da3413a899b_6b2d3c65f37652ee389672a9_Chelsea_A_Stage.webp",
+       "alt": "Chelsea Studio A stage"
+      },
+      {
+       "fileId": "6b2d3c6b007b5da3413a89ac",
+       "url": "https://cdn.prod.website-files.com/6ae506817a8a5ee81592a735/6b2d3c6b007b5da3413a89ac_6b2d3c66fd1e72eb2d3d739d_Chelsea_A_ControlRoom.webp",
+       "alt": "Chelsea Studio A control room"
+      },
+      {
+       "fileId": "6b2d3c6b007b5da3413a89a8",
+       "url": "https://cdn.prod.website-files.com/6ae506817a8a5ee81592a735/6b2d3c6b007b5da3413a89a8_6b2d3c67106a6bd032256cf6_Chelsea_A_CR.webp",
+       "alt": "Chelsea Studio A control room monitor wall"
+      },
+      {
+       "fileId": "6b2d3c6b007b5da3413a89af",
+       "url": "https://cdn.prod.website-files.com/6ae506817a8a5ee81592a735/6b2d3c6b007b5da3413a89af_6b2d3c6831993b0885d6e09e_Chelsea_A_Support.webp",
+       "alt": "Chelsea Studio A dressing room"
+      },
+      {
+       "fileId": "6b2d3c6b007b5da3413a89b5",
+       "url": "https://cdn.prod.website-files.com/6ae506817a8a5ee81592a735/6b2d3c6b007b5da3413a89b5_6b2d3c6a31db329eb7406e5e_ChelseaA_conference.webp",
+       "alt": "Chelsea Studio A conference and green room"
+      }
+     ],
+     "spec---dimensions": "95’7” x 85’7”",
+     "spec---other-access-door-openings": null,
+     "spec---occupancy": "175",
+     "card---location-group": "fe236c690b4191f7e3ccb0af118af82b",
+     "location-logo": {
+      "fileId": "6b2bc96c5acd5b9e1b740fef",
+      "url": "https://cdn.prod.website-files.com/6ae506817a8a5ee81592a735/6b2bc96c5acd5b9e1b740fef_6b2bc90501fbf1ff485a8bfa_chelsea-television-studios-wordmark.png",
+      "alt": "Chelsea Television Studios"
+     },
+     "virtual-tour-button-text": "Click here for a Virtual Tour of Chelsea Studio A",
+     "floor-plan-pdf": {
+      "fileId": "6b2973872abcae76f34a11b8",
+      "url": "https://cdn.prod.website-files.com/6ae506817a8a5ee81592a735/6b2973872abcae76f34a11b8_6b29734a8598438a84a784ce_Chelsea_A_FloorPlan.pdf",
+      "alt": null
+     },
+     "meta-description": "Chelsea Studio A is an 8,200 sq ft sound stage in Chelsea, Manhattan, with matching technical and production support space. View specs and floor plan.",
+     "og-image": {
+      "fileId": "6b2a431c2fe9e2706ca4793b",
+      "url": "https://cdn.prod.website-files.com/6ae506817a8a5ee81592a735/6b2a431c2fe9e2706ca4793b_6b2a428d00a76bffea74bdd8_og-stage-chelsea-a.jpeg",
+      "alt": null
+     },
+     "name": "Chelsea A",
+     "slug": "chelsea-a"
+    }
+   }
+  ],
+  "pagination": {
+   "limit": 100,
+   "offset": 0,
+   "total": 5
+  }
+ }
+}

@@ -70,6 +70,8 @@ Webflow site "style guide v2" (site id `6ae0d68e35ac2bac3961b43e`), built with C
 - Open: the inactive tab border is still Border/primary (mock: light blue, Blue/300). A border colour on a combo would also override the active tab (`.w--current`), so it needs the combo's Current state in the Designer.
 - Add `stage-list_image-wrapper is-wide`, `stage-detail_tabs-menu is-sticky is-compact` and `stage-detail_gallery is-compact` to the Style Guide pending list.
 
+- Backup before the next Chelsea A / Studios Template changes (28 December 2026): Webflow site backup `6b32be121e5ec37683ee7c93` ("Before Chelsea A / Studios Template changes - 28 Dec 2026"; restoring it rolls back the whole site) plus copies in `webflow-backups/2026-12-28-studios-template/` (CMS items, element tree, live HTML and CSS) for undoing single changes.
+
 ### Mobile listing filters (24 December 2026, published by the client and checked live: 27 of 27 combinations)
 
 - Client matrix: Type = Production / Uplink, Format = HD / UHD, Body Style = Expando / Straight. All 16 units set in the CMS (staged). New option items: Video Formats HD, UHD; Body Styles Expando. The legacy items (UHD (4K), HD 3G, HD 1.5G, High Dynamic Range / Wide Color Gamut, Single / Double / Triple Expansion, Carry Pack) are no longer used by any unit but were not deleted; the three hidden option lists on `/mobile` are filtered by name (match any) to the approved values and sorted by name, so only those show in the menus.

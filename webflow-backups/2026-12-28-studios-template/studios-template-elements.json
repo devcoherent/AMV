@@ -1,0 +1,4467 @@
+{
+ "label": "tree",
+ "action": "get_all_elements",
+ "result": [
+  {
+   "status": "success",
+   "message": "Elements tree loaded",
+   "data": {
+    "id": {
+     "component": "6af379570dad849b03220882",
+     "element": "6af379570dad849b0322088a"
+    },
+    "type": "Body",
+    "children": [
+     {
+      "id": {
+       "component": "6af379570dad849b03220882",
+       "element": "0d30238b-c349-6df4-b5d7-52f460ff84c8"
+      },
+      "type": "Block",
+      "styleNames": [
+       "page-wrapper"
+      ],
+      "settings": {
+       "tag": "div",
+       "visibility": true,
+       "block": {
+        "tag": "div"
+       }
+      },
+      "children": [
+       {
+        "id": {
+         "component": "6af379570dad849b03220882",
+         "element": "0d30238b-c349-6df4-b5d7-52f460ff84c9"
+        },
+        "type": "ComponentInstance",
+        "instanceDetails": {
+         "type": "ComponentInstance",
+         "id": "709063bf-aea1-1613-5cbe-999d793afe35",
+         "name": "Global / Styles",
+         "props": [],
+         "slots": []
+        }
+       },
+       {
+        "id": {
+         "component": "6af379570dad849b03220882",
+         "element": "0d30238b-c349-6df4-b5d7-52f460ff84ca"
+        },
+        "type": "ComponentInstance",
+        "instanceDetails": {
+         "type": "ComponentInstance",
+         "id": "ec6e4d25-0e0f-3d8d-f3f4-879144d9109a",
+         "name": "Navbar_component",
+         "props": [],
+         "slots": []
+        }
+       },
+       {
+        "id": {
+         "component": "6af379570dad849b03220882",
+         "element": "0d30238b-c349-6df4-b5d7-52f460ff84cb"
+        },
+        "type": "Block",
+        "styleNames": [
+         "main-wrapper"
+        ],
+        "settings": {
+         "tag": "main",
+         "visibility": true,
+         "block": {
+          "tag": "main"
+         }
+        },
+        "children": [
+         {
+          "id": {
+           "component": "6af379570dad849b03220882",
+           "element": "0d30238b-c349-6df4-b5d7-52f460ff84cc"
+          },
+          "type": "Block",
+          "styleNames": [
+           "section_stage-hero"
+          ],
+          "settings": {
+           "tag": "section",
+           "visibility": true,
+           "block": {
+            "tag": "section"
+           }
+          },
+          "children": [
+           {
+            "id": {
+             "component": "6af379570dad849b03220882",
+             "element": "0d30238b-c349-6df4-b5d7-52f460ff84cd"
+            },
+            "type": "Block",
+            "styleNames": [
+             "padding-global"
+            ],
+            "settings": {
+             "tag": "div",
+             "visibility": true,
+             "block": {
+              "tag": "div"
+             }
+            },
+            "children": [
+             {
+              "id": {
+               "component": "6af379570dad849b03220882",
+               "element": "0d30238b-c349-6df4-b5d7-52f460ff84ce"
+              },
+              "type": "Block",
+              "styleNames": [
+               "container-large"
+              ],
+              "settings": {
+               "tag": "div",
+               "visibility": true,
+               "block": {
+                "tag": "div"
+               }
+              },
+              "children": [
+               {
+                "id": {
+                 "component": "6af379570dad849b03220882",
+                 "element": "0d30238b-c349-6df4-b5d7-52f460ff84cf"
+                },
+                "type": "Block",
+                "styleNames": [
+                 "stage-hero_content",
+                 "background-color-alternate"
+                ],
+                "settings": {
+                 "tag": "div",
+                 "visibility": true,
+                 "block": {
+                  "tag": "div"
+                 }
+                },
+                "children": [
+                 {
+                  "id": {
+                   "component": "6af379570dad849b03220882",
+                   "element": "0d30238b-c349-6df4-b5d7-52f460ff84d0"
+                  },
+                  "type": "Block",
+                  "styleNames": [
+                   "padding-section-small"
+                  ],
+                  "settings": {
+                   "tag": "div",
+                   "visibility": true,
+                   "block": {
+                    "tag": "div"
+                   }
+                  },
+                  "children": [
+                   {
+                    "id": {
+                     "component": "6af379570dad849b03220882",
+                     "element": "b25aad8b-29ea-242a-c198-eaa02b9f4e7d"
+                    },
+                    "type": "Block",
+                    "settings": {
+                     "tag": "div",
+                     "visibility": true,
+                     "block": {
+                      "tag": "div"
+                     }
+                    },
+                    "children": [
+                     {
+                      "id": {
+                       "component": "6af379570dad849b03220882",
+                       "element": "90e8c1f1-dedc-4138-57e4-c2936ef17164"
+                      },
+                      "type": "Block",
+                      "styleNames": [
+                       "breadcrumb_component",
+                       "text-size-regular"
+                      ],
+                      "settings": {
+                       "tag": "div",
+                       "visibility": true,
+                       "block": {
+                        "tag": "div"
+                       }
+                      },
+                      "children": [
+                       {
+                        "id": {
+                         "component": "6af379570dad849b03220882",
+                         "element": "8196c614-9fa4-b113-a28a-4cb589feb91b"
+                        },
+                        "type": "Block",
+                        "styleNames": [
+                         "breadcrumb_list"
+                        ],
+                        "settings": {
+                         "tag": "div",
+                         "visibility": true,
+                         "block": {
+                          "tag": "div"
+                         }
+                        },
+                        "children": [
+                         {
+                          "id": {
+                           "component": "6af379570dad849b03220882",
+                           "element": "ae93560c-5b29-0a06-abab-15f44b542943"
+                          },
+                          "type": "Link",
+                          "styleNames": [
+                           "breadcrumb_link",
+                           "text-style-link"
+                          ],
+                          "settings": {
+                           "visibility": true,
+                           "link": {
+                            "linkType": "page",
+                            "pageId": "6ae0d69035ac2bac3961b4cc"
+                           }
+                          },
+                          "children": [
+                           {
+                            "id": {
+                             "component": "6af379570dad849b03220882",
+                             "element": "4b4eee6b-6cfc-afe7-0600-f6e6e37c7ed7"
+                            },
+                            "type": "String",
+                            "textContent": "Home"
+                           }
+                          ]
+                         },
+                         {
+                          "id": {
+                           "component": "6af379570dad849b03220882",
+                           "element": "16aa7d57-bc4b-164c-5a4d-c218c3dcdb30"
+                          },
+                          "type": "Block",
+                          "styleNames": [
+                           "breadcrumb_divider"
+                          ],
+                          "settings": {
+                           "tag": "div",
+                           "visibility": true,
+                           "block": {
+                            "tag": "div"
+                           }
+                          },
+                          "children": [
+                           {
+                            "id": {
+                             "component": "6af379570dad849b03220882",
+                             "element": "a1eeab52-65b6-273a-b4b4-541ebded6d28"
+                            },
+                            "type": "String",
+                            "textContent": ">"
+                           }
+                          ]
+                         },
+                         {
+                          "id": {
+                           "component": "6af379570dad849b03220882",
+                           "element": "d90214bf-34f2-b2ac-feb2-2659f5b9da2a"
+                          },
+                          "type": "Link",
+                          "styleNames": [
+                           "breadcrumb_link",
+                           "text-style-link"
+                          ],
+                          "settings": {
+                           "visibility": true,
+                           "link": {
+                            "linkType": "page",
+                            "pageId": "6af377896c7676999e8ec1dd"
+                           }
+                          },
+                          "children": [
+                           {
+                            "id": {
+                             "component": "6af379570dad849b03220882",
+                             "element": "4475b5c6-52e1-64b4-8310-75c82f2cd32b"
+                            },
+                            "type": "String",
+                            "textContent": "Production Spaces"
+                           }
+                          ]
+                         },
+                         {
+                          "id": {
+                           "component": "6af379570dad849b03220882",
+                           "element": "d6890a63-4d46-c1ac-8711-6a90ce312756"
+                          },
+                          "type": "Block",
+                          "styleNames": [
+                           "breadcrumb_divider"
+                          ],
+                          "settings": {
+                           "tag": "div",
+                           "visibility": true,
+                           "block": {
+                            "tag": "div"
+                           }
+                          },
+                          "children": [
+                           {
+                            "id": {
+                             "component": "6af379570dad849b03220882",
+                             "element": "727f3f47-1338-a635-cd79-42679817edf0"
+                            },
+                            "type": "String",
+                            "textContent": ">"
+                           }
+                          ]
+                         },
+                         {
+                          "id": {
+                           "component": "6af379570dad849b03220882",
+                           "element": "a1432fbb-5621-a3c8-5b27-900eaee84493"
+                          },
+                          "type": "Block",
+                          "styleNames": [
+                           "breadcrumb_current"
+                          ],
+                          "settings": {
+                           "tag": "div",
+                           "visibility": true,
+                           "block": {
+                            "tag": "div"
+                           }
+                          }
+                         }
+                        ]
+                       }
+                      ]
+                     }
+                    ]
+                   },
+                   {
+                    "id": {
+                     "component": "6af379570dad849b03220882",
+                     "element": "0a2116d4-973a-be3c-bfc7-818c4cccb1ca"
+                    },
+                    "type": "Image",
+                    "styleNames": [
+                     "stage-hero_logo"
+                    ],
+                    "settings": {
+                     "visibility": true
+                    }
+                   },
+                   {
+                    "id": {
+                     "component": "6af379570dad849b03220882",
+                     "element": "cafd6d3a-428e-54d1-16e3-e729f0fa427b"
+                    },
+                    "type": "ComponentInstance",
+                    "instanceDetails": {
+                     "type": "ComponentInstance",
+                     "id": "075aec1a-6057-bdc7-0eb5-600193a7a58a",
+                     "name": "Spacer",
+                     "props": [
+                      {
+                       "propId": "40b90888-064a-1249-b281-608e6a586b90",
+                       "value": "f81a2a65-d203-5030-e897-0591c3fa2e97",
+                       "hasOverride": true,
+                       "name": "Variant"
+                      }
+                     ],
+                     "slots": []
+                    }
+                   },
+                   {
+                    "id": {
+                     "component": "6af379570dad849b03220882",
+                     "element": "96904002-64c2-d53f-d396-9d34eb004d8d"
+                    },
+                    "type": "Block",
+                    "settings": {
+                     "tag": "div",
+                     "visibility": true,
+                     "block": {
+                      "tag": "div"
+                     }
+                    },
+                    "children": [
+                     {
+                      "id": {
+                       "component": "6af379570dad849b03220882",
+                       "element": "0d30238b-c349-6df4-b5d7-52f460ff84d1"
+                      },
+                      "type": "ComponentInstance",
+                      "instanceDetails": {
+                       "type": "ComponentInstance",
+                       "id": "00dc9fd7-5290-be39-0616-fd2af49581bf",
+                       "name": "Hero_accent-line",
+                       "props": [
+                        {
+                         "propId": "a5df43d3-5502-fe6e-48e2-ac66702d4144",
+                         "value": "base",
+                         "hasOverride": false,
+                         "name": "Variant"
+                        }
+                       ],
+                       "slots": []
+                      }
+                     }
+                    ]
+                   },
+                   {
+                    "id": {
+                     "component": "6af379570dad849b03220882",
+                     "element": "0d30238b-c349-6df4-b5d7-52f460ff84d2"
+                    },
+                    "type": "ComponentInstance",
+                    "instanceDetails": {
+                     "type": "ComponentInstance",
+                     "id": "075aec1a-6057-bdc7-0eb5-600193a7a58a",
+                     "name": "Spacer",
+                     "props": [
+                      {
+                       "propId": "40b90888-064a-1249-b281-608e6a586b90",
+                       "value": "f81a2a65-d203-5030-e897-0591c3fa2e97",
+                       "hasOverride": true,
+                       "name": "Variant"
+                      }
+                     ],
+                     "slots": []
+                    }
+                   },
+                   {
+                    "id": {
+                     "component": "6af379570dad849b03220882",
+                     "element": "575a9675-db60-1dea-af11-b7450c9c61b6"
+                    },
+                    "type": "Block",
+                    "settings": {
+                     "tag": "div",
+                     "visibility": true,
+                     "block": {
+                      "tag": "div"
+                     }
+                    },
+                    "children": [
+                     {
+                      "id": {
+                       "component": "6af379570dad849b03220882",
+                       "element": "0d30238b-c349-6df4-b5d7-52f460ff84d3"
+                      },
+                      "type": "Heading",
+                      "styleNames": [
+                       "heading-style-h1",
+                       "text-style-allcaps"
+                      ],
+                      "settings": {
+                       "tag": "h1",
+                       "visibility": true,
+                       "headingLevel": 1
+                      }
+                     }
+                    ]
+                   },
+                   {
+                    "id": {
+                     "component": "6af379570dad849b03220882",
+                     "element": "0d30238b-c349-6df4-b5d7-52f460ff84d5"
+                    },
+                    "type": "ComponentInstance",
+                    "instanceDetails": {
+                     "type": "ComponentInstance",
+                     "id": "075aec1a-6057-bdc7-0eb5-600193a7a58a",
+                     "name": "Spacer",
+                     "props": [
+                      {
+                       "propId": "40b90888-064a-1249-b281-608e6a586b90",
+                       "value": "f81a2a65-d203-5030-e897-0591c3fa2e97",
+                       "hasOverride": true,
+                       "name": "Variant"
+                      }
+                     ],
+                     "slots": []
+                    }
+                   },
+                   {
+                    "id": {
+                     "component": "6af379570dad849b03220882",
+                     "element": "08df13df-b98a-4c49-92a0-89d80942f9ef"
+                    },
+                    "type": "Block",
+                    "settings": {
+                     "tag": "div",
+                     "visibility": true,
+                     "block": {
+                      "tag": "div"
+                     }
+                    },
+                    "children": [
+                     {
+                      "id": {
+                       "component": "6af379570dad849b03220882",
+                       "element": "0d30238b-c349-6df4-b5d7-52f460ff84d6"
+                      },
+                      "type": "Block",
+                      "styleNames": [
+                       "heading-style-h2",
+                       "text-color-blue"
+                      ],
+                      "settings": {
+                       "tag": "div",
+                       "visibility": true,
+                       "block": {
+                        "tag": "div"
+                       }
+                      }
+                     }
+                    ]
+                   },
+                   {
+                    "id": {
+                     "component": "6af379570dad849b03220882",
+                     "element": "0d30238b-c349-6df4-b5d7-52f460ff84d8"
+                    },
+                    "type": "ComponentInstance",
+                    "instanceDetails": {
+                     "type": "ComponentInstance",
+                     "id": "075aec1a-6057-bdc7-0eb5-600193a7a58a",
+                     "name": "Spacer",
+                     "props": [
+                      {
+                       "propId": "40b90888-064a-1249-b281-608e6a586b90",
+                       "value": "f81a2a65-d203-5030-e897-0591c3fa2e97",
+                       "hasOverride": true,
+                       "name": "Variant"
+                      }
+                     ],
+                     "slots": []
+                    }
+                   },
+                   {
+                    "id": {
+                     "component": "6af379570dad849b03220882",
+                     "element": "ef7fd330-35bc-0915-f445-545b40511c6c"
+                    },
+                    "type": "Block",
+                    "settings": {
+                     "tag": "div",
+                     "visibility": true,
+                     "block": {
+                      "tag": "div"
+                     }
+                    },
+                    "children": [
+                     {
+                      "id": {
+                       "component": "6af379570dad849b03220882",
+                       "element": "0d30238b-c349-6df4-b5d7-52f460ff84d9"
+                      },
+                      "type": "Paragraph",
+                      "styleNames": [
+                       "text-size-regular",
+                       "text-color-primary"
+                      ],
+                      "settings": {
+                       "visibility": true
+                      }
+                     }
+                    ]
+                   },
+                   {
+                    "id": {
+                     "component": "6af379570dad849b03220882",
+                     "element": "4ada3bfe-5191-21be-4bbe-ec6340437af2"
+                    },
+                    "type": "ComponentInstance",
+                    "instanceDetails": {
+                     "type": "ComponentInstance",
+                     "id": "075aec1a-6057-bdc7-0eb5-600193a7a58a",
+                     "name": "Spacer",
+                     "props": [
+                      {
+                       "propId": "40b90888-064a-1249-b281-608e6a586b90",
+                       "value": "c021abf7-fab7-4f5f-d54c-17b140e444a9",
+                       "hasOverride": true,
+                       "name": "Variant"
+                      }
+                     ],
+                     "slots": []
+                    }
+                   },
+                   {
+                    "id": {
+                     "component": "6af379570dad849b03220882",
+                     "element": "f7304b15-408d-2565-e592-8e5a664973ce"
+                    },
+                    "type": "Block",
+                    "settings": {
+                     "tag": "div",
+                     "visibility": true,
+                     "block": {
+                      "tag": "div"
+                     }
+                    },
+                    "children": [
+                     {
+                      "id": {
+                       "component": "6af379570dad849b03220882",
+                       "element": "fcb6ef5d-2f16-c5cb-070e-bfbb9fda4141"
+                      },
+                      "type": "Link",
+                      "styleNames": [
+                       "button",
+                       "is-flex"
+                      ],
+                      "attributes": {
+                       "target": "_blank",
+                       "rel": "noopener"
+                      },
+                      "settings": {
+                       "visibility": true
+                      },
+                      "children": [
+                       {
+                        "id": {
+                         "component": "6af379570dad849b03220882",
+                         "element": "799d764c-6aa7-ef11-f547-ef42447d58a6"
+                        },
+                        "type": "Block",
+                        "styleNames": [
+                         "display-inline-flex",
+                         "align-center",
+                         "gap-xtiny"
+                        ],
+                        "settings": {
+                         "tag": "div",
+                         "visibility": true,
+                         "block": {
+                          "tag": "div"
+                         }
+                        },
+                        "children": [
+                         {
+                          "id": {
+                           "component": "6af379570dad849b03220882",
+                           "element": "d10afecd-6111-357e-100d-f3d940bb6344"
+                          },
+                          "type": "Block",
+                          "styleNames": [
+                           "text-size-regular"
+                          ],
+                          "settings": {
+                           "tag": "div",
+                           "visibility": true,
+                           "block": {
+                            "tag": "div"
+                           }
+                          }
+                         },
+                         {
+                          "id": {
+                           "component": "6af379570dad849b03220882",
+                           "element": "b71cffaa-0bc0-8c83-d490-c9acf5a100a5"
+                          },
+                          "type": "DOM",
+                          "styleNames": [
+                           "icon-1x1-small"
+                          ],
+                          "attributes": {
+                           "xmlns": "http://www.w3.org/2000/svg",
+                           "width": "100%",
+                           "viewBox": "0 0 16 16",
+                           "fill": "none"
+                          },
+                          "settings": {
+                           "tag": "svg",
+                           "visibility": true,
+                           "dom": {
+                            "tag": "svg"
+                           }
+                          },
+                          "children": [
+                           {
+                            "id": {
+                             "component": "6af379570dad849b03220882",
+                             "element": "963b089f-4231-dc64-1eea-3ca844b5efe4"
+                            },
+                            "type": "DOM",
+                            "attributes": {
+                             "d": "M14 6V2H10M14 2L7.5 8.5M12 9.5V14H2V4H6.5",
+                             "stroke-width": "1.5",
+                             "stroke": "currentColor"
+                            },
+                            "settings": {
+                             "tag": "path",
+                             "visibility": true,
+                             "dom": {
+                              "tag": "path"
+                             }
+                            }
+                           }
+                          ]
+                         }
+                        ]
+                       }
+                      ]
+                     }
+                    ]
+                   }
+                  ]
+                 },
+                 {
+                  "id": {
+                   "component": "6af379570dad849b03220882",
+                   "element": "1182b79d-a8f7-0ef1-cd1d-7459385e2d22"
+                  },
+                  "type": "Block",
+                  "styleNames": [
+                   "stage-hero_fade",
+                   "is-subtle"
+                  ],
+                  "settings": {
+                   "tag": "div",
+                   "visibility": true,
+                   "block": {
+                    "tag": "div"
+                   }
+                  }
+                 }
+                ]
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "id": {
+             "component": "6af379570dad849b03220882",
+             "element": "0d30238b-c349-6df4-b5d7-52f460ff84db"
+            },
+            "type": "Block",
+            "styleNames": [
+             "background-image-wrapper",
+             "hero-right"
+            ],
+            "settings": {
+             "tag": "div",
+             "visibility": true,
+             "block": {
+              "tag": "div"
+             }
+            },
+            "children": [
+             {
+              "id": {
+               "component": "6af379570dad849b03220882",
+               "element": "0d30238b-c349-6df4-b5d7-52f460ff84dc"
+              },
+              "type": "Image",
+              "styleNames": [
+               "background-image"
+              ],
+              "settings": {
+               "visibility": true
+              }
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "id": {
+           "component": "6af379570dad849b03220882",
+           "element": "0d30238b-c349-6df4-b5d7-52f460ff84dd"
+          },
+          "type": "Block",
+          "styleNames": [
+           "section_stage-detail"
+          ],
+          "settings": {
+           "tag": "section",
+           "visibility": true,
+           "block": {
+            "tag": "section"
+           }
+          },
+          "children": [
+           {
+            "id": {
+             "component": "6af379570dad849b03220882",
+             "element": "0d30238b-c349-6df4-b5d7-52f460ff84de"
+            },
+            "type": "Block",
+            "styleNames": [
+             "padding-section-small",
+             "p-less-for-mobile"
+            ],
+            "settings": {
+             "tag": "div",
+             "visibility": true,
+             "block": {
+              "tag": "div"
+             }
+            },
+            "children": [
+             {
+              "id": {
+               "component": "6af379570dad849b03220882",
+               "element": "0d30238b-c349-6df4-b5d7-52f460ff84df"
+              },
+              "type": "Block",
+              "styleNames": [
+               "padding-global"
+              ],
+              "settings": {
+               "tag": "div",
+               "visibility": true,
+               "block": {
+                "tag": "div"
+               }
+              },
+              "children": [
+               {
+                "id": {
+                 "component": "6af379570dad849b03220882",
+                 "element": "0d30238b-c349-6df4-b5d7-52f460ff84e0"
+                },
+                "type": "Block",
+                "styleNames": [
+                 "container-large"
+                ],
+                "settings": {
+                 "tag": "div",
+                 "visibility": true,
+                 "block": {
+                  "tag": "div"
+                 }
+                },
+                "children": [
+                 {
+                  "id": {
+                   "component": "6af379570dad849b03220882",
+                   "element": "d4d11f6a-328e-dbbe-d16a-04cd8ea1c24d"
+                  },
+                  "type": "HtmlEmbed",
+                  "settings": {
+                   "visibility": true
+                  }
+                 },
+                 {
+                  "id": {
+                   "component": "6af379570dad849b03220882",
+                   "element": "1702bfa0-8752-18e7-2aa3-cb341523c2e9"
+                  },
+                  "type": "TabsWrapper",
+                  "styleNames": [
+                   "stage-detail_tabs"
+                  ],
+                  "settings": {
+                   "visibility": true
+                  },
+                  "children": [
+                   {
+                    "id": {
+                     "component": "6af379570dad849b03220882",
+                     "element": "1702bfa0-8752-18e7-2aa3-cb341523c2ea"
+                    },
+                    "type": "TabsMenu",
+                    "styleNames": [
+                     "stage-detail_tabs-menu",
+                     "is-sticky",
+                     "is-compact"
+                    ],
+                    "settings": {
+                     "visibility": true
+                    },
+                    "children": [
+                     {
+                      "id": {
+                       "component": "6af379570dad849b03220882",
+                       "element": "1702bfa0-8752-18e7-2aa3-cb341523c2eb"
+                      },
+                      "type": "TabsLink",
+                      "styleNames": [
+                       "stage-detail_tab-link",
+                       "is-wide",
+                       "border-radius-small"
+                      ],
+                      "settings": {
+                       "visibility": true
+                      },
+                      "children": [
+                       {
+                        "id": {
+                         "component": "6af379570dad849b03220882",
+                         "element": "1702bfa0-8752-18e7-2aa3-cb341523c2ec"
+                        },
+                        "type": "Block",
+                        "styleNames": [
+                         "text-size-regular",
+                         "text-weight-bold"
+                        ],
+                        "settings": {
+                         "tag": "div",
+                         "visibility": true,
+                         "block": {
+                          "tag": "div"
+                         }
+                        },
+                        "children": [
+                         {
+                          "id": {
+                           "component": "6af379570dad849b03220882",
+                           "element": "18e48db4-7aea-887b-10c1-e3e36f46c943"
+                          },
+                          "type": "String",
+                          "textContent": "Overview"
+                         }
+                        ]
+                       }
+                      ]
+                     },
+                     {
+                      "id": {
+                       "component": "6af379570dad849b03220882",
+                       "element": "1702bfa0-8752-18e7-2aa3-cb341523c2ee"
+                      },
+                      "type": "TabsLink",
+                      "styleNames": [
+                       "stage-detail_tab-link",
+                       "is-wide",
+                       "border-radius-small"
+                      ],
+                      "settings": {
+                       "visibility": true
+                      },
+                      "children": [
+                       {
+                        "id": {
+                         "component": "6af379570dad849b03220882",
+                         "element": "1702bfa0-8752-18e7-2aa3-cb341523c2ef"
+                        },
+                        "type": "Block",
+                        "styleNames": [
+                         "text-size-regular",
+                         "text-weight-bold"
+                        ],
+                        "settings": {
+                         "tag": "div",
+                         "visibility": true,
+                         "block": {
+                          "tag": "div"
+                         }
+                        },
+                        "children": [
+                         {
+                          "id": {
+                           "component": "6af379570dad849b03220882",
+                           "element": "8d977904-07eb-ca20-2f98-3f9903703309"
+                          },
+                          "type": "String",
+                          "textContent": "Tech Specs"
+                         }
+                        ]
+                       }
+                      ]
+                     }
+                    ]
+                   },
+                   {
+                    "id": {
+                     "component": "6af379570dad849b03220882",
+                     "element": "1702bfa0-8752-18e7-2aa3-cb341523c2f4"
+                    },
+                    "type": "TabsContent",
+                    "styleNames": [
+                     "stage-detail_tabs-content"
+                    ],
+                    "settings": {
+                     "tag": "div",
+                     "visibility": true
+                    },
+                    "children": [
+                     {
+                      "id": {
+                       "component": "6af379570dad849b03220882",
+                       "element": "1702bfa0-8752-18e7-2aa3-cb341523c2f5"
+                      },
+                      "type": "TabsPane",
+                      "styleNames": [
+                       "stage-detail_tab-pane"
+                      ],
+                      "settings": {
+                       "visibility": true
+                      },
+                      "children": [
+                       {
+                        "id": {
+                         "component": "6af379570dad849b03220882",
+                         "element": "626b952f-8602-45db-b470-f94fae724da8"
+                        },
+                        "type": "Block",
+                        "styleNames": [
+                         "stage-detail_overview-grid",
+                         "is-stretch"
+                        ],
+                        "settings": {
+                         "tag": "div",
+                         "visibility": true,
+                         "block": {
+                          "tag": "div"
+                         }
+                        },
+                        "children": [
+                         {
+                          "id": {
+                           "component": "6af379570dad849b03220882",
+                           "element": "808ea6a0-4076-f16c-290e-8bfc8e7d991b"
+                          },
+                          "type": "Block",
+                          "styleNames": [
+                           "stage-overview-content"
+                          ],
+                          "settings": {
+                           "tag": "div",
+                           "visibility": true,
+                           "block": {
+                            "tag": "div"
+                           }
+                          },
+                          "children": [
+                           {
+                            "id": {
+                             "component": "6af379570dad849b03220882",
+                             "element": "4b55beb6-f3a4-41e4-b5b3-498ecb311cfd"
+                            },
+                            "type": "Block",
+                            "settings": {
+                             "tag": "div",
+                             "visibility": true,
+                             "block": {
+                              "tag": "div"
+                             }
+                            },
+                            "children": [
+                             {
+                              "id": {
+                               "component": "6af379570dad849b03220882",
+                               "element": "6a159a26-8bc1-9348-86c8-e7c833eee173"
+                              },
+                              "type": "Heading",
+                              "styleNames": [
+                               "heading-style-h2",
+                               "text-color-electric-blue"
+                              ],
+                              "settings": {
+                               "tag": "h2",
+                               "visibility": true,
+                               "headingLevel": 2
+                              },
+                              "children": [
+                               {
+                                "id": {
+                                 "component": "6af379570dad849b03220882",
+                                 "element": "2ec2e1d9-539d-6034-d4f0-9b92fd98baef"
+                                },
+                                "type": "String",
+                                "textContent": "STUDIO HIGHLIGHTS"
+                               }
+                              ]
+                             }
+                            ]
+                           },
+                           {
+                            "id": {
+                             "component": "6af379570dad849b03220882",
+                             "element": "0a286b4e-2b86-db84-9912-0152d5338c08"
+                            },
+                            "type": "ComponentInstance",
+                            "instanceDetails": {
+                             "type": "ComponentInstance",
+                             "id": "075aec1a-6057-bdc7-0eb5-600193a7a58a",
+                             "name": "Spacer",
+                             "props": [
+                              {
+                               "propId": "40b90888-064a-1249-b281-608e6a586b90",
+                               "value": "25d21016-83d5-2591-92ab-ad0ab2f080fa",
+                               "hasOverride": true,
+                               "name": "Variant"
+                              }
+                             ],
+                             "slots": []
+                            }
+                           },
+                           {
+                            "id": {
+                             "component": "6af379570dad849b03220882",
+                             "element": "d3243b5e-ac2d-48bf-9bf5-d012de330f2c"
+                            },
+                            "type": "Block",
+                            "settings": {
+                             "tag": "div",
+                             "visibility": true,
+                             "block": {
+                              "tag": "div"
+                             }
+                            },
+                            "children": [
+                             {
+                              "id": {
+                               "component": "6af379570dad849b03220882",
+                               "element": "17d122f9-1461-8510-a438-94710e415141"
+                              },
+                              "type": "ComponentInstance",
+                              "instanceDetails": {
+                               "type": "ComponentInstance",
+                               "id": "00dc9fd7-5290-be39-0616-fd2af49581bf",
+                               "name": "Hero_accent-line",
+                               "props": [
+                                {
+                                 "propId": "a5df43d3-5502-fe6e-48e2-ac66702d4144",
+                                 "value": "base",
+                                 "hasOverride": false,
+                                 "name": "Variant"
+                                }
+                               ],
+                               "slots": []
+                              }
+                             }
+                            ]
+                           },
+                           {
+                            "id": {
+                             "component": "6af379570dad849b03220882",
+                             "element": "8ebb6198-1a58-aea1-d72b-6af7712c6b2e"
+                            },
+                            "type": "Block",
+                            "settings": {
+                             "tag": "div",
+                             "visibility": true,
+                             "block": {
+                              "tag": "div"
+                             }
+                            },
+                            "children": [
+                             {
+                              "id": {
+                               "component": "6af379570dad849b03220882",
+                               "element": "691261be-916f-07a1-bba5-a54aba48fa2c"
+                              },
+                              "type": "Block",
+                              "styleNames": [
+                               "margin-top-small"
+                              ],
+                              "settings": {
+                               "tag": "div",
+                               "visibility": true,
+                               "block": {
+                                "tag": "div"
+                               }
+                              },
+                              "children": [
+                               {
+                                "id": {
+                                 "component": "6af379570dad849b03220882",
+                                 "element": "2563685f-ea10-204d-813a-3482ebda6249"
+                                },
+                                "type": "RichText",
+                                "styleNames": [
+                                 "text-rich-text"
+                                ],
+                                "settings": {
+                                 "tag": "div",
+                                 "visibility": true
+                                }
+                               }
+                              ]
+                             }
+                            ]
+                           }
+                          ]
+                         },
+                         {
+                          "id": {
+                           "component": "6af379570dad849b03220882",
+                           "element": "9ec88dff-84e3-117a-84b1-2339ce2a7d04"
+                          },
+                          "type": "Block",
+                          "styleNames": [
+                           "stage-detail_overview-column",
+                           "is-divided",
+                           "is-soft"
+                          ],
+                          "settings": {
+                           "tag": "div",
+                           "visibility": true,
+                           "block": {
+                            "tag": "div"
+                           }
+                          },
+                          "children": [
+                           {
+                            "id": {
+                             "component": "6af379570dad849b03220882",
+                             "element": "78895f04-9cb3-7cb2-199f-9ef8c94b752c"
+                            },
+                            "type": "Heading",
+                            "styleNames": [
+                             "heading-style-h2",
+                             "text-color-electric-blue"
+                            ],
+                            "settings": {
+                             "tag": "h2",
+                             "visibility": true,
+                             "headingLevel": 2
+                            },
+                            "children": [
+                             {
+                              "id": {
+                               "component": "6af379570dad849b03220882",
+                               "element": "1d24a5fe-f7a0-380a-3259-30f02363755a"
+                              },
+                              "type": "String",
+                              "textContent": "FLOOR PLAN"
+                             }
+                            ]
+                           },
+                           {
+                            "id": {
+                             "component": "6af379570dad849b03220882",
+                             "element": "21319fd5-7298-9bec-27d8-bdb34c755b0c"
+                            },
+                            "type": "ComponentInstance",
+                            "instanceDetails": {
+                             "type": "ComponentInstance",
+                             "id": "075aec1a-6057-bdc7-0eb5-600193a7a58a",
+                             "name": "Spacer",
+                             "props": [
+                              {
+                               "propId": "40b90888-064a-1249-b281-608e6a586b90",
+                               "value": "25d21016-83d5-2591-92ab-ad0ab2f080fa",
+                               "hasOverride": true,
+                               "name": "Variant"
+                              }
+                             ],
+                             "slots": []
+                            }
+                           },
+                           {
+                            "id": {
+                             "component": "6af379570dad849b03220882",
+                             "element": "454056f4-8242-fba6-bbe9-8a7ba16a76d7"
+                            },
+                            "type": "ComponentInstance",
+                            "instanceDetails": {
+                             "type": "ComponentInstance",
+                             "id": "00dc9fd7-5290-be39-0616-fd2af49581bf",
+                             "name": "Hero_accent-line",
+                             "props": [
+                              {
+                               "propId": "a5df43d3-5502-fe6e-48e2-ac66702d4144",
+                               "value": "base",
+                               "hasOverride": false,
+                               "name": "Variant"
+                              }
+                             ],
+                             "slots": []
+                            }
+                           },
+                           {
+                            "id": {
+                             "component": "6af379570dad849b03220882",
+                             "element": "df4ff214-e47e-27bc-b019-31842f5fed91"
+                            },
+                            "type": "Block",
+                            "styleNames": [
+                             "margin-top-small"
+                            ],
+                            "settings": {
+                             "tag": "div",
+                             "visibility": true,
+                             "block": {
+                              "tag": "div"
+                             }
+                            },
+                            "children": [
+                             {
+                              "id": {
+                               "component": "6af379570dad849b03220882",
+                               "element": "01a476a2-a847-4492-8530-53d6687963b3"
+                              },
+                              "type": "Image",
+                              "styleNames": [
+                               "stage-detail_floor-plan",
+                               "is-plain"
+                              ],
+                              "settings": {
+                               "visibility": true,
+                               "altText": "Studio floor plan"
+                              }
+                             }
+                            ]
+                           },
+                           {
+                            "id": {
+                             "component": "6af379570dad849b03220882",
+                             "element": "4fec6cb2-84df-c510-7808-c2a5d7c3e612"
+                            },
+                            "type": "Block",
+                            "styleNames": [
+                             "stage-detail_floor-plan-actions"
+                            ],
+                            "settings": {
+                             "tag": "div",
+                             "visibility": true,
+                             "block": {
+                              "tag": "div"
+                             }
+                            },
+                            "children": [
+                             {
+                              "id": {
+                               "component": "6af379570dad849b03220882",
+                               "element": "fe36461d-783e-2303-d319-af6d59e324eb"
+                              },
+                              "type": "Link",
+                              "styleNames": [
+                               "button",
+                               "is-flex"
+                              ],
+                              "attributes": {
+                               "target": "_blank",
+                               "rel": "noopener",
+                               "data-hide-if-empty": "link"
+                              },
+                              "settings": {
+                               "visibility": true
+                              },
+                              "children": [
+                               {
+                                "id": {
+                                 "component": "6af379570dad849b03220882",
+                                 "element": "409c319c-4557-ba42-acea-89fcca5bcdcb"
+                                },
+                                "type": "Block",
+                                "styleNames": [
+                                 "display-inline-flex",
+                                 "align-center",
+                                 "gap-xtiny"
+                                ],
+                                "settings": {
+                                 "tag": "div",
+                                 "visibility": true,
+                                 "block": {
+                                  "tag": "div"
+                                 }
+                                },
+                                "children": [
+                                 {
+                                  "id": {
+                                   "component": "6af379570dad849b03220882",
+                                   "element": "64ae3bfb-10e8-ee30-cbaa-ae16d8967ab5"
+                                  },
+                                  "type": "DOM",
+                                  "styleNames": [
+                                   "icon-1x1-small"
+                                  ],
+                                  "attributes": {
+                                   "xmlns": "http://www.w3.org/2000/svg",
+                                   "width": "100%",
+                                   "viewBox": "0 0 16 16",
+                                   "fill": "none",
+                                   "aria-hidden": "true"
+                                  },
+                                  "settings": {
+                                   "tag": "svg",
+                                   "visibility": true,
+                                   "dom": {
+                                    "tag": "svg"
+                                   }
+                                  },
+                                  "children": [
+                                   {
+                                    "id": {
+                                     "component": "6af379570dad849b03220882",
+                                     "element": "cbba92c3-94d3-06a4-56d7-da2691b162b1"
+                                    },
+                                    "type": "DOM",
+                                    "attributes": {
+                                     "d": "M8 2V11M8 11L4.5 7.5M8 11L11.5 7.5M2.5 14H13.5",
+                                     "stroke-width": "1.5",
+                                     "stroke": "currentColor"
+                                    },
+                                    "settings": {
+                                     "tag": "path",
+                                     "visibility": true,
+                                     "dom": {
+                                      "tag": "path"
+                                     }
+                                    }
+                                   }
+                                  ]
+                                 },
+                                 {
+                                  "id": {
+                                   "component": "6af379570dad849b03220882",
+                                   "element": "3ce5da03-9122-2419-2978-a667015f6474"
+                                  },
+                                  "type": "Block",
+                                  "styleNames": [
+                                   "text-size-regular"
+                                  ],
+                                  "settings": {
+                                   "tag": "div",
+                                   "visibility": true,
+                                   "block": {
+                                    "tag": "div"
+                                   }
+                                  },
+                                  "children": [
+                                   {
+                                    "id": {
+                                     "component": "6af379570dad849b03220882",
+                                     "element": "3ce5da03-9122-2419-2978-a667015f6475"
+                                    },
+                                    "type": "String",
+                                    "textContent": "Download Floor Plan (PDF)"
+                                   }
+                                  ]
+                                 }
+                                ]
+                               }
+                              ]
+                             }
+                            ]
+                           }
+                          ]
+                         },
+                         {
+                          "id": {
+                           "component": "6af379570dad849b03220882",
+                           "element": "fbdad5cc-d401-4fb3-d85d-d4105944886e"
+                          },
+                          "type": "Block",
+                          "styleNames": [
+                           "stage-detail_overview-column",
+                           "is-divided",
+                           "is-soft"
+                          ],
+                          "settings": {
+                           "tag": "div",
+                           "visibility": true,
+                           "block": {
+                            "tag": "div"
+                           }
+                          },
+                          "children": [
+                           {
+                            "id": {
+                             "component": "6af379570dad849b03220882",
+                             "element": "b1b3efc4-435c-243c-9486-55c4e7ef0a2b"
+                            },
+                            "type": "Block",
+                            "settings": {
+                             "tag": "div",
+                             "visibility": true,
+                             "block": {
+                              "tag": "div"
+                             }
+                            },
+                            "children": [
+                             {
+                              "id": {
+                               "component": "6af379570dad849b03220882",
+                               "element": "9560357c-7dd0-5158-45b5-81f4274b2f0b"
+                              },
+                              "type": "Heading",
+                              "styleNames": [
+                               "heading-style-h2",
+                               "text-color-electric-blue"
+                              ],
+                              "settings": {
+                               "tag": "h2",
+                               "visibility": true,
+                               "headingLevel": 2
+                              },
+                              "children": [
+                               {
+                                "id": {
+                                 "component": "6af379570dad849b03220882",
+                                 "element": "ca474e28-4868-5aec-5b09-1a2f5dbc9fe6"
+                                },
+                                "type": "String",
+                                "textContent": "QUICK SPECS"
+                               }
+                              ]
+                             }
+                            ]
+                           },
+                           {
+                            "id": {
+                             "component": "6af379570dad849b03220882",
+                             "element": "eb49e6f1-53f5-2eb0-55c2-42349402fb1e"
+                            },
+                            "type": "ComponentInstance",
+                            "instanceDetails": {
+                             "type": "ComponentInstance",
+                             "id": "075aec1a-6057-bdc7-0eb5-600193a7a58a",
+                             "name": "Spacer",
+                             "props": [
+                              {
+                               "propId": "40b90888-064a-1249-b281-608e6a586b90",
+                               "value": "25d21016-83d5-2591-92ab-ad0ab2f080fa",
+                               "hasOverride": true,
+                               "name": "Variant"
+                              }
+                             ],
+                             "slots": []
+                            }
+                           },
+                           {
+                            "id": {
+                             "component": "6af379570dad849b03220882",
+                             "element": "ded34b24-c950-832b-3c99-5ce9ccf521ac"
+                            },
+                            "type": "Block",
+                            "settings": {
+                             "tag": "div",
+                             "visibility": true,
+                             "block": {
+                              "tag": "div"
+                             }
+                            },
+                            "children": [
+                             {
+                              "id": {
+                               "component": "6af379570dad849b03220882",
+                               "element": "65ae25d3-de2b-fa31-ce08-15b11b40e3e5"
+                              },
+                              "type": "ComponentInstance",
+                              "instanceDetails": {
+                               "type": "ComponentInstance",
+                               "id": "00dc9fd7-5290-be39-0616-fd2af49581bf",
+                               "name": "Hero_accent-line",
+                               "props": [
+                                {
+                                 "propId": "a5df43d3-5502-fe6e-48e2-ac66702d4144",
+                                 "value": "base",
+                                 "hasOverride": false,
+                                 "name": "Variant"
+                                }
+                               ],
+                               "slots": []
+                              }
+                             }
+                            ]
+                           },
+                           {
+                            "id": {
+                             "component": "6af379570dad849b03220882",
+                             "element": "5f61b284-d87a-73e8-b644-8211afcb922f"
+                            },
+                            "type": "Block",
+                            "settings": {
+                             "tag": "div",
+                             "visibility": true,
+                             "block": {
+                              "tag": "div"
+                             }
+                            },
+                            "children": [
+                             {
+                              "id": {
+                               "component": "6af379570dad849b03220882",
+                               "element": "30ac48e2-8f51-e34c-994b-615e59f9f0db"
+                              },
+                              "type": "Block",
+                              "styleNames": [
+                               "margin-top-small"
+                              ],
+                              "settings": {
+                               "tag": "div",
+                               "visibility": true,
+                               "block": {
+                                "tag": "div"
+                               }
+                              },
+                              "children": [
+                               {
+                                "id": {
+                                 "component": "6af379570dad849b03220882",
+                                 "element": "923ebf8b-d337-ef3d-0aca-4d267e25df51"
+                                },
+                                "type": "Block",
+                                "styleNames": [
+                                 "spec-table_component",
+                                 "is-plain"
+                                ],
+                                "settings": {
+                                 "tag": "div",
+                                 "visibility": true,
+                                 "block": {
+                                  "tag": "div"
+                                 }
+                                },
+                                "children": [
+                                 {
+                                  "id": {
+                                   "component": "6af379570dad849b03220882",
+                                   "element": "615b1135-df0a-0641-662f-b1b51ac23c3c"
+                                  },
+                                  "type": "Block",
+                                  "styleNames": [
+                                   "spec-table_row",
+                                   "is-unstriped",
+                                   "is-soft"
+                                  ],
+                                  "settings": {
+                                   "tag": "div",
+                                   "visibility": true,
+                                   "block": {
+                                    "tag": "div"
+                                   }
+                                  },
+                                  "children": [
+                                   {
+                                    "id": {
+                                     "component": "6af379570dad849b03220882",
+                                     "element": "1777145f-55ad-4f83-cf84-93949ac466c7"
+                                    },
+                                    "type": "Block",
+                                    "styleNames": [
+                                     "spec-table_value",
+                                     "text-size-regular",
+                                     "text-weight-semibold"
+                                    ],
+                                    "settings": {
+                                     "tag": "div",
+                                     "visibility": true,
+                                     "block": {
+                                      "tag": "div"
+                                     }
+                                    },
+                                    "children": [
+                                     {
+                                      "id": {
+                                       "component": "6af379570dad849b03220882",
+                                       "element": "d78028ed-4b07-80db-6ad9-d238bfd1e1a0"
+                                      },
+                                      "type": "String",
+                                      "textContent": "Total Square Feet"
+                                     }
+                                    ]
+                                   },
+                                   {
+                                    "id": {
+                                     "component": "6af379570dad849b03220882",
+                                     "element": "c840b2c6-8687-2678-5a90-db7488615ac4"
+                                    },
+                                    "type": "Block",
+                                    "styleNames": [
+                                     "spec-table_value",
+                                     "text-size-regular"
+                                    ],
+                                    "settings": {
+                                     "tag": "div",
+                                     "visibility": true,
+                                     "block": {
+                                      "tag": "div"
+                                     }
+                                    }
+                                   }
+                                  ]
+                                 },
+                                 {
+                                  "id": {
+                                   "component": "6af379570dad849b03220882",
+                                   "element": "8f8f6e24-64a9-aa75-4c6d-0df245fe0077"
+                                  },
+                                  "type": "Block",
+                                  "styleNames": [
+                                   "spec-table_row",
+                                   "is-unstriped",
+                                   "is-soft"
+                                  ],
+                                  "settings": {
+                                   "tag": "div",
+                                   "visibility": true,
+                                   "block": {
+                                    "tag": "div"
+                                   }
+                                  },
+                                  "children": [
+                                   {
+                                    "id": {
+                                     "component": "6af379570dad849b03220882",
+                                     "element": "0d75a4b9-fae1-1141-852d-7ac6629e0e78"
+                                    },
+                                    "type": "Block",
+                                    "styleNames": [
+                                     "spec-table_value",
+                                     "text-size-regular",
+                                     "text-weight-semibold"
+                                    ],
+                                    "settings": {
+                                     "tag": "div",
+                                     "visibility": true,
+                                     "block": {
+                                      "tag": "div"
+                                     }
+                                    },
+                                    "children": [
+                                     {
+                                      "id": {
+                                       "component": "6af379570dad849b03220882",
+                                       "element": "0d75a4b9-fae1-1141-852d-7ac6629e0e79"
+                                      },
+                                      "type": "String",
+                                      "textContent": "Dimensions"
+                                     }
+                                    ]
+                                   },
+                                   {
+                                    "id": {
+                                     "component": "6af379570dad849b03220882",
+                                     "element": "690c8642-9ffc-2c11-9fbb-65fa02015864"
+                                    },
+                                    "type": "Block",
+                                    "styleNames": [
+                                     "spec-table_value",
+                                     "text-size-regular"
+                                    ],
+                                    "settings": {
+                                     "tag": "div",
+                                     "visibility": true,
+                                     "block": {
+                                      "tag": "div"
+                                     }
+                                    }
+                                   }
+                                  ]
+                                 },
+                                 {
+                                  "id": {
+                                   "component": "6af379570dad849b03220882",
+                                   "element": "226b072c-a267-230c-fa3d-9712ede09c7e"
+                                  },
+                                  "type": "Block",
+                                  "styleNames": [
+                                   "spec-table_row",
+                                   "is-unstriped",
+                                   "is-soft"
+                                  ],
+                                  "settings": {
+                                   "tag": "div",
+                                   "visibility": true,
+                                   "block": {
+                                    "tag": "div"
+                                   }
+                                  },
+                                  "children": [
+                                   {
+                                    "id": {
+                                     "component": "6af379570dad849b03220882",
+                                     "element": "dde58c31-545d-6203-7724-9bc1ab81a7fa"
+                                    },
+                                    "type": "Block",
+                                    "styleNames": [
+                                     "spec-table_value",
+                                     "text-size-regular",
+                                     "text-weight-semibold"
+                                    ],
+                                    "settings": {
+                                     "tag": "div",
+                                     "visibility": true,
+                                     "block": {
+                                      "tag": "div"
+                                     }
+                                    },
+                                    "children": [
+                                     {
+                                      "id": {
+                                       "component": "6af379570dad849b03220882",
+                                       "element": "f608574a-8073-9f60-3ac8-fbb549898f49"
+                                      },
+                                      "type": "String",
+                                      "textContent": "Ceiling Height"
+                                     }
+                                    ]
+                                   },
+                                   {
+                                    "id": {
+                                     "component": "6af379570dad849b03220882",
+                                     "element": "360f1a4d-622d-355d-4868-ea9f51e29d9c"
+                                    },
+                                    "type": "Block",
+                                    "styleNames": [
+                                     "spec-table_value",
+                                     "text-size-regular"
+                                    ],
+                                    "settings": {
+                                     "tag": "div",
+                                     "visibility": true,
+                                     "block": {
+                                      "tag": "div"
+                                     }
+                                    }
+                                   }
+                                  ]
+                                 },
+                                 {
+                                  "id": {
+                                   "component": "6af379570dad849b03220882",
+                                   "element": "d855f4bc-e4e0-81a6-00f0-46c40c6a72d6"
+                                  },
+                                  "type": "Block",
+                                  "styleNames": [
+                                   "spec-table_row",
+                                   "is-unstriped",
+                                   "is-soft"
+                                  ],
+                                  "settings": {
+                                   "tag": "div",
+                                   "visibility": true,
+                                   "block": {
+                                    "tag": "div"
+                                   }
+                                  },
+                                  "children": [
+                                   {
+                                    "id": {
+                                     "component": "6af379570dad849b03220882",
+                                     "element": "3b708710-8294-c9cb-6b43-951a538dce94"
+                                    },
+                                    "type": "Block",
+                                    "styleNames": [
+                                     "spec-table_value",
+                                     "text-size-regular",
+                                     "text-weight-semibold"
+                                    ],
+                                    "settings": {
+                                     "tag": "div",
+                                     "visibility": true,
+                                     "block": {
+                                      "tag": "div"
+                                     }
+                                    },
+                                    "children": [
+                                     {
+                                      "id": {
+                                       "component": "6af379570dad849b03220882",
+                                       "element": "261a30e1-e5e9-7d0c-1aa4-d709e71a7cf9"
+                                      },
+                                      "type": "String",
+                                      "textContent": "Power"
+                                     }
+                                    ]
+                                   },
+                                   {
+                                    "id": {
+                                     "component": "6af379570dad849b03220882",
+                                     "element": "e207dca0-7d5a-9a1c-5d38-1550f1edd27a"
+                                    },
+                                    "type": "Block",
+                                    "styleNames": [
+                                     "spec-table_value",
+                                     "text-size-regular"
+                                    ],
+                                    "settings": {
+                                     "tag": "div",
+                                     "visibility": true,
+                                     "block": {
+                                      "tag": "div"
+                                     }
+                                    }
+                                   }
+                                  ]
+                                 },
+                                 {
+                                  "id": {
+                                   "component": "6af379570dad849b03220882",
+                                   "element": "b55bb8ae-6705-397a-5219-753bce21e2ca"
+                                  },
+                                  "type": "Block",
+                                  "styleNames": [
+                                   "spec-table_row",
+                                   "is-unstriped",
+                                   "is-soft"
+                                  ],
+                                  "settings": {
+                                   "tag": "div",
+                                   "visibility": true,
+                                   "block": {
+                                    "tag": "div"
+                                   }
+                                  },
+                                  "children": [
+                                   {
+                                    "id": {
+                                     "component": "6af379570dad849b03220882",
+                                     "element": "856669c0-9d1e-9853-edd0-52515b2800dd"
+                                    },
+                                    "type": "Block",
+                                    "styleNames": [
+                                     "spec-table_value",
+                                     "text-size-regular",
+                                     "text-weight-semibold"
+                                    ],
+                                    "settings": {
+                                     "tag": "div",
+                                     "visibility": true,
+                                     "block": {
+                                      "tag": "div"
+                                     }
+                                    },
+                                    "children": [
+                                     {
+                                      "id": {
+                                       "component": "6af379570dad849b03220882",
+                                       "element": "e44277ba-1f94-c5de-8ef1-66924869ddba"
+                                      },
+                                      "type": "String",
+                                      "textContent": "Lighting Grid"
+                                     }
+                                    ]
+                                   },
+                                   {
+                                    "id": {
+                                     "component": "6af379570dad849b03220882",
+                                     "element": "a5082236-1426-cec8-2182-ff3fe5a5eabb"
+                                    },
+                                    "type": "Block",
+                                    "styleNames": [
+                                     "spec-table_value",
+                                     "text-size-regular"
+                                    ],
+                                    "settings": {
+                                     "tag": "div",
+                                     "visibility": true,
+                                     "block": {
+                                      "tag": "div"
+                                     }
+                                    }
+                                   }
+                                  ]
+                                 },
+                                 {
+                                  "id": {
+                                   "component": "6af379570dad849b03220882",
+                                   "element": "cf59d107-c3d6-2385-4e91-7c9e3397403a"
+                                  },
+                                  "type": "Block",
+                                  "styleNames": [
+                                   "spec-table_row",
+                                   "is-unstriped",
+                                   "is-soft"
+                                  ],
+                                  "settings": {
+                                   "tag": "div",
+                                   "visibility": true,
+                                   "block": {
+                                    "tag": "div"
+                                   }
+                                  },
+                                  "children": [
+                                   {
+                                    "id": {
+                                     "component": "6af379570dad849b03220882",
+                                     "element": "a8ddf719-0b6a-03fd-da26-4b2be09b35f1"
+                                    },
+                                    "type": "Block",
+                                    "styleNames": [
+                                     "spec-table_value",
+                                     "text-size-regular",
+                                     "text-weight-semibold"
+                                    ],
+                                    "settings": {
+                                     "tag": "div",
+                                     "visibility": true,
+                                     "block": {
+                                      "tag": "div"
+                                     }
+                                    },
+                                    "children": [
+                                     {
+                                      "id": {
+                                       "component": "6af379570dad849b03220882",
+                                       "element": "340df5d2-47c2-6411-7b1e-bf35a396fffd"
+                                      },
+                                      "type": "String",
+                                      "textContent": "Control Room"
+                                     }
+                                    ]
+                                   },
+                                   {
+                                    "id": {
+                                     "component": "6af379570dad849b03220882",
+                                     "element": "6a682fc7-1469-9ea6-f6ad-9284aa601669"
+                                    },
+                                    "type": "Block",
+                                    "styleNames": [
+                                     "spec-table_value",
+                                     "text-size-regular"
+                                    ],
+                                    "settings": {
+                                     "tag": "div",
+                                     "visibility": true,
+                                     "block": {
+                                      "tag": "div"
+                                     }
+                                    }
+                                   }
+                                  ]
+                                 },
+                                 {
+                                  "id": {
+                                   "component": "6af379570dad849b03220882",
+                                   "element": "645a2b1c-8e82-184d-f266-9c57024ca76a"
+                                  },
+                                  "type": "Block",
+                                  "styleNames": [
+                                   "spec-table_row",
+                                   "is-unstriped",
+                                   "is-soft"
+                                  ],
+                                  "settings": {
+                                   "tag": "div",
+                                   "visibility": true,
+                                   "block": {
+                                    "tag": "div"
+                                   }
+                                  },
+                                  "children": [
+                                   {
+                                    "id": {
+                                     "component": "6af379570dad849b03220882",
+                                     "element": "6187237f-856b-4f41-7f0e-87eec2252b99"
+                                    },
+                                    "type": "Block",
+                                    "styleNames": [
+                                     "spec-table_value",
+                                     "text-size-regular",
+                                     "text-weight-semibold"
+                                    ],
+                                    "settings": {
+                                     "tag": "div",
+                                     "visibility": true,
+                                     "block": {
+                                      "tag": "div"
+                                     }
+                                    },
+                                    "children": [
+                                     {
+                                      "id": {
+                                       "component": "6af379570dad849b03220882",
+                                       "element": "081e960d-0320-c276-7713-a7e0c899c3e9"
+                                      },
+                                      "type": "String",
+                                      "textContent": "Support Spaces"
+                                     }
+                                    ]
+                                   },
+                                   {
+                                    "id": {
+                                     "component": "6af379570dad849b03220882",
+                                     "element": "858cb9ce-08c5-0b58-757d-3079dcbd83c3"
+                                    },
+                                    "type": "Block",
+                                    "styleNames": [
+                                     "spec-table_value",
+                                     "text-size-regular"
+                                    ],
+                                    "settings": {
+                                     "tag": "div",
+                                     "visibility": true,
+                                     "block": {
+                                      "tag": "div"
+                                     }
+                                    }
+                                   }
+                                  ]
+                                 },
+                                 {
+                                  "id": {
+                                   "component": "6af379570dad849b03220882",
+                                   "element": "8d1481cd-a857-6391-a38a-4fafd2f4d5e6"
+                                  },
+                                  "type": "Block",
+                                  "styleNames": [
+                                   "spec-table_row",
+                                   "is-unstriped",
+                                   "is-soft"
+                                  ],
+                                  "settings": {
+                                   "tag": "div",
+                                   "visibility": true,
+                                   "block": {
+                                    "tag": "div"
+                                   }
+                                  },
+                                  "children": [
+                                   {
+                                    "id": {
+                                     "component": "6af379570dad849b03220882",
+                                     "element": "3e5520e5-df34-4991-6012-eff294936d50"
+                                    },
+                                    "type": "Block",
+                                    "styleNames": [
+                                     "spec-table_value",
+                                     "text-size-regular",
+                                     "text-weight-semibold"
+                                    ],
+                                    "settings": {
+                                     "tag": "div",
+                                     "visibility": true,
+                                     "block": {
+                                      "tag": "div"
+                                     }
+                                    },
+                                    "children": [
+                                     {
+                                      "id": {
+                                       "component": "6af379570dad849b03220882",
+                                       "element": "60a37227-9cd1-3ed7-c9de-1b2dfcdd3a7e"
+                                      },
+                                      "type": "String",
+                                      "textContent": "Freight Elevator Door Opening"
+                                     }
+                                    ]
+                                   },
+                                   {
+                                    "id": {
+                                     "component": "6af379570dad849b03220882",
+                                     "element": "eee82caf-d315-7985-2638-9d34e1fbebff"
+                                    },
+                                    "type": "Block",
+                                    "styleNames": [
+                                     "spec-table_value",
+                                     "text-size-regular"
+                                    ],
+                                    "settings": {
+                                     "tag": "div",
+                                     "visibility": true,
+                                     "block": {
+                                      "tag": "div"
+                                     }
+                                    }
+                                   }
+                                  ]
+                                 },
+                                 {
+                                  "id": {
+                                   "component": "6af379570dad849b03220882",
+                                   "element": "4a29d326-132c-95db-2078-d1ff8eaf0fba"
+                                  },
+                                  "type": "Block",
+                                  "styleNames": [
+                                   "spec-table_row",
+                                   "is-unstriped",
+                                   "is-soft"
+                                  ],
+                                  "settings": {
+                                   "tag": "div",
+                                   "visibility": true,
+                                   "block": {
+                                    "tag": "div"
+                                   }
+                                  },
+                                  "children": [
+                                   {
+                                    "id": {
+                                     "component": "6af379570dad849b03220882",
+                                     "element": "b7fcdda2-44d5-4cf9-c443-ea51b2b0169e"
+                                    },
+                                    "type": "Block",
+                                    "styleNames": [
+                                     "spec-table_value",
+                                     "text-size-regular",
+                                     "text-weight-semibold"
+                                    ],
+                                    "settings": {
+                                     "tag": "div",
+                                     "visibility": true,
+                                     "block": {
+                                      "tag": "div"
+                                     }
+                                    },
+                                    "children": [
+                                     {
+                                      "id": {
+                                       "component": "6af379570dad849b03220882",
+                                       "element": "89f88b7d-72e1-3794-283d-fe02444baf93"
+                                      },
+                                      "type": "String",
+                                      "textContent": "Freight Elevator"
+                                     }
+                                    ]
+                                   },
+                                   {
+                                    "id": {
+                                     "component": "6af379570dad849b03220882",
+                                     "element": "9c0c228e-02e8-dcc1-3a7f-89dfaa7ac8c3"
+                                    },
+                                    "type": "Block",
+                                    "styleNames": [
+                                     "spec-table_value",
+                                     "text-size-regular"
+                                    ],
+                                    "settings": {
+                                     "tag": "div",
+                                     "visibility": true,
+                                     "block": {
+                                      "tag": "div"
+                                     }
+                                    }
+                                   }
+                                  ]
+                                 },
+                                 {
+                                  "id": {
+                                   "component": "6af379570dad849b03220882",
+                                   "element": "c736373a-993a-dab0-b534-155e0fc4431b"
+                                  },
+                                  "type": "Block",
+                                  "styleNames": [
+                                   "spec-table_row",
+                                   "is-unstriped",
+                                   "is-soft"
+                                  ],
+                                  "settings": {
+                                   "tag": "div",
+                                   "visibility": true,
+                                   "block": {
+                                    "tag": "div"
+                                   }
+                                  },
+                                  "children": [
+                                   {
+                                    "id": {
+                                     "component": "6af379570dad849b03220882",
+                                     "element": "f0a2fb46-858c-380d-3811-b99852336ef1"
+                                    },
+                                    "type": "Block",
+                                    "styleNames": [
+                                     "spec-table_value",
+                                     "text-size-regular",
+                                     "text-weight-semibold"
+                                    ],
+                                    "settings": {
+                                     "tag": "div",
+                                     "visibility": true,
+                                     "block": {
+                                      "tag": "div"
+                                     }
+                                    },
+                                    "children": [
+                                     {
+                                      "id": {
+                                       "component": "6af379570dad849b03220882",
+                                       "element": "f0a2fb46-858c-380d-3811-b99852336ef2"
+                                      },
+                                      "type": "String",
+                                      "textContent": "Other Access / Door Openings"
+                                     }
+                                    ]
+                                   },
+                                   {
+                                    "id": {
+                                     "component": "6af379570dad849b03220882",
+                                     "element": "ac708dae-e7ac-1767-db67-d646a550eb9a"
+                                    },
+                                    "type": "Block",
+                                    "styleNames": [
+                                     "spec-table_value",
+                                     "text-size-regular"
+                                    ],
+                                    "settings": {
+                                     "tag": "div",
+                                     "visibility": true,
+                                     "block": {
+                                      "tag": "div"
+                                     }
+                                    }
+                                   }
+                                  ]
+                                 },
+                                 {
+                                  "id": {
+                                   "component": "6af379570dad849b03220882",
+                                   "element": "b1da02c3-2c21-14e1-5bd9-63447d54c085"
+                                  },
+                                  "type": "Block",
+                                  "styleNames": [
+                                   "spec-table_row",
+                                   "is-unstriped",
+                                   "is-soft"
+                                  ],
+                                  "settings": {
+                                   "tag": "div",
+                                   "visibility": true,
+                                   "block": {
+                                    "tag": "div"
+                                   }
+                                  },
+                                  "children": [
+                                   {
+                                    "id": {
+                                     "component": "6af379570dad849b03220882",
+                                     "element": "31392726-3a0e-9419-b593-f17cdd5f4e19"
+                                    },
+                                    "type": "Block",
+                                    "styleNames": [
+                                     "spec-table_value",
+                                     "text-size-regular",
+                                     "text-weight-semibold"
+                                    ],
+                                    "settings": {
+                                     "tag": "div",
+                                     "visibility": true,
+                                     "block": {
+                                      "tag": "div"
+                                     }
+                                    },
+                                    "children": [
+                                     {
+                                      "id": {
+                                       "component": "6af379570dad849b03220882",
+                                       "element": "f23319e8-4d62-311b-2fd7-eb86c0f51516"
+                                      },
+                                      "type": "String",
+                                      "textContent": "Loading Dock"
+                                     }
+                                    ]
+                                   },
+                                   {
+                                    "id": {
+                                     "component": "6af379570dad849b03220882",
+                                     "element": "97d03a54-31c8-e13a-332c-79501b8e2d51"
+                                    },
+                                    "type": "Block",
+                                    "styleNames": [
+                                     "spec-table_value",
+                                     "text-size-regular"
+                                    ],
+                                    "settings": {
+                                     "tag": "div",
+                                     "visibility": true,
+                                     "block": {
+                                      "tag": "div"
+                                     }
+                                    }
+                                   }
+                                  ]
+                                 },
+                                 {
+                                  "id": {
+                                   "component": "6af379570dad849b03220882",
+                                   "element": "7d2fd4d5-ab68-82a0-334e-31a2b02d9d75"
+                                  },
+                                  "type": "Block",
+                                  "styleNames": [
+                                   "spec-table_row",
+                                   "is-unstriped",
+                                   "is-soft"
+                                  ],
+                                  "settings": {
+                                   "tag": "div",
+                                   "visibility": true,
+                                   "block": {
+                                    "tag": "div"
+                                   }
+                                  },
+                                  "children": [
+                                   {
+                                    "id": {
+                                     "component": "6af379570dad849b03220882",
+                                     "element": "8b412d70-ca76-bd3d-ad69-76207456adce"
+                                    },
+                                    "type": "Block",
+                                    "styleNames": [
+                                     "spec-table_value",
+                                     "text-size-regular",
+                                     "text-weight-semibold"
+                                    ],
+                                    "settings": {
+                                     "tag": "div",
+                                     "visibility": true,
+                                     "block": {
+                                      "tag": "div"
+                                     }
+                                    },
+                                    "children": [
+                                     {
+                                      "id": {
+                                       "component": "6af379570dad849b03220882",
+                                       "element": "8b412d70-ca76-bd3d-ad69-76207456adcf"
+                                      },
+                                      "type": "String",
+                                      "textContent": "Occupancy"
+                                     }
+                                    ]
+                                   },
+                                   {
+                                    "id": {
+                                     "component": "6af379570dad849b03220882",
+                                     "element": "21c316f3-2bc2-dc3d-a8c7-f460cb9ae8ea"
+                                    },
+                                    "type": "Block",
+                                    "styleNames": [
+                                     "spec-table_value",
+                                     "text-size-regular"
+                                    ],
+                                    "settings": {
+                                     "tag": "div",
+                                     "visibility": true,
+                                     "block": {
+                                      "tag": "div"
+                                     }
+                                    }
+                                   }
+                                  ]
+                                 }
+                                ]
+                               }
+                              ]
+                             }
+                            ]
+                           },
+                           {
+                            "id": {
+                             "component": "6af379570dad849b03220882",
+                             "element": "525ea80b-5ef0-e2dc-6693-d822bc58ffd7"
+                            },
+                            "type": "Block",
+                            "settings": {
+                             "tag": "div",
+                             "visibility": true,
+                             "block": {
+                              "tag": "div"
+                             }
+                            },
+                            "children": [
+                             {
+                              "id": {
+                               "component": "6af379570dad849b03220882",
+                               "element": "e3f9abdb-ac76-932e-5f47-a99a43e141ca"
+                              },
+                              "type": "Block",
+                              "styleNames": [
+                               "margin-top-small"
+                              ],
+                              "settings": {
+                               "tag": "div",
+                               "visibility": true,
+                               "block": {
+                                "tag": "div"
+                               }
+                              },
+                              "children": [
+                               {
+                                "id": {
+                                 "component": "6af379570dad849b03220882",
+                                 "element": "4d3feaff-c21e-4c93-a73f-99255950979e"
+                                },
+                                "type": "Link",
+                                "styleNames": [
+                                 "button",
+                                 "is-secondary"
+                                ],
+                                "settings": {
+                                 "visibility": true
+                                },
+                                "children": [
+                                 {
+                                  "id": {
+                                   "component": "6af379570dad849b03220882",
+                                   "element": "eb34292c-0624-045f-3a1d-3cb4f3f5470a"
+                                  },
+                                  "type": "Block",
+                                  "styleNames": [
+                                   "display-inline-flex",
+                                   "align-center",
+                                   "gap-xtiny"
+                                  ],
+                                  "settings": {
+                                   "tag": "div",
+                                   "visibility": true,
+                                   "block": {
+                                    "tag": "div"
+                                   }
+                                  },
+                                  "children": [
+                                   {
+                                    "id": {
+                                     "component": "6af379570dad849b03220882",
+                                     "element": "138648c1-9f18-7c7c-32cc-f772a5d056ef"
+                                    },
+                                    "type": "Block",
+                                    "styleNames": [
+                                     "text-size-regular"
+                                    ],
+                                    "settings": {
+                                     "tag": "div",
+                                     "visibility": true,
+                                     "block": {
+                                      "tag": "div"
+                                     }
+                                    },
+                                    "children": [
+                                     {
+                                      "id": {
+                                       "component": "6af379570dad849b03220882",
+                                       "element": "b2b4d8f5-43d2-2ca3-011b-e00b6f6412ea"
+                                      },
+                                      "type": "String",
+                                      "textContent": "Download Tech Specs (PDF)"
+                                     }
+                                    ]
+                                   },
+                                   {
+                                    "id": {
+                                     "component": "6af379570dad849b03220882",
+                                     "element": "a04309e2-b447-24b6-95aa-89e942d18e66"
+                                    },
+                                    "type": "DOM",
+                                    "styleNames": [
+                                     "icon-1x1-small"
+                                    ],
+                                    "attributes": {
+                                     "xmlns": "http://www.w3.org/2000/svg",
+                                     "width": "100%",
+                                     "viewBox": "0 0 16 16",
+                                     "fill": "none"
+                                    },
+                                    "settings": {
+                                     "tag": "svg",
+                                     "visibility": true,
+                                     "dom": {
+                                      "tag": "svg"
+                                     }
+                                    },
+                                    "children": [
+                                     {
+                                      "id": {
+                                       "component": "6af379570dad849b03220882",
+                                       "element": "2601e0e2-3a8c-59e4-1a62-2973c9a185f7"
+                                      },
+                                      "type": "DOM",
+                                      "attributes": {
+                                       "d": "M8 2V11M8 11L4.5 7.5M8 11L11.5 7.5M2.5 14H13.5",
+                                       "stroke-width": "1.5",
+                                       "stroke": "currentColor"
+                                      },
+                                      "settings": {
+                                       "tag": "path",
+                                       "visibility": true,
+                                       "dom": {
+                                        "tag": "path"
+                                       }
+                                      }
+                                     }
+                                    ]
+                                   }
+                                  ]
+                                 }
+                                ]
+                               }
+                              ]
+                             }
+                            ]
+                           }
+                          ]
+                         }
+                        ]
+                       },
+                       {
+                        "id": {
+                         "component": "6af379570dad849b03220882",
+                         "element": "9f5f691a-ff18-4da6-3db2-e23393542a6d"
+                        },
+                        "type": "Block",
+                        "styleNames": [
+                         "stage-detail_gallery",
+                         "is-compact",
+                         "is-blue"
+                        ],
+                        "settings": {
+                         "tag": "div",
+                         "visibility": true,
+                         "block": {
+                          "tag": "div"
+                         }
+                        },
+                        "children": [
+                         {
+                          "id": {
+                           "component": "6af379570dad849b03220882",
+                           "element": "8175e972-7a3d-8942-0426-6655c64c55ff"
+                          },
+                          "type": "Heading",
+                          "styleNames": [
+                           "heading-style-h2",
+                           "text-color-electric-blue"
+                          ],
+                          "settings": {
+                           "tag": "h2",
+                           "visibility": true,
+                           "headingLevel": 2
+                          },
+                          "children": [
+                           {
+                            "id": {
+                             "component": "6af379570dad849b03220882",
+                             "element": "6868d345-31af-deb4-b7ac-995ab9153a57"
+                            },
+                            "type": "String",
+                            "textContent": "PHOTO GALLERY"
+                           }
+                          ]
+                         },
+                         {
+                          "id": {
+                           "component": "6af379570dad849b03220882",
+                           "element": "24f2d61d-9b87-9e5b-7f6b-ec4c835c9407"
+                          },
+                          "type": "ComponentInstance",
+                          "instanceDetails": {
+                           "type": "ComponentInstance",
+                           "id": "075aec1a-6057-bdc7-0eb5-600193a7a58a",
+                           "name": "Spacer",
+                           "props": [
+                            {
+                             "propId": "40b90888-064a-1249-b281-608e6a586b90",
+                             "value": "25d21016-83d5-2591-92ab-ad0ab2f080fa",
+                             "hasOverride": true,
+                             "name": "Variant"
+                            }
+                           ],
+                           "slots": []
+                          }
+                         },
+                         {
+                          "id": {
+                           "component": "6af379570dad849b03220882",
+                           "element": "bdb004f1-e410-71ac-0c6d-c7a2f5e3dcfd"
+                          },
+                          "type": "ComponentInstance",
+                          "instanceDetails": {
+                           "type": "ComponentInstance",
+                           "id": "00dc9fd7-5290-be39-0616-fd2af49581bf",
+                           "name": "Hero_accent-line",
+                           "props": [
+                            {
+                             "propId": "a5df43d3-5502-fe6e-48e2-ac66702d4144",
+                             "value": "base",
+                             "hasOverride": false,
+                             "name": "Variant"
+                            }
+                           ],
+                           "slots": []
+                          }
+                         },
+                         {
+                          "id": {
+                           "component": "6af379570dad849b03220882",
+                           "element": "a31d534d-669c-3ef2-80d4-3ff554d61998"
+                          },
+                          "type": "Block",
+                          "styleNames": [
+                           "gallery_carousel"
+                          ],
+                          "settings": {
+                           "tag": "div",
+                           "visibility": true,
+                           "block": {
+                            "tag": "div"
+                           }
+                          },
+                          "children": [
+                           {
+                            "id": {
+                             "component": "6af379570dad849b03220882",
+                             "element": "bbdc05e0-6de2-6eca-e928-74f425321aef"
+                            },
+                            "type": "DOM",
+                            "styleNames": [
+                             "gallery_arrow",
+                             "is-round"
+                            ],
+                            "attributes": {
+                             "type": "button",
+                             "aria-label": "Previous photos",
+                             "data-gallery-arrow": "prev"
+                            },
+                            "settings": {
+                             "tag": "button",
+                             "visibility": true,
+                             "dom": {
+                              "tag": "button"
+                             }
+                            },
+                            "children": [
+                             {
+                              "id": {
+                               "component": "6af379570dad849b03220882",
+                               "element": "3cd4c080-ef91-1343-1517-c35561ee955c"
+                              },
+                              "type": "DOM",
+                              "styleNames": [
+                               "icon-1x1-small"
+                              ],
+                              "attributes": {
+                               "xmlns": "http://www.w3.org/2000/svg",
+                               "width": "100%",
+                               "viewBox": "0 0 16 16",
+                               "fill": "none",
+                               "aria-hidden": "true"
+                              },
+                              "settings": {
+                               "tag": "svg",
+                               "visibility": true,
+                               "dom": {
+                                "tag": "svg"
+                               }
+                              },
+                              "children": [
+                               {
+                                "id": {
+                                 "component": "6af379570dad849b03220882",
+                                 "element": "929afcfb-9745-4be1-e9f1-62c5213a7cb9"
+                                },
+                                "type": "DOM",
+                                "attributes": {
+                                 "d": "M10 3L5 8L10 13",
+                                 "stroke-width": "1.5",
+                                 "stroke": "currentColor"
+                                },
+                                "settings": {
+                                 "tag": "path",
+                                 "visibility": true,
+                                 "dom": {
+                                  "tag": "path"
+                                 }
+                                }
+                               }
+                              ]
+                             }
+                            ]
+                           },
+                           {
+                            "id": {
+                             "component": "6af379570dad849b03220882",
+                             "element": "e5432e37-107d-275b-a64a-2eebafde58ff"
+                            },
+                            "type": "DynamoWrapper",
+                            "styleNames": [
+                             "gallery_list-wrapper",
+                             "is-carousel"
+                            ],
+                            "settings": {
+                             "visibility": true
+                            },
+                            "children": [
+                             {
+                              "id": {
+                               "component": "6af379570dad849b03220882",
+                               "element": "e5432e37-107d-275b-a64a-2eebafde5900"
+                              },
+                              "type": "DynamoList",
+                              "styleNames": [
+                               "gallery_list",
+                               "is-carousel"
+                              ],
+                              "settings": {
+                               "visibility": true
+                              },
+                              "children": [
+                               {
+                                "id": {
+                                 "component": "6af379570dad849b03220882",
+                                 "element": "e5432e37-107d-275b-a64a-2eebafde5901"
+                                },
+                                "type": "DynamoItem",
+                                "styleNames": [
+                                 "gallery_item",
+                                 "is-carousel"
+                                ],
+                                "settings": {
+                                 "visibility": true
+                                },
+                                "children": [
+                                 {
+                                  "id": {
+                                   "component": "6af379570dad849b03220882",
+                                   "element": "ec4e8d9a-fae3-521c-76b8-5395baabe67d"
+                                  },
+                                  "type": "Image",
+                                  "styleNames": [
+                                   "gallery_image"
+                                  ],
+                                  "settings": {
+                                   "visibility": true
+                                  }
+                                 }
+                                ]
+                               }
+                              ]
+                             },
+                             {
+                              "id": {
+                               "component": "6af379570dad849b03220882",
+                               "element": "e5432e37-107d-275b-a64a-2eebafde5902"
+                              },
+                              "type": "DynamoEmpty",
+                              "settings": {
+                               "visibility": true
+                              },
+                              "children": [
+                               {
+                                "id": {
+                                 "component": "6af379570dad849b03220882",
+                                 "element": "e5432e37-107d-275b-a64a-2eebafde5903"
+                                },
+                                "type": "Block",
+                                "styleNames": [
+                                 "text-size-regular"
+                                ],
+                                "settings": {
+                                 "tag": "div",
+                                 "visibility": true,
+                                 "block": {
+                                  "tag": "div"
+                                 }
+                                },
+                                "children": [
+                                 {
+                                  "id": {
+                                   "component": "6af379570dad849b03220882",
+                                   "element": "e9101161-03bc-946d-45b1-eb45c86368dd"
+                                  },
+                                  "type": "String",
+                                  "textContent": "Photos coming soon."
+                                 }
+                                ]
+                               }
+                              ]
+                             }
+                            ]
+                           },
+                           {
+                            "id": {
+                             "component": "6af379570dad849b03220882",
+                             "element": "4b91e6bf-2e94-42a2-1c7c-b60bbb428daf"
+                            },
+                            "type": "DOM",
+                            "styleNames": [
+                             "gallery_arrow",
+                             "is-round"
+                            ],
+                            "attributes": {
+                             "type": "button",
+                             "aria-label": "Next photos",
+                             "data-gallery-arrow": "next"
+                            },
+                            "settings": {
+                             "tag": "button",
+                             "visibility": true,
+                             "dom": {
+                              "tag": "button"
+                             }
+                            },
+                            "children": [
+                             {
+                              "id": {
+                               "component": "6af379570dad849b03220882",
+                               "element": "6f64da71-ad73-e3f2-fe0c-ce0049e0604c"
+                              },
+                              "type": "DOM",
+                              "styleNames": [
+                               "icon-1x1-small"
+                              ],
+                              "attributes": {
+                               "xmlns": "http://www.w3.org/2000/svg",
+                               "width": "100%",
+                               "viewBox": "0 0 16 16",
+                               "fill": "none",
+                               "aria-hidden": "true"
+                              },
+                              "settings": {
+                               "tag": "svg",
+                               "visibility": true,
+                               "dom": {
+                                "tag": "svg"
+                               }
+                              },
+                              "children": [
+                               {
+                                "id": {
+                                 "component": "6af379570dad849b03220882",
+                                 "element": "2a1f87d1-b206-1168-d762-aa72663d6247"
+                                },
+                                "type": "DOM",
+                                "attributes": {
+                                 "d": "M6 3L11 8L6 13",
+                                 "stroke-width": "1.5",
+                                 "stroke": "currentColor"
+                                },
+                                "settings": {
+                                 "tag": "path",
+                                 "visibility": true,
+                                 "dom": {
+                                  "tag": "path"
+                                 }
+                                }
+                               }
+                              ]
+                             }
+                            ]
+                           }
+                          ]
+                         }
+                        ]
+                       }
+                      ]
+                     },
+                     {
+                      "id": {
+                       "component": "6af379570dad849b03220882",
+                       "element": "1702bfa0-8752-18e7-2aa3-cb341523c2f6"
+                      },
+                      "type": "TabsPane",
+                      "styleNames": [
+                       "stage-detail_tab-pane"
+                      ],
+                      "settings": {
+                       "visibility": true
+                      },
+                      "children": [
+                       {
+                        "id": {
+                         "component": "6af379570dad849b03220882",
+                         "element": "62368158-6037-7629-98e6-8cbd7b12cd6b"
+                        },
+                        "type": "Block",
+                        "styleNames": [
+                         "spec-sheet_component"
+                        ],
+                        "settings": {
+                         "tag": "div",
+                         "visibility": true,
+                         "block": {
+                          "tag": "div"
+                         }
+                        },
+                        "children": [
+                         {
+                          "id": {
+                           "component": "6af379570dad849b03220882",
+                           "element": "5fb34fbe-ad2e-2b6e-6e92-5fa11c855c49"
+                          },
+                          "type": "ComponentInstance",
+                          "instanceDetails": {
+                           "type": "ComponentInstance",
+                           "id": "00dc9fd7-5290-be39-0616-fd2af49581bf",
+                           "name": "Hero_accent-line",
+                           "props": [
+                            {
+                             "propId": "a5df43d3-5502-fe6e-48e2-ac66702d4144",
+                             "value": "base",
+                             "hasOverride": false,
+                             "name": "Variant"
+                            }
+                           ],
+                           "slots": []
+                          }
+                         },
+                         {
+                          "id": {
+                           "component": "6af379570dad849b03220882",
+                           "element": "860c85d9-e4c6-2a30-ae83-1032110933e1"
+                          },
+                          "type": "ComponentInstance",
+                          "instanceDetails": {
+                           "type": "ComponentInstance",
+                           "id": "075aec1a-6057-bdc7-0eb5-600193a7a58a",
+                           "name": "Spacer",
+                           "props": [
+                            {
+                             "propId": "40b90888-064a-1249-b281-608e6a586b90",
+                             "value": "c021abf7-fab7-4f5f-d54c-17b140e444a9",
+                             "hasOverride": true,
+                             "name": "Variant"
+                            }
+                           ],
+                           "slots": []
+                          }
+                         },
+                         {
+                          "id": {
+                           "component": "6af379570dad849b03220882",
+                           "element": "84665668-7c67-66ab-56fe-dfeb938cadb8"
+                          },
+                          "type": "Heading",
+                          "styleNames": [
+                           "heading-style-h2",
+                           "text-color-electric-blue"
+                          ],
+                          "settings": {
+                           "tag": "h2",
+                           "visibility": true,
+                           "headingLevel": 2
+                          },
+                          "children": [
+                           {
+                            "id": {
+                             "component": "6af379570dad849b03220882",
+                             "element": "5aacf65c-99ac-1ff1-75fc-287cad6b6f39"
+                            },
+                            "type": "String",
+                            "textContent": "TECH SPECS"
+                           }
+                          ]
+                         },
+                         {
+                          "id": {
+                           "component": "6af379570dad849b03220882",
+                           "element": "770f86fa-495e-b241-8a46-4466fff70c6e"
+                          },
+                          "type": "ComponentInstance",
+                          "instanceDetails": {
+                           "type": "ComponentInstance",
+                           "id": "075aec1a-6057-bdc7-0eb5-600193a7a58a",
+                           "name": "Spacer",
+                           "props": [
+                            {
+                             "propId": "40b90888-064a-1249-b281-608e6a586b90",
+                             "value": "f81a2a65-d203-5030-e897-0591c3fa2e97",
+                             "hasOverride": true,
+                             "name": "Variant"
+                            }
+                           ],
+                           "slots": []
+                          }
+                         },
+                         {
+                          "id": {
+                           "component": "6af379570dad849b03220882",
+                           "element": "3282376f-14fe-5288-8e5a-7d760bf534c2"
+                          },
+                          "type": "Paragraph",
+                          "styleNames": [
+                           "text-size-regular",
+                           "text-color-blue"
+                          ],
+                          "settings": {
+                           "visibility": true
+                          },
+                          "children": [
+                           {
+                            "id": {
+                             "component": "6af379570dad849b03220882",
+                             "element": "91150e7a-9052-4df7-9094-254ec3670e9f"
+                            },
+                            "type": "String",
+                            "textContent": "Current configuration listed below but can be modified upon request."
+                           }
+                          ]
+                         },
+                         {
+                          "id": {
+                           "component": "6af379570dad849b03220882",
+                           "element": "e38d8f30-5c14-3702-26da-4c3ebdef92a5"
+                          },
+                          "type": "Block",
+                          "styleNames": [
+                           "margin-top-medium"
+                          ],
+                          "settings": {
+                           "tag": "div",
+                           "visibility": true,
+                           "block": {
+                            "tag": "div"
+                           }
+                          },
+                          "children": [
+                           {
+                            "id": {
+                             "component": "6af379570dad849b03220882",
+                             "element": "ef29f669-1747-1170-bce5-ad465de93c4b"
+                            },
+                            "type": "Block",
+                            "styleNames": [
+                             "stage-detail_specs-grid"
+                            ],
+                            "settings": {
+                             "tag": "div",
+                             "visibility": true,
+                             "block": {
+                              "tag": "div"
+                             }
+                            },
+                            "children": [
+                             {
+                              "id": {
+                               "component": "6af379570dad849b03220882",
+                               "element": "674d6a35-53b5-4fe5-0744-c4f8f4e6dce2"
+                              },
+                              "type": "Block",
+                              "styleNames": [
+                               "stage-detail_spec-card",
+                               "is-bright"
+                              ],
+                              "settings": {
+                               "tag": "div",
+                               "visibility": true,
+                               "block": {
+                                "tag": "div"
+                               }
+                              },
+                              "children": [
+                               {
+                                "id": {
+                                 "component": "6af379570dad849b03220882",
+                                 "element": "659141a4-3624-88d5-e714-4b1ec68d507b"
+                                },
+                                "type": "Block",
+                                "styleNames": [
+                                 "stage-detail_spec-card-header"
+                                ],
+                                "settings": {
+                                 "tag": "div",
+                                 "visibility": true,
+                                 "block": {
+                                  "tag": "div"
+                                 }
+                                },
+                                "children": [
+                                 {
+                                  "id": {
+                                   "component": "6af379570dad849b03220882",
+                                   "element": "b7f83823-0c7d-6a31-7452-cccaa022dcec"
+                                  },
+                                  "type": "Heading",
+                                  "styleNames": [
+                                   "heading-style-h4",
+                                   "text-style-allcaps",
+                                   "text-color-electric-blue"
+                                  ],
+                                  "settings": {
+                                   "tag": "h3",
+                                   "visibility": true,
+                                   "headingLevel": 3
+                                  },
+                                  "children": [
+                                   {
+                                    "id": {
+                                     "component": "6af379570dad849b03220882",
+                                     "element": "4a7bdf2c-4d20-cbfb-0ecd-97bb62ec1df6"
+                                    },
+                                    "type": "String",
+                                    "textContent": "Control Room"
+                                   }
+                                  ]
+                                 }
+                                ]
+                               },
+                               {
+                                "id": {
+                                 "component": "6af379570dad849b03220882",
+                                 "element": "2f31a0c5-e4f5-4df6-6130-588f6b0961a9"
+                                },
+                                "type": "Block",
+                                "styleNames": [
+                                 "stage-detail_spec-card-body"
+                                ],
+                                "settings": {
+                                 "tag": "div",
+                                 "visibility": true,
+                                 "block": {
+                                  "tag": "div"
+                                 }
+                                },
+                                "children": [
+                                 {
+                                  "id": {
+                                   "component": "6af379570dad849b03220882",
+                                   "element": "75c4db3b-9e80-919f-e1f2-ec2c90cbbac7"
+                                  },
+                                  "type": "RichText",
+                                  "styleNames": [
+                                   "text-rich-text"
+                                  ],
+                                  "settings": {
+                                   "tag": "div",
+                                   "visibility": true
+                                  }
+                                 }
+                                ]
+                               }
+                              ]
+                             },
+                             {
+                              "id": {
+                               "component": "6af379570dad849b03220882",
+                               "element": "fc83c268-bdb8-dd39-17c9-7e02a2758494"
+                              },
+                              "type": "Block",
+                              "styleNames": [
+                               "stage-detail_spec-card",
+                               "is-bright"
+                              ],
+                              "settings": {
+                               "tag": "div",
+                               "visibility": true,
+                               "block": {
+                                "tag": "div"
+                               }
+                              },
+                              "children": [
+                               {
+                                "id": {
+                                 "component": "6af379570dad849b03220882",
+                                 "element": "2ca2b3d8-5123-d29d-c77c-fa848a8264fb"
+                                },
+                                "type": "Block",
+                                "styleNames": [
+                                 "stage-detail_spec-card-header"
+                                ],
+                                "settings": {
+                                 "tag": "div",
+                                 "visibility": true,
+                                 "block": {
+                                  "tag": "div"
+                                 }
+                                },
+                                "children": [
+                                 {
+                                  "id": {
+                                   "component": "6af379570dad849b03220882",
+                                   "element": "70242fbb-9d51-fac4-a22c-6ff8a8b8148d"
+                                  },
+                                  "type": "Heading",
+                                  "styleNames": [
+                                   "heading-style-h4",
+                                   "text-style-allcaps",
+                                   "text-color-electric-blue"
+                                  ],
+                                  "settings": {
+                                   "tag": "h3",
+                                   "visibility": true,
+                                   "headingLevel": 3
+                                  },
+                                  "children": [
+                                   {
+                                    "id": {
+                                     "component": "6af379570dad849b03220882",
+                                     "element": "10b7076e-8c7d-b8d5-2085-3534b37596f0"
+                                    },
+                                    "type": "String",
+                                    "textContent": "Audio"
+                                   }
+                                  ]
+                                 }
+                                ]
+                               },
+                               {
+                                "id": {
+                                 "component": "6af379570dad849b03220882",
+                                 "element": "1e885a22-1118-1945-b190-dfc6ad8f7952"
+                                },
+                                "type": "Block",
+                                "styleNames": [
+                                 "stage-detail_spec-card-body"
+                                ],
+                                "settings": {
+                                 "tag": "div",
+                                 "visibility": true,
+                                 "block": {
+                                  "tag": "div"
+                                 }
+                                },
+                                "children": [
+                                 {
+                                  "id": {
+                                   "component": "6af379570dad849b03220882",
+                                   "element": "774819b2-de66-77a8-d81c-784fb94584dd"
+                                  },
+                                  "type": "RichText",
+                                  "styleNames": [
+                                   "text-rich-text"
+                                  ],
+                                  "settings": {
+                                   "tag": "div",
+                                   "visibility": true
+                                  }
+                                 }
+                                ]
+                               }
+                              ]
+                             },
+                             {
+                              "id": {
+                               "component": "6af379570dad849b03220882",
+                               "element": "967b1340-0e23-8268-d7e3-8c24c29c5784"
+                              },
+                              "type": "Block",
+                              "styleNames": [
+                               "stage-detail_spec-card",
+                               "is-bright"
+                              ],
+                              "settings": {
+                               "tag": "div",
+                               "visibility": true,
+                               "block": {
+                                "tag": "div"
+                               }
+                              },
+                              "children": [
+                               {
+                                "id": {
+                                 "component": "6af379570dad849b03220882",
+                                 "element": "6aacfd32-12f6-6b26-3147-124a905f6df8"
+                                },
+                                "type": "Block",
+                                "styleNames": [
+                                 "stage-detail_spec-card-header"
+                                ],
+                                "settings": {
+                                 "tag": "div",
+                                 "visibility": true,
+                                 "block": {
+                                  "tag": "div"
+                                 }
+                                },
+                                "children": [
+                                 {
+                                  "id": {
+                                   "component": "6af379570dad849b03220882",
+                                   "element": "53e84271-c4d4-ba88-2a44-29da38e917ff"
+                                  },
+                                  "type": "Heading",
+                                  "styleNames": [
+                                   "heading-style-h4",
+                                   "text-style-allcaps",
+                                   "text-color-electric-blue"
+                                  ],
+                                  "settings": {
+                                   "tag": "h3",
+                                   "visibility": true,
+                                   "headingLevel": 3
+                                  },
+                                  "children": [
+                                   {
+                                    "id": {
+                                     "component": "6af379570dad849b03220882",
+                                     "element": "d962bd4f-03e8-74e3-81fc-1ee8054d75ab"
+                                    },
+                                    "type": "String",
+                                    "textContent": "Intercom"
+                                   }
+                                  ]
+                                 }
+                                ]
+                               },
+                               {
+                                "id": {
+                                 "component": "6af379570dad849b03220882",
+                                 "element": "7b69c342-ee47-3636-60f8-f9fc260845dd"
+                                },
+                                "type": "Block",
+                                "styleNames": [
+                                 "stage-detail_spec-card-body"
+                                ],
+                                "settings": {
+                                 "tag": "div",
+                                 "visibility": true,
+                                 "block": {
+                                  "tag": "div"
+                                 }
+                                },
+                                "children": [
+                                 {
+                                  "id": {
+                                   "component": "6af379570dad849b03220882",
+                                   "element": "1ac482c4-02ce-17ee-2151-94ea9691b447"
+                                  },
+                                  "type": "RichText",
+                                  "styleNames": [
+                                   "text-rich-text"
+                                  ],
+                                  "settings": {
+                                   "tag": "div",
+                                   "visibility": true
+                                  }
+                                 }
+                                ]
+                               }
+                              ]
+                             },
+                             {
+                              "id": {
+                               "component": "6af379570dad849b03220882",
+                               "element": "c9fba03c-4a6c-2485-b42e-0b25c1c5af9e"
+                              },
+                              "type": "Block",
+                              "styleNames": [
+                               "stage-detail_spec-card",
+                               "is-bright"
+                              ],
+                              "settings": {
+                               "tag": "div",
+                               "visibility": true,
+                               "block": {
+                                "tag": "div"
+                               }
+                              },
+                              "children": [
+                               {
+                                "id": {
+                                 "component": "6af379570dad849b03220882",
+                                 "element": "968967fa-d993-8b92-a015-ab7b358a2680"
+                                },
+                                "type": "Block",
+                                "styleNames": [
+                                 "stage-detail_spec-card-header"
+                                ],
+                                "settings": {
+                                 "tag": "div",
+                                 "visibility": true,
+                                 "block": {
+                                  "tag": "div"
+                                 }
+                                },
+                                "children": [
+                                 {
+                                  "id": {
+                                   "component": "6af379570dad849b03220882",
+                                   "element": "a328bcbe-2a03-70d9-1ec7-64089b98555b"
+                                  },
+                                  "type": "Heading",
+                                  "styleNames": [
+                                   "heading-style-h4",
+                                   "text-style-allcaps",
+                                   "text-color-electric-blue"
+                                  ],
+                                  "settings": {
+                                   "tag": "h3",
+                                   "visibility": true,
+                                   "headingLevel": 3
+                                  },
+                                  "children": [
+                                   {
+                                    "id": {
+                                     "component": "6af379570dad849b03220882",
+                                     "element": "9c85dbf3-2be4-188c-f5f7-0752371c5323"
+                                    },
+                                    "type": "String",
+                                    "textContent": "Cameras"
+                                   }
+                                  ]
+                                 }
+                                ]
+                               },
+                               {
+                                "id": {
+                                 "component": "6af379570dad849b03220882",
+                                 "element": "6100bdd7-cf3c-5ebf-ed3e-64a55386cc7f"
+                                },
+                                "type": "Block",
+                                "styleNames": [
+                                 "stage-detail_spec-card-body"
+                                ],
+                                "settings": {
+                                 "tag": "div",
+                                 "visibility": true,
+                                 "block": {
+                                  "tag": "div"
+                                 }
+                                },
+                                "children": [
+                                 {
+                                  "id": {
+                                   "component": "6af379570dad849b03220882",
+                                   "element": "81326f5f-9506-0ed1-4ab7-2b795408bcea"
+                                  },
+                                  "type": "RichText",
+                                  "styleNames": [
+                                   "text-rich-text"
+                                  ],
+                                  "settings": {
+                                   "tag": "div",
+                                   "visibility": true
+                                  }
+                                 }
+                                ]
+                               }
+                              ]
+                             },
+                             {
+                              "id": {
+                               "component": "6af379570dad849b03220882",
+                               "element": "da183eb8-cead-dfee-9e78-8c68a3e9fbfb"
+                              },
+                              "type": "Block",
+                              "styleNames": [
+                               "stage-detail_spec-card",
+                               "is-bright"
+                              ],
+                              "settings": {
+                               "tag": "div",
+                               "visibility": true,
+                               "block": {
+                                "tag": "div"
+                               }
+                              },
+                              "children": [
+                               {
+                                "id": {
+                                 "component": "6af379570dad849b03220882",
+                                 "element": "f7ed8716-0f6d-5cf1-52ad-d59ca694079b"
+                                },
+                                "type": "Block",
+                                "styleNames": [
+                                 "stage-detail_spec-card-header"
+                                ],
+                                "settings": {
+                                 "tag": "div",
+                                 "visibility": true,
+                                 "block": {
+                                  "tag": "div"
+                                 }
+                                },
+                                "children": [
+                                 {
+                                  "id": {
+                                   "component": "6af379570dad849b03220882",
+                                   "element": "68047176-5477-f27d-b50a-b1a3cbb8cfa6"
+                                  },
+                                  "type": "Heading",
+                                  "styleNames": [
+                                   "heading-style-h4",
+                                   "text-style-allcaps",
+                                   "text-color-electric-blue"
+                                  ],
+                                  "settings": {
+                                   "tag": "h3",
+                                   "visibility": true,
+                                   "headingLevel": 3
+                                  },
+                                  "children": [
+                                   {
+                                    "id": {
+                                     "component": "6af379570dad849b03220882",
+                                     "element": "2a6f00d0-638c-aaca-e000-76624123f002"
+                                    },
+                                    "type": "String",
+                                    "textContent": "Video Control"
+                                   }
+                                  ]
+                                 }
+                                ]
+                               },
+                               {
+                                "id": {
+                                 "component": "6af379570dad849b03220882",
+                                 "element": "683d46a6-60fd-2c3f-98bb-66ccf170bbe6"
+                                },
+                                "type": "Block",
+                                "styleNames": [
+                                 "stage-detail_spec-card-body"
+                                ],
+                                "settings": {
+                                 "tag": "div",
+                                 "visibility": true,
+                                 "block": {
+                                  "tag": "div"
+                                 }
+                                },
+                                "children": [
+                                 {
+                                  "id": {
+                                   "component": "6af379570dad849b03220882",
+                                   "element": "1d8eaa99-2260-3fc4-75e8-b4aa6acfec55"
+                                  },
+                                  "type": "RichText",
+                                  "styleNames": [
+                                   "text-rich-text"
+                                  ],
+                                  "settings": {
+                                   "tag": "div",
+                                   "visibility": true
+                                  }
+                                 }
+                                ]
+                               }
+                              ]
+                             },
+                             {
+                              "id": {
+                               "component": "6af379570dad849b03220882",
+                               "element": "44580993-ae28-e809-5373-66212baed990"
+                              },
+                              "type": "Block",
+                              "styleNames": [
+                               "stage-detail_spec-card",
+                               "is-bright"
+                              ],
+                              "settings": {
+                               "tag": "div",
+                               "visibility": true,
+                               "block": {
+                                "tag": "div"
+                               }
+                              },
+                              "children": [
+                               {
+                                "id": {
+                                 "component": "6af379570dad849b03220882",
+                                 "element": "19db2931-a62f-b9e2-735a-6e4fa941002c"
+                                },
+                                "type": "Block",
+                                "styleNames": [
+                                 "stage-detail_spec-card-header"
+                                ],
+                                "settings": {
+                                 "tag": "div",
+                                 "visibility": true,
+                                 "block": {
+                                  "tag": "div"
+                                 }
+                                },
+                                "children": [
+                                 {
+                                  "id": {
+                                   "component": "6af379570dad849b03220882",
+                                   "element": "69271c78-3d30-cde6-6f3c-ba9f52bc706b"
+                                  },
+                                  "type": "Heading",
+                                  "styleNames": [
+                                   "heading-style-h4",
+                                   "text-style-allcaps",
+                                   "text-color-electric-blue"
+                                  ],
+                                  "settings": {
+                                   "tag": "h3",
+                                   "visibility": true,
+                                   "headingLevel": 3
+                                  },
+                                  "children": [
+                                   {
+                                    "id": {
+                                     "component": "6af379570dad849b03220882",
+                                     "element": "f76b0a35-49d3-e190-877c-c8a0eba7d9da"
+                                    },
+                                    "type": "String",
+                                    "textContent": "Record/PB Options"
+                                   }
+                                  ]
+                                 }
+                                ]
+                               },
+                               {
+                                "id": {
+                                 "component": "6af379570dad849b03220882",
+                                 "element": "1d39d714-06ad-255d-122c-1311a3795bce"
+                                },
+                                "type": "Block",
+                                "styleNames": [
+                                 "stage-detail_spec-card-body"
+                                ],
+                                "settings": {
+                                 "tag": "div",
+                                 "visibility": true,
+                                 "block": {
+                                  "tag": "div"
+                                 }
+                                },
+                                "children": [
+                                 {
+                                  "id": {
+                                   "component": "6af379570dad849b03220882",
+                                   "element": "f03368d7-6e6c-11f7-16ae-2ce42bd9b97a"
+                                  },
+                                  "type": "RichText",
+                                  "styleNames": [
+                                   "text-rich-text"
+                                  ],
+                                  "settings": {
+                                   "tag": "div",
+                                   "visibility": true
+                                  }
+                                 }
+                                ]
+                               }
+                              ]
+                             },
+                             {
+                              "id": {
+                               "component": "6af379570dad849b03220882",
+                               "element": "8626bdcd-cf60-73ad-4eb2-4839b73fc099"
+                              },
+                              "type": "Block",
+                              "styleNames": [
+                               "stage-detail_spec-card",
+                               "is-bright",
+                               "grid-span-full"
+                              ],
+                              "settings": {
+                               "tag": "div",
+                               "visibility": true,
+                               "block": {
+                                "tag": "div"
+                               }
+                              },
+                              "children": [
+                               {
+                                "id": {
+                                 "component": "6af379570dad849b03220882",
+                                 "element": "f39dbed0-2fd7-1442-2a80-7c81f5bf5a50"
+                                },
+                                "type": "Block",
+                                "styleNames": [
+                                 "stage-detail_spec-card-header"
+                                ],
+                                "settings": {
+                                 "tag": "div",
+                                 "visibility": true,
+                                 "block": {
+                                  "tag": "div"
+                                 }
+                                },
+                                "children": [
+                                 {
+                                  "id": {
+                                   "component": "6af379570dad849b03220882",
+                                   "element": "33da9cae-1a04-c5e4-b8fb-5cde93b9e3e0"
+                                  },
+                                  "type": "Heading",
+                                  "styleNames": [
+                                   "heading-style-h4",
+                                   "text-style-allcaps",
+                                   "text-color-electric-blue"
+                                  ],
+                                  "settings": {
+                                   "tag": "h3",
+                                   "visibility": true,
+                                   "headingLevel": 3
+                                  },
+                                  "children": [
+                                   {
+                                    "id": {
+                                     "component": "6af379570dad849b03220882",
+                                     "element": "1a152593-7f63-9fc5-0b4b-41cdec5b4cfd"
+                                    },
+                                    "type": "String",
+                                    "textContent": "Routing"
+                                   }
+                                  ]
+                                 }
+                                ]
+                               },
+                               {
+                                "id": {
+                                 "component": "6af379570dad849b03220882",
+                                 "element": "22e2e0b0-2d89-3194-b200-4b584dd265ef"
+                                },
+                                "type": "Block",
+                                "styleNames": [
+                                 "stage-detail_spec-card-body"
+                                ],
+                                "settings": {
+                                 "tag": "div",
+                                 "visibility": true,
+                                 "block": {
+                                  "tag": "div"
+                                 }
+                                },
+                                "children": [
+                                 {
+                                  "id": {
+                                   "component": "6af379570dad849b03220882",
+                                   "element": "537b4a05-5f53-238e-f844-00b0bfbe9cbe"
+                                  },
+                                  "type": "RichText",
+                                  "styleNames": [
+                                   "text-rich-text"
+                                  ],
+                                  "settings": {
+                                   "tag": "div",
+                                   "visibility": true
+                                  }
+                                 }
+                                ]
+                               }
+                              ]
+                             }
+                            ]
+                           }
+                          ]
+                         },
+                         {
+                          "id": {
+                           "component": "6af379570dad849b03220882",
+                           "element": "767872d3-e29d-4444-2ecb-2ee37f76147e"
+                          },
+                          "type": "Block",
+                          "styleNames": [
+                           "stage-detail_specs-footer",
+                           "is-bright"
+                          ],
+                          "settings": {
+                           "tag": "div",
+                           "visibility": true,
+                           "block": {
+                            "tag": "div"
+                           }
+                          },
+                          "children": [
+                           {
+                            "id": {
+                             "component": "6af379570dad849b03220882",
+                             "element": "02a59ecd-9eab-e725-39fb-0c8f160b0785"
+                            },
+                            "type": "Block",
+                            "styleNames": [
+                             "text-size-regular",
+                             "text-color-blue"
+                            ],
+                            "settings": {
+                             "tag": "div",
+                             "visibility": true,
+                             "block": {
+                              "tag": "div"
+                             }
+                            }
+                           },
+                           {
+                            "id": {
+                             "component": "6af379570dad849b03220882",
+                             "element": "94e62fb8-9b18-81ad-82a2-07fa9e883b8b"
+                            },
+                            "type": "Link",
+                            "styleNames": [
+                             "button",
+                             "is-secondary"
+                            ],
+                            "settings": {
+                             "visibility": true
+                            },
+                            "children": [
+                             {
+                              "id": {
+                               "component": "6af379570dad849b03220882",
+                               "element": "3b2d030e-c79c-699a-da44-95037f27f49c"
+                              },
+                              "type": "Block",
+                              "styleNames": [
+                               "display-inline-flex",
+                               "align-center",
+                               "gap-xtiny"
+                              ],
+                              "settings": {
+                               "tag": "div",
+                               "visibility": true,
+                               "block": {
+                                "tag": "div"
+                               }
+                              },
+                              "children": [
+                               {
+                                "id": {
+                                 "component": "6af379570dad849b03220882",
+                                 "element": "ab390979-f8da-a680-c51e-0f955cc88b80"
+                                },
+                                "type": "Block",
+                                "styleNames": [
+                                 "text-size-regular"
+                                ],
+                                "settings": {
+                                 "tag": "div",
+                                 "visibility": true,
+                                 "block": {
+                                  "tag": "div"
+                                 }
+                                },
+                                "children": [
+                                 {
+                                  "id": {
+                                   "component": "6af379570dad849b03220882",
+                                   "element": "07cd65ae-80df-0120-4f49-79843719f4e8"
+                                  },
+                                  "type": "String",
+                                  "textContent": "Download Tech Specs (PDF)"
+                                 }
+                                ]
+                               },
+                               {
+                                "id": {
+                                 "component": "6af379570dad849b03220882",
+                                 "element": "ec176098-ac4d-6935-f53b-eab90439d0f7"
+                                },
+                                "type": "DOM",
+                                "styleNames": [
+                                 "icon-1x1-small"
+                                ],
+                                "attributes": {
+                                 "xmlns": "http://www.w3.org/2000/svg",
+                                 "width": "100%",
+                                 "viewBox": "0 0 16 16",
+                                 "fill": "none"
+                                },
+                                "settings": {
+                                 "tag": "svg",
+                                 "visibility": true,
+                                 "dom": {
+                                  "tag": "svg"
+                                 }
+                                },
+                                "children": [
+                                 {
+                                  "id": {
+                                   "component": "6af379570dad849b03220882",
+                                   "element": "d388621b-cdfd-ea78-1388-3315673de549"
+                                  },
+                                  "type": "DOM",
+                                  "attributes": {
+                                   "d": "M8 2V11M8 11L4.5 7.5M8 11L11.5 7.5M2.5 14H13.5",
+                                   "stroke-width": "1.5",
+                                   "stroke": "currentColor"
+                                  },
+                                  "settings": {
+                                   "tag": "path",
+                                   "visibility": true,
+                                   "dom": {
+                                    "tag": "path"
+                                   }
+                                  }
+                                 }
+                                ]
+                               }
+                              ]
+                             }
+                            ]
+                           }
+                          ]
+                         }
+                        ]
+                       }
+                      ]
+                     }
+                    ]
+                   }
+                  ]
+                 }
+                ]
+               }
+              ]
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "id": {
+           "component": "6af379570dad849b03220882",
+           "element": "0d30238b-c349-6df4-b5d7-52f460ff8528"
+          },
+          "type": "Block",
+          "styleNames": [
+           "section-CTA"
+          ],
+          "settings": {
+           "tag": "section",
+           "visibility": true,
+           "block": {
+            "tag": "section"
+           }
+          },
+          "children": [
+           {
+            "id": {
+             "component": "6af379570dad849b03220882",
+             "element": "0d30238b-c349-6df4-b5d7-52f460ff8529"
+            },
+            "type": "Block",
+            "styleNames": [
+             "padding-section-small"
+            ],
+            "settings": {
+             "tag": "div",
+             "visibility": true,
+             "block": {
+              "tag": "div"
+             }
+            },
+            "children": [
+             {
+              "id": {
+               "component": "6af379570dad849b03220882",
+               "element": "0d30238b-c349-6df4-b5d7-52f460ff852a"
+              },
+              "type": "Block",
+              "styleNames": [
+               "padding-global"
+              ],
+              "settings": {
+               "tag": "div",
+               "visibility": true,
+               "block": {
+                "tag": "div"
+               }
+              },
+              "children": [
+               {
+                "id": {
+                 "component": "6af379570dad849b03220882",
+                 "element": "0d30238b-c349-6df4-b5d7-52f460ff852b"
+                },
+                "type": "Block",
+                "styleNames": [
+                 "container-large"
+                ],
+                "settings": {
+                 "tag": "div",
+                 "visibility": true,
+                 "block": {
+                  "tag": "div"
+                 }
+                },
+                "children": [
+                 {
+                  "id": {
+                   "component": "6af379570dad849b03220882",
+                   "element": "0d30238b-c349-6df4-b5d7-52f460ff852c"
+                  },
+                  "type": "Block",
+                  "styleNames": [
+                   "CTA_wrap"
+                  ],
+                  "settings": {
+                   "tag": "div",
+                   "visibility": true,
+                   "block": {
+                    "tag": "div"
+                   }
+                  },
+                  "children": [
+                   {
+                    "id": {
+                     "component": "6af379570dad849b03220882",
+                     "element": "9a7fef87-a033-0a94-caaa-b67124d953ff"
+                    },
+                    "type": "Block",
+                    "settings": {
+                     "tag": "div",
+                     "visibility": true,
+                     "block": {
+                      "tag": "div"
+                     }
+                    },
+                    "children": [
+                     {
+                      "id": {
+                       "component": "6af379570dad849b03220882",
+                       "element": "9f0c423c-7a91-e246-b66c-64271b28fddb"
+                      },
+                      "type": "Block",
+                      "styleNames": [
+                       "section-divider"
+                      ],
+                      "settings": {
+                       "tag": "div",
+                       "visibility": true,
+                       "block": {
+                        "tag": "div"
+                       }
+                      }
+                     }
+                    ]
+                   },
+                   {
+                    "id": {
+                     "component": "6af379570dad849b03220882",
+                     "element": "0d30238b-c349-6df4-b5d7-52f460ff852e"
+                    },
+                    "type": "ComponentInstance",
+                    "instanceDetails": {
+                     "type": "ComponentInstance",
+                     "id": "075aec1a-6057-bdc7-0eb5-600193a7a58a",
+                     "name": "Spacer",
+                     "props": [
+                      {
+                       "propId": "40b90888-064a-1249-b281-608e6a586b90",
+                       "value": "3270ecc3-1882-5dbc-5181-e6037faa694b",
+                       "hasOverride": true,
+                       "name": "Variant"
+                      }
+                     ],
+                     "slots": []
+                    }
+                   },
+                   {
+                    "id": {
+                     "component": "6af379570dad849b03220882",
+                     "element": "0d30238b-c349-6df4-b5d7-52f460ff8531"
+                    },
+                    "type": "Heading",
+                    "styleNames": [
+                     "heading-style-h2",
+                     "text-color-electric-blue"
+                    ],
+                    "settings": {
+                     "tag": "h2",
+                     "visibility": true,
+                     "headingLevel": 2
+                    },
+                    "children": [
+                     {
+                      "id": {
+                       "component": "6af379570dad849b03220882",
+                       "element": "0d30238b-c349-6df4-b5d7-52f460ff8532"
+                      },
+                      "type": "String",
+                      "textContent": "STUDIO RENTALS"
+                     }
+                    ]
+                   },
+                   {
+                    "id": {
+                     "component": "6af379570dad849b03220882",
+                     "element": "0d0c7152-d1db-2e82-8d4e-e3ea3767982f"
+                    },
+                    "type": "Block",
+                    "styleNames": [
+                     "contact-cta_rail"
+                    ],
+                    "settings": {
+                     "tag": "div",
+                     "visibility": true,
+                     "block": {
+                      "tag": "div"
+                     }
+                    },
+                    "children": [
+                     {
+                      "id": {
+                       "component": "6af379570dad849b03220882",
+                       "element": "0d0c7152-d1db-2e82-8d4e-e3ea3767982e"
+                      },
+                      "type": "Block",
+                      "styleNames": [
+                       "contact-cta_item"
+                      ],
+                      "settings": {
+                       "tag": "div",
+                       "visibility": true,
+                       "block": {
+                        "tag": "div"
+                       }
+                      },
+                      "children": [
+                       {
+                        "id": {
+                         "component": "6af379570dad849b03220882",
+                         "element": "0d0c7152-d1db-2e82-8d4e-e3ea37679823"
+                        },
+                        "type": "Link",
+                        "styleNames": [
+                         "contact-cta_phone"
+                        ],
+                        "attributes": {
+                         "href": "tel:+12127271234"
+                        },
+                        "settings": {
+                         "visibility": true,
+                         "link": {
+                          "linkType": "phone",
+                          "href": "tel:+12127271234"
+                         }
+                        },
+                        "children": [
+                         {
+                          "id": {
+                           "component": "6af379570dad849b03220882",
+                           "element": "0d0c7152-d1db-2e82-8d4e-e3ea37679820"
+                          },
+                          "type": "Block",
+                          "styleNames": [
+                           "footer_icon",
+                           "text-color-blue"
+                          ],
+                          "settings": {
+                           "tag": "div",
+                           "visibility": true,
+                           "block": {
+                            "tag": "div"
+                           }
+                          },
+                          "children": [
+                           {
+                            "id": {
+                             "component": "6af379570dad849b03220882",
+                             "element": "0d0c7152-d1db-2e82-8d4e-e3ea3767981f"
+                            },
+                            "type": "DOM",
+                            "attributes": {
+                             "xmlns": "http://www.w3.org/2000/svg",
+                             "width": "100%",
+                             "height": "100%",
+                             "viewBox": "0 0 24 24",
+                             "fill": "currentColor",
+                             "aria-hidden": "true"
+                            },
+                            "settings": {
+                             "tag": "svg",
+                             "visibility": true,
+                             "dom": {
+                              "tag": "svg"
+                             }
+                            },
+                            "children": [
+                             {
+                              "id": {
+                               "component": "6af379570dad849b03220882",
+                               "element": "0d0c7152-d1db-2e82-8d4e-e3ea3767981d"
+                              },
+                              "type": "DOM",
+                              "attributes": {
+                               "d": "M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"
+                              },
+                              "settings": {
+                               "tag": "path",
+                               "visibility": true,
+                               "dom": {
+                                "tag": "path"
+                               }
+                              }
+                             }
+                            ]
+                           }
+                          ]
+                         },
+                         {
+                          "id": {
+                           "component": "6af379570dad849b03220882",
+                           "element": "0d0c7152-d1db-2e82-8d4e-e3ea37679822"
+                          },
+                          "type": "Block",
+                          "settings": {
+                           "tag": "div",
+                           "visibility": true,
+                           "block": {
+                            "tag": "div"
+                           }
+                          },
+                          "children": [
+                           {
+                            "id": {
+                             "component": "6af379570dad849b03220882",
+                             "element": "0d0c7152-d1db-2e82-8d4e-e3ea37679821"
+                            },
+                            "type": "String",
+                            "textContent": "212-727-1234"
+                           }
+                          ]
+                         }
+                        ]
+                       },
+                       {
+                        "id": {
+                         "component": "6af379570dad849b03220882",
+                         "element": "0d0c7152-d1db-2e82-8d4e-e3ea3767982d"
+                        },
+                        "type": "Link",
+                        "styleNames": [
+                         "contact-cta_email"
+                        ],
+                        "attributes": {
+                         "href": "mailto:studios@amvchelsea.com"
+                        },
+                        "settings": {
+                         "visibility": true,
+                         "link": {
+                          "linkType": "email",
+                          "href": "mailto:studios@amvchelsea.com"
+                         }
+                        },
+                        "children": [
+                         {
+                          "id": {
+                           "component": "6af379570dad849b03220882",
+                           "element": "0d0c7152-d1db-2e82-8d4e-e3ea3767982a"
+                          },
+                          "type": "Block",
+                          "styleNames": [
+                           "footer_icon",
+                           "is-small",
+                           "text-color-blue"
+                          ],
+                          "settings": {
+                           "tag": "div",
+                           "visibility": true,
+                           "block": {
+                            "tag": "div"
+                           }
+                          },
+                          "children": [
+                           {
+                            "id": {
+                             "component": "6af379570dad849b03220882",
+                             "element": "0d0c7152-d1db-2e82-8d4e-e3ea37679829"
+                            },
+                            "type": "DOM",
+                            "attributes": {
+                             "xmlns": "http://www.w3.org/2000/svg",
+                             "width": "100%",
+                             "height": "100%",
+                             "viewBox": "0 0 24 24",
+                             "fill": "none",
+                             "stroke": "currentColor",
+                             "stroke-width": "1.5",
+                             "aria-hidden": "true"
+                            },
+                            "settings": {
+                             "tag": "svg",
+                             "visibility": true,
+                             "dom": {
+                              "tag": "svg"
+                             }
+                            },
+                            "children": [
+                             {
+                              "id": {
+                               "component": "6af379570dad849b03220882",
+                               "element": "0d0c7152-d1db-2e82-8d4e-e3ea37679825"
+                              },
+                              "type": "DOM",
+                              "attributes": {
+                               "x": "3",
+                               "y": "5",
+                               "width": "18",
+                               "height": "14",
+                               "rx": "1"
+                              },
+                              "settings": {
+                               "tag": "rect",
+                               "visibility": true,
+                               "dom": {
+                                "tag": "rect"
+                               }
+                              }
+                             },
+                             {
+                              "id": {
+                               "component": "6af379570dad849b03220882",
+                               "element": "0d0c7152-d1db-2e82-8d4e-e3ea37679827"
+                              },
+                              "type": "DOM",
+                              "attributes": {
+                               "d": "m3 6 9 7 9-7"
+                              },
+                              "settings": {
+                               "tag": "path",
+                               "visibility": true,
+                               "dom": {
+                                "tag": "path"
+                               }
+                              }
+                             }
+                            ]
+                           }
+                          ]
+                         },
+                         {
+                          "id": {
+                           "component": "6af379570dad849b03220882",
+                           "element": "0d0c7152-d1db-2e82-8d4e-e3ea3767982c"
+                          },
+                          "type": "Block",
+                          "settings": {
+                           "tag": "div",
+                           "visibility": true,
+                           "block": {
+                            "tag": "div"
+                           }
+                          },
+                          "children": [
+                           {
+                            "id": {
+                             "component": "6af379570dad849b03220882",
+                             "element": "0d0c7152-d1db-2e82-8d4e-e3ea3767982b"
+                            },
+                            "type": "String",
+                            "textContent": "studios@amvchelsea.com"
+                           }
+                          ]
+                         }
+                        ]
+                       }
+                      ]
+                     }
+                    ]
+                   }
+                  ]
+                 }
+                ]
+               }
+              ]
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "id": {
+         "component": "6af379570dad849b03220882",
+         "element": "3d01dfe3-f02d-1a9e-cb58-7d26f3fa9903"
+        },
+        "type": "ComponentInstance",
+        "instanceDetails": {
+         "type": "ComponentInstance",
+         "id": "1ef5425c-3122-ca8a-9f18-b4660a3a5845",
+         "name": "Unit Lightbox",
+         "props": [],
+         "slots": []
+        }
+       },
+       {
+        "id": {
+         "component": "6af379570dad849b03220882",
+         "element": "0d30238b-c349-6df4-b5d7-52f460ff8543"
+        },
+        "type": "ComponentInstance",
+        "instanceDetails": {
+         "type": "ComponentInstance",
+         "id": "073744b2-5e15-b9c7-da10-825eb139afa6",
+         "name": "Footer",
+         "props": [],
+         "slots": []
+        }
+       },
+       {
+        "id": {
+         "component": "6af379570dad849b03220882",
+         "element": "5f71908b-70f3-123f-ab93-80ac3c201d2e"
+        },
+        "type": "HtmlEmbed",
+        "styleNames": [
+         "hide"
+        ],
+        "settings": {
+         "visibility": true
+        }
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}
