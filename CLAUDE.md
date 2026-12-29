@@ -110,6 +110,12 @@ Webflow site "style guide v2" (site id `6ae0d68e35ac2bac3961b43e`), built with C
 - Every `stage-hero_content` hero needs it: `padding-section-small background-color-alternate stage-hero_box` (Mobile Units Template with the client's approval, Rentals, Transmission, Authorized Distributor, Systems Design, Managed Studio), `padding-section-small background-color-primary stage-hero_box` (Production Spaces), `padding-section-small stage-hero_box` (Studios Template), and on Custom Engineering a wrapper `stage-hero_box background-color-alternate` around the padding div (the class `padding-section-xsmall ` has a trailing space in its name, so the API cannot build a longer chain on it). Heroes with a full overlay (Home, Mobile, About, Sales, Digital Media, Gateway, Westar) do not need it.
 - Add `stage-hero_box` to the Style Guide pending list.
 
+### Navbar: Integrations dropdown (29 December 2026, client comment 74, not published)
+
+- "Integrations" is a dropdown again (the original, which was only hidden): Systems Design & Integration and Custom Engineering & Fabrication, both page links. The plain "Integrations" link that replaced it is hidden, not deleted. The navbar component is shared, so this shows on every page. Webflow backup `6b33707bc001987c45c265fd` taken first.
+- New layout combos for this item only, because it is the last one in the menu: `ca-nav-dropdown is-wide` (max-width none, so the chevron stays inside the container) and `ca-dropdown-list is-right` (panel aligned right; centred it was cut off by 24px from 992 to 1440). Add both to the Style Guide pending list.
+- The hidden dropdowns for Transmission & Delivery, Equipment Sales and Managed Studio Services still exist in the component.
+
 ### Transmission Delivery page pattern
 
 - Rebuilt to the client's second mock (December 2026). The client said not to publish and publishes this page themselves (they did so on 8 December 2026): leave changes in the Designer and say so. Once the rebuild is live, check new unpublished changes by simulating them on the live page with Playwright.
