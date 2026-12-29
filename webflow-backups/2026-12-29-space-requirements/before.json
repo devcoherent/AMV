@@ -1,0 +1,42 @@
+[
+ {
+  "id": "6b0ec7553a02d46a17ddbc5f",
+  "slug": "meister-nle",
+  "tech---space-requirements": "<ul><li><strong>Meister – Exterior Dimensions:</strong></li><li>– Trailer Length: 50’ (Includes AC Units; Add 4’ if Liftgate Is Open)</li><li>– Traveling Length with Tractor: Approx. 70’ (Tractor Adds Approx. 20’)</li><li>– Width: 8’6” (Add 1’ if Street-Side Rear Door Is Fully Open and Tethered to Side of Trailer; Add 6’1” if Curb-Side Stairs/Landings Are Deployed)</li><li>– Rear Door Clearance: 4’2.5” on Each Side to Open Fully and Tether to Side of Trailer. Doors Do Not Need to Be Fully Open to Use the Liftgate.</li><li>– Height: 13’5”</li><li>– Exterior Doors: 2’10.75” W x 7’5” H</li><li><strong>Meister – Interior Rooms:</strong></li><li>– Front Room (Nose): 12’7.75” L x 8’1.5” W x 8’2” H</li><li>– Middle Room: 14’8” L x 8’1.5” W x 8’2” H</li><li>– Rear Room (Tail): 18’ L x 8’1.5” W x 8’2” H</li><li>– Interior Heights Are to Lights; Add 2.5” to Ceiling</li><li>– Door, Front to Middle Room: 2’4.5” W x 6’8” H</li><li>– Door, Middle to Rear Room: 2’11” W x 6’8” H</li><li><strong>NLE – Exterior Dimensions:</strong></li><li>– Trailer Length: 44’5”</li><li>– Traveling Length with Tractor: 61’</li><li>– Width: 8’4” (Add 6’ for Stairs &amp; Liftgate)</li><li><strong>NLE – Interior Rooms:</strong></li><li>– Front Room (Nose): 10’6” L x 8’1.5” W x 8’2” H</li><li>– Middle Room: 8’10” L x 8’1.5” W x 8’2” H</li><li>– Rear Room (Tail): 20’2” L x 8’1.5” W x 8’2” H</li><li>– Interior Heights Are to Lights; Add 2.5” to Ceiling</li></ul>"
+ },
+ {
+  "id": "6afc9e3f2b0efd253b3abc82",
+  "slug": "maverick",
+  "tech---space-requirements": "<ul><li><strong>A-Unit:</strong></li><li>– 40’ Long x 13’6” High x 8’6” Wide – Closed</li><li>– 41’10” Long x 13’6” High x 13’ Wide – Expanded w/ AC Flaps Open</li><li><strong>B-Unit:</strong></li><li>– 36’9” Long x 12’3” High x 8’6” Wide – Closed</li><li>– 43’8” Long x 12’3” High x 8’6” Wide – w/ Liftgate Down</li></ul>"
+ },
+ {
+  "id": "6afc9e3f2b0efd253b3abc80",
+  "slug": "titan",
+  "tech---space-requirements": "<ul><li><strong>A-Unit:</strong> (All Measurements Without Tractor)</li><li>– 57’4” Long x 13’6” High x 8’6” Wide – Closed (w/ the Longest Tractor Length is 77’4”)</li><li>– 59’4” Long x 13’6” High x 21’ Wide – Expanded w/ AC Flaps Open &amp; Stairs Perpendicular to Curb</li><li><strong>B-Unit:</strong> (All Measurements Without Tractor)</li><li>– 56’4” Long x 13’6” High x 8’6” Wide – Closed</li><li>– 64’4” Long x 13’6” High x 8’6” Wide – w/ Liftgate Down</li></ul>"
+ },
+ {
+  "id": "6afc9e3f2b0efd253b3abc7e",
+  "slug": "revolution",
+  "tech---space-requirements": "<ul><li><strong>A-Unit:</strong> (All Measurements Without Tractor)</li><li>– 53’ Long x 13’6” High x 8’6” Wide – Closed (w/ the Longest Tractor Length is 76’4”)</li><li>– 56’4” Long x 13’6” High x 20’6” Wide – Expanded w/ AC Flaps Open &amp; Stairs Perpendicular to Curb</li><li><strong>B-Unit:</strong> (All Measurements Without Tractor)</li><li>– 50’6” Long x 13’6” High x 8’6” Wide – Closed</li><li>– 58’6” Long x 13’6” High x 8’6” Wide – w/ Liftgate Down</li></ul>"
+ },
+ {
+  "id": "6af266d0e1f6daa93c7e211e",
+  "slug": "epic",
+  "tech---space-requirements": "<ul><li><strong>A-Unit:</strong> (All Measurements Without Tractor)</li><li>– 56’3” Long x 13’6” High x 8’6” Wide – Closed (w/ the Longest Tractor Length is 76’)</li><li>– 58’7” Long x 13’6” High x 21’6” Wide – Expanded w/ AC Flaps Open &amp; Stairs Perpendicular to Curb</li><li><strong>B-Unit:</strong> (All Measurements Without Tractor)</li><li>– 55’6” Long x 13’6” High x 8’6” Wide – Closed</li><li>– 63’6” Long x 13’6” High x 8’6” Wide – w/ Liftgate Down</li></ul>"
+ },
+ {
+  "id": "6af266d0e1f6daa93c7e211a",
+  "slug": "sterling",
+  "tech---space-requirements": "<ul><li><strong>A-Unit:</strong> (All Measurements Without Tractor)</li><li>– 55’9” Long x 13’6” High x 8’6” Wide – Closed (w/ the Longest Tractor Length is 77’4”)</li><li>– 60’6” Long x 13’6” High x 14’7” Wide – Expanded w/ AC Flaps Open &amp; Stairs Parallel to Truck (Add 5’ to Width if Stairs Perpendicular to Curb)</li><li><strong>B-Unit:</strong> (All Measurements Without Tractor)</li><li>– 50’4” Long x 13’6” High x 8’6” Wide – Closed</li><li>– 59’5” Long x 13’6” High x 8’6” Wide – w/ Liftgate Down &amp; Side Door Closed &amp; AC Door Open</li></ul>"
+ },
+ {
+  "id": "6af266d0e1f6daa93c7e2118",
+  "slug": "zurich",
+  "tech---space-requirements": "<ul><li><strong>A-Unit:</strong> (All Measurements Without Tractor)</li><li>– 56’8” Long x 13’6” High x 8’6” Wide – Closed (w/ the Longest Tractor Length is 77’4”)</li><li>– 59’ Long x 13’6” High x 15’10” Wide – Expanded w/ AC Flaps Open &amp; Stairs Perpendicular to Curb</li><li><strong>B-Unit:</strong> (All Measurements Without Tractor)</li><li>– 51’6” Long x 13’6” High x 8’6” Wide – Closed</li><li>– 58’ Long x 13’6” High x 8’6” Wide – w/ Liftgate Down &amp; Side Door Closed</li></ul>"
+ },
+ {
+  "id": "6ae50aadbdf28b5ab14221f1",
+  "slug": "eclipse",
+  "tech---space-requirements": "<ul><li><strong>A-Unit:</strong> (All Measurements Without Tractor)</li><li>– 55’8” Long x 13’6” High x 8’6” Wide – Closed (w/ the Longest Tractor Length is 77’4”)</li><li>– 60’11” Long x 13’6” High x 15’6” Wide – Expanded w/ AC Flaps Open &amp; Stairs Parallel to Truck (Add 5’ to Width if Stairs Perpendicular to Curb)</li><li><strong>B-Unit:</strong> (All Measurements Without Tractor)</li><li>– 50’4” Long x 13’6” High x 8’6” Wide – Closed</li><li>– 61’ Long x 13’6” High x 8’6” Wide – w/ Liftgate Down &amp; Side Door Closed &amp; AC Door Open</li></ul>"
+ }
+]
